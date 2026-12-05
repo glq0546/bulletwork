@@ -58,7 +58,10 @@
     { "source": "/pages/microsoft365", "destination": "/charge-decode/pages/microsoft365", "permanent": true },
 
     { "source": "/dropbox", "destination": "/charge-decode/pages/dropbox", "permanent": true },
-    { "source": "/charge-decode/pages/dropbx", "destination": "/charge-decode/pages/dropbox", "permanent": true }
+    { "source": "/charge-decode/pages/dropbx", "destination": "/charge-decode/pages/dropbox", "permanent": true },
+
+    { "source": "/netflix-explained", "destination": "/charge-decode/pages/netflix-explained", "permanent": true },
+    { "source": "/adobe-explained", "destination": "/charge-decode/pages/adobe-explained", "permanent": true }
   ],
   "headers": [
     {
