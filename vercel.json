@@ -61,7 +61,9 @@
     { "source": "/charge-decode/pages/dropbx", "destination": "/charge-decode/pages/dropbox", "permanent": true },
 
     { "source": "/netflix-explained", "destination": "/charge-decode/pages/netflix-explained", "permanent": true },
-    { "source": "/adobe-explained", "destination": "/charge-decode/pages/adobe-explained", "permanent": true }
+    { "source": "/adobe-explained", "destination": "/charge-decode/pages/adobe-explained", "permanent": true },
+
+    { "source": "/charge-decode/pages/active-network", "destination": "/", "permanent": true }
   ],
   "headers": [
     {
