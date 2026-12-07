@@ -63,11 +63,8 @@
     { "source": "/netflix-explained", "destination": "/charge-decode/pages/netflix-explained", "permanent": true },
     { "source": "/adobe-explained", "destination": "/charge-decode/pages/adobe-explained", "permanent": true },
     { "source": "/canva-explained", "destination": "/charge-decode/pages/canva-explained", "permanent": true },
-    { "source": "/charge-decode/pages/canva-explained", "destination": "/charge-decode/pages/canva-explained", "permanent": true },
     { "source": "/spotify-explained", "destination": "/charge-decode/pages/spotify-explained", "permanent": true },
-    { "source": "/charge-decode/pages/spotify-explained", "destination": "/charge-decode/pages/spotify-explained", "permanent": true },
     { "source": "/microsoft365-explained", "destination": "/charge-decode/pages/microsoft365-explained", "permanent": true },
-    { "source": "/charge-decode/pages/microsoft365-explained", "destination": "/charge-decode/pages/microsoft365-explained", "permanent": true },
 
     { "source": "/charge-decode/pages/active-network", "destination": "/", "permanent": true }
   ],
