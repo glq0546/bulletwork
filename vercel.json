@@ -7,7 +7,6 @@
     { "source": "/charge-decode/pages/dri-adobe", "destination": "/charge-decode/pages/adobe-cc", "permanent": true },
 
     { "source": "/apple-com-bill", "destination": "/charge-decode/pages/apl-itunes-com-bill", "permanent": true },
-    { "source": "/charge-decode/pages/apple-com-bill", "destination": "/charge-decode/pages/apl-itunes-com-bill", "permanent": true },
     { "source": "/charge-decode/pages/apple", "destination": "/charge-decode/pages/apl-itunes-com-bill", "permanent": true },
     { "source": "/charge-decode/pages/apple-itunes", "destination": "/charge-decode/pages/apl-itunes-com-bill", "permanent": true },
     { "source": "/charge-decode/pages/itunes", "destination": "/charge-decode/pages/apl-itunes-com-bill", "permanent": true },
