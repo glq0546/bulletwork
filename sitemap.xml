@@ -198,11 +198,23 @@
     <lastmod>2026-07-14</lastmod>
   </url>
   <url>
-    <loc>https://glq-api.asia/netflix-explained</loc>
+    <loc>https://glq-api.asia/charge-decode/pages/netflix-explained</loc>
     <lastmod>2026-12-05</lastmod>
   </url>
   <url>
-    <loc>https://glq-api.asia/adobe-explained</loc>
+    <loc>https://glq-api.asia/charge-decode/pages/adobe-explained</loc>
     <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://glq-api.asia/charge-decode/pages/canva-explained</loc>
+    <lastmod>2026-12-07</lastmod>
+  </url>
+  <url>
+    <loc>https://glq-api.asia/charge-decode/pages/spotify-explained</loc>
+    <lastmod>2026-12-07</lastmod>
+  </url>
+  <url>
+    <loc>https://glq-api.asia/charge-decode/pages/microsoft365-explained</loc>
+    <lastmod>2026-12-07</lastmod>
   </url>
 </urlset>
