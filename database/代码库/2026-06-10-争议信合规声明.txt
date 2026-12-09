@@ -1,0 +1,16 @@
+打开 C:\Users\Administrator\Desktop\bulletwork-repo\charge-decode\refund-guide-pro.md
+
+在5套争议信模板的末尾，分别加上合规声明。具体操作：
+
+找到 Template 1 末尾的 "Enclosures:" 部分，在它之后、下一个 "---" 分隔线之前，插入：
+**Disclaimer:** This template is for reference only. It does not constitute legal or financial advice. Please verify all information with your bank before submitting a dispute.
+
+找到 Template 2 末尾的 "Enclosures:" 部分，在它之后插入同样的声明。
+
+找到 Template 3 末尾的 "Enclosures:" 部分，在它之后插入同样的声明。
+
+找到 Template 4 末尾的 "Enclosures:" 部分，在它之后插入同样的声明。
+
+找到 Template 5 末尾的 "Enclosures:" 部分，在它之后插入同样的声明。
+
+全部修改完成后告诉我，不要修改文件其他任何内容。

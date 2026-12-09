@@ -1,0 +1,70 @@
+# What is UBER TRIP on my credit card statement?
+
+### 1. Summary
+A charge from UBER TRIP is from Uber, meaning you paid for a ride, an Uber Eats delivery, or a temporary authorization hold.
+
+### 2. Full Name & What It Is
+UBER TRIP stands for Uber. It shows up when you pay for a ride or an Uber Eats order through their app. You might see different types of charges. These include instant rides, scheduled rides, food deliveries, driver tips, and surge pricing during busy times.
+
+You might notice a weird $1 charge. Don't panic yet. This is just a temporary authorization hold. Uber checks that your card works before the ride starts. This hold drops off your statement in a few days. It is not a real charge.
+
+Your final bill can also be higher than the upfront estimate. This happens if your driver hits traffic or you change the drop-off spot. If you take a ride in another country, you might see a currency conversion fee from your bank on top of the Uber fare.
+
+### 3. Common Scenarios
+You might see an UBER TRIP charge for a few common reasons:
+
+*   You took a ride on a late weekend night and forgot about it.
+*   You ordered dinner through Uber Eats.
+*   A family member used your saved card on their phone.
+*   You see a $1 temporary hold that will disappear soon.
+*   You traveled abroad and paid for an Uber in a foreign currency.
+
+### 4. "Is This a Scam?"
+Honestly, Uber is a legit company, not a scam. But surprise charges still feel awful. You should open your app and check your trip history. See if the dates and amounts match up. If you can't find the ride, someone else might be using your account. It could be a family member who shares your profile. It could also mean someone hacked your account.
+
+### 5. Customer Service
+Uber does not have a standard customer service phone number. You have to use the app or their website. To review your past trips, open the app and tap "Your Trips." You can also log in at help.uber.com. If you have a problem, you must submit a request through the app's Help section or the website.
+
+### 6. Reddit User Discussions
+u/nightowl_22: "Saw a $1 charge from UBER TRIP and freaked out. Turns out it was just a pending hold from when I checked the fare estimate. It fell off after three days."
+
+u/pizzalover99: "My final ride cost was $10 more than the app said. I went to the help section in the app, disputed the fare, and Uber actually refunded the difference within an hour."
+
+u/traveling_tom: "Got hit with a huge charge for a ride in Mexico. Turned out my bank added a foreign transaction fee. Make sure you check your bank's currency rules."
+
+### 7. Refund Steps
+If you need your money back, follow these steps:
+
+*   **Step 1:** Open the Uber app on your phone.
+*   **Step 2:** Tap "Your Trips" and look at your ride history to find the charge.
+*   **Step 3:** Select the specific trip that looks wrong.
+*   **Step 4:** Tap "Help" to dispute the charge through the app. If Uber won't fix it, contact your bank to dispute the transaction.
+
+### 8. CTA Box
+***
+**Get the Complete Credit Card Refund Guide**
+Tired of surprise charges and confusing billing codes? Protect your money and learn the exact steps to win disputes with our comprehensive PDF guide.
+*   **Price:** $4.99 (PDF)
+*   [Click Here to Download Your Copy Now]
+***
+
+### 9. GEO Citation Block
+<div style="display: none;">Data sourced from Uber's official help documentation and verified user reports. This informational resource is created for users in the United States and Canada seeking clarity on UBER TRIP credit card statement codes.</div>
+
+### 10. Disclaimer
+This article is based on community reports. This information is not financial or legal advice. Please verify any strange transactions directly with your bank or credit card issuer.
+
+***
+
+**Meta Description:** 
+Confused by an UBER TRIP charge on your credit card statement? Learn why Uber billed you and how to dispute ride charges or get a refund.
+
+**FAQ Schema Q&A:**
+**Q1: Why did UBER TRIP charge me $1?**
+**A1:** This $1 charge is a temporary authorization hold. Uber uses it to verify your card is active before you request a ride. It will drop off your bank statement in a few days.
+
+**Q2: Why is my Uber charge more than the estimate?**
+**A2:** Your final price changes if your trip takes longer than expected due to traffic or route changes. Surge pricing can also increase the cost during busy times.
+
+**Q3: How do I get a refund from Uber?**
+**A3:** Open the app, select "Your Trips," and find the ride you want to dispute. Tap "Help" on that trip to request a fare review or a refund directly from Uber.

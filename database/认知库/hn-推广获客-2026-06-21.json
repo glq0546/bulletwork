@@ -1,0 +1,117 @@
+{
+  "fetchedAt": "2026-06-21T14:22:19.443Z",
+  "direction": "推广获客与冷启动",
+  "keywords": [
+    "reddit marketing",
+    "first paying customer",
+    "build in public"
+  ],
+  "sources": [
+    "https://hn.algolia.com/api/v1/search?query=reddit+marketing&tags=story&hitsPerPage=10",
+    "https://hn.algolia.com/api/v1/search?query=first+paying+customer&tags=story&hitsPerPage=10",
+    "https://hn.algolia.com/api/v1/search?query=build+in+public&tags=story&hitsPerPage=10"
+  ],
+  "count": 10,
+  "posts": [
+    {
+      "title": "Show HN: FablePool – pool money behind a prompt, and Fable builds it in public",
+      "link": "https://fablepool.com",
+      "hnUrl": "https://news.ycombinator.com/item?id=48496539",
+      "author": "matthewbarras",
+      "points": 525,
+      "comments": 276,
+      "matchedKeyword": "build in public",
+      "summary": "525 points and 276 comments on fablepool.com."
+    },
+    {
+      "title": "Ask HN: Do you like the #BuildInPublic culture?",
+      "link": "https://news.ycombinator.com/item?id=33441785",
+      "hnUrl": "https://news.ycombinator.com/item?id=33441785",
+      "author": "amrrs",
+      "points": 33,
+      "comments": 14,
+      "matchedKeyword": "build in public",
+      "summary": "Build in Public is quite popular these days. It also creates envy, jealousy and copy cats. What's HN's take on it?"
+    },
+    {
+      "title": "Ask HN: Should You 'Build in Public'?",
+      "link": "https://news.ycombinator.com/item?id=31226901",
+      "hnUrl": "https://news.ycombinator.com/item?id=31226901",
+      "author": "laurex",
+      "points": 25,
+      "comments": 9,
+      "matchedKeyword": "build in public",
+      "summary": "It seems like a lot of people are \"building in public\" these days, which seems kind of awesome in terms of sharing learning, being accountable, etc. But I wonder about the downsides, like the distraction of having a con…"
+    },
+    {
+      "title": "Show HN: Built a tool that turns your GitHub commits into build-in-public posts",
+      "link": "https://www.smashlanding.xyz",
+      "hnUrl": "https://news.ycombinator.com/item?id=47204924",
+      "author": "TedOS",
+      "points": 7,
+      "comments": 2,
+      "matchedKeyword": "build in public",
+      "summary": "I kept failing at building in public for the same reason every time: not fear of judgment, just the blank page after a long day of shipping.Something always happened. But converting \"refactored auth flow\" or \"fixed that…"
+    },
+    {
+      "title": "Highschool dropout starting my buildinpublic journey",
+      "link": "https://twitter.com/yuvalsteuer/status/1631170448984514560",
+      "hnUrl": "https://news.ycombinator.com/item?id=34992517",
+      "author": "yuvalsteuer",
+      "points": 6,
+      "comments": 1,
+      "matchedKeyword": "build in public",
+      "summary": "6 points and 1 comments on twitter.com."
+    },
+    {
+      "title": "Hashtag Buildinpublic",
+      "link": "https://buildinpublic.com/",
+      "hnUrl": "https://news.ycombinator.com/item?id=28181602",
+      "author": "claudiulodro",
+      "points": 5,
+      "comments": 0,
+      "matchedKeyword": "build in public",
+      "summary": "5 points and 0 comments on buildinpublic.com."
+    },
+    {
+      "title": "Show HN: I built a fun, free tool to help you build in public",
+      "link": "https://www.sqwodgame.com",
+      "hnUrl": "https://news.ycombinator.com/item?id=31823570",
+      "author": "thewakka1",
+      "points": 4,
+      "comments": 0,
+      "matchedKeyword": "build in public",
+      "summary": "4 points and 0 comments on sqwodgame.com."
+    },
+    {
+      "title": "Ask HN: Best build in public/regular updates blogs?",
+      "link": "https://news.ycombinator.com/item?id=47641458",
+      "hnUrl": "https://news.ycombinator.com/item?id=47641458",
+      "author": "suralind",
+      "points": 3,
+      "comments": 3,
+      "matchedKeyword": "build in public",
+      "summary": "I’m looking for any blogs or other places where folks share regular updates about their companies&#x2F;projects over time. I know there’s big community on Twitter, but that’s mostly bragging about revenue. I’m slightly …"
+    },
+    {
+      "title": "No One Builds in Public",
+      "link": "https://laike9m.com/blog/no-one-builds-in-public,160/",
+      "hnUrl": "https://news.ycombinator.com/item?id=41513367",
+      "author": "laike9m",
+      "points": 3,
+      "comments": 2,
+      "matchedKeyword": "build in public",
+      "summary": "3 points and 2 comments on laike9m.com."
+    },
+    {
+      "title": "Build In Public: Learn how to build an audience by building in public",
+      "link": "https://www.buildinpublic.xyz/",
+      "hnUrl": "https://news.ycombinator.com/item?id=31368131",
+      "author": "memorable",
+      "points": 3,
+      "comments": 0,
+      "matchedKeyword": "build in public",
+      "summary": "3 points and 0 comments on buildinpublic.xyz."
+    }
+  ]
+}

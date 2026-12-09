@@ -1,0 +1,14 @@
+{
+  "fetchedAt": "2026-06-21T14:22:19.443Z",
+  "direction": "SEO与内容营销",
+  "keywords": [
+    "SEO for solo founder",
+    "content marketing without budget"
+  ],
+  "sources": [
+    "https://hn.algolia.com/api/v1/search?query=SEO+for+solo+founder&tags=story&hitsPerPage=10",
+    "https://hn.algolia.com/api/v1/search?query=content+marketing+without+budget&tags=story&hitsPerPage=10"
+  ],
+  "count": 0,
+  "posts": []
+}

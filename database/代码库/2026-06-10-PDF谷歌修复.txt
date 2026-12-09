@@ -1,0 +1,46 @@
+
+请按谷歌审计报告的要求修复 bulletwork-repo/charge-decode/refund-guide-pro.md 文件，然后重新生成PDF覆盖桌面旧文件。
+
+【A组 - 发布前必须修复】
+
+1. 修复Wells Fargo电话号码错误（第13页）
+   当前：1-800-937-2000
+   改为：1-800-642-4720
+   这是Wells Fargo信用卡客服的正确号码。不要用TD Bank的号码。
+
+2. 在Tip 8末尾（第16页）添加FCBA警告框：
+   "> ⚠️ Important: While calling your bank is fast, only a written dispute mailed to the billing inquiries address within 60 days of the statement date legally preserves your rights under the Fair Credit Billing Act."
+
+3. 修改Template 1的"Who to Send It To"部分（第8页）：
+   当前：Use the address on your statement or the bank's website.
+   改为：Mail this to your card issuer's Billing Inquiries address on your statement. Do NOT send it to the payment address where you mail checks. Sending disputes to the wrong address may delay or void your FCBA rights.
+
+4. 将第1页底部孤立的"Refund Difficulty Key"标题移到第2页顶部，紧挨着Key定义表格上方。
+
+5. 修复DAILYPAY条目表格对齐问题（第2页）：确保DAILYPAY行的Charge Type和Refund Difficulty列与其他行对齐。
+
+6. 确认第17页URL为 https://glq-api.asia/charge-decode/
+
+【B组 - 可后续改进】
+7. 不做其他修改。
+
+【PDF生成参数 - 解决文本截断的关键】
+生成PDF时使用以下参数：
+- 页面大小：A4
+- 左边距：25mm
+- 右边距：25mm
+- 上边距：20mm
+- 下边距：20mm
+- 确保第8-11页争议信模板的所有句子完整显示，右侧不被裁切
+
+【生成后自检】
+必须逐页检查：
+1. 第8-11页模板句子完整，无截断
+2. 5套模板的Disclaimer均以"your bank before sending."结尾
+3. 第13页Wells Fargo号码为1-800-642-4720
+4. 第16页有FCBA警告框
+5. 第8页Template 1有"NOT the payment address"警告
+6. 第2页Refund Difficulty Key在表格上方
+7. 第2页DAILYPAY对齐正常
+
+完成后告诉我每项自检结果，以及新PDF文件大小。

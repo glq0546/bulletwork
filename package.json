@@ -1,10 +1,5 @@
 {
-  "scripts": {
-    "check:jsonld": "node tools/check-jsonld.mjs",
-    "audit:seo": "node tools/audit-seo.mjs",
-    "audit:links": "node tools/audit-links.mjs"
-  },
   "dependencies": {
-    "https-proxy-agent": "^9.1.0"
+    "pdfkit": "^0.19.0"
   }
 }

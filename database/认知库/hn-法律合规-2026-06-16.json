@@ -1,0 +1,16 @@
+{
+  "fetchedAt": "2026-06-16T15:38:42.701Z",
+  "direction": "一人公司法律合规",
+  "keywords": [
+    "solo founder legal compliance",
+    "YMYL content guidelines",
+    "digital product legal disclaimer"
+  ],
+  "sources": [
+    "https://hn.algolia.com/api/v1/search?query=solo+founder+legal+compliance&tags=story&hitsPerPage=10",
+    "https://hn.algolia.com/api/v1/search?query=YMYL+content+guidelines&tags=story&hitsPerPage=10",
+    "https://hn.algolia.com/api/v1/search?query=digital+product+legal+disclaimer&tags=story&hitsPerPage=10"
+  ],
+  "count": 0,
+  "posts": []
+}

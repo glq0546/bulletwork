@@ -1,0 +1,33 @@
+请对比以下两份数据，逐条检查PDF中的商户代码翻译是否准确。
+
+【数据源1：我们的20篇文章标准翻译】
+从 bulletwork-repo/charge-decode/pages/ 目录下所有HTML文件中提取商户代码和翻译：
+1. APLPRINCES = Apple iCloud/Apple Services
+2. AMZN MKTP = Amazon Marketplace (third-party seller)
+3. SQ * = Square (point-of-sale payment processor)
+4. INTUIT *QB = QuickBooks (Intuit accounting software)
+5. MSFT * = Microsoft (subscription/purchase)
+6. GOOGLE *TEMPORARY HOLD = Google verification hold (not a real charge)
+7. PYPL = PayPal (payment processor)
+8. DRI* = Digital River (software payment processor)
+9. POS DEBIT = Point of Sale Debit (in-person card transaction)
+10. GOOGLE *YOUTUBE = YouTube Premium
+11. DRI*AVAST SOFTWARE = Avast Antivirus (billed through Digital River)
+12. PAYPAL *NETFLIX = Netflix (billed through PayPal)
+13. MICROSOFT*365 = Microsoft 365 (Office apps + OneDrive)
+14. ADOBE CREATIVE CLOUD = Adobe Creative Cloud
+15. LINKEDIN PREMIUM = LinkedIn Premium Career/Business
+16. SPOTIFY USA = Spotify Premium
+17. HULU.COM = Hulu Streaming
+18. GODADDY.COM = GoDaddy (domain/hosting)
+19. UBER TRIP = Uber (ride or Uber Eats)
+20. FOREIGN TRANSACTION FEE = Bank fee for international purchases (1-3%)
+
+【数据源2：PDF中的100+商户代码】
+从 bulletwork-repo/charge-decode/refund-guide-pro.md 中提取模块一的所有商户代码条目。
+
+【审核要求】
+1. 对于数据源1中已有的20个条目，检查PDF中的翻译是否与标准翻译一致
+2. 对于数据源1中没有的补充条目，用你的知识判断翻译是否准确
+3. 如有不一致或错误，列出具体条目和修正建议
+4. 最后汇总：多少个条目准确 / 多少个有问题 / 多少个无法验证

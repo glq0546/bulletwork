@@ -1,0 +1,35 @@
+请对 ChargeDecode 项目执行 P1-A 修复，完成以下5项任务。
+
+项目路径：C:\Users\Administrator\Desktop\bulletwork-repo\charge-decode\
+
+【任务1：统一视觉风格】
+检查 pages\ 目录下所有20篇文章的配色方案。要求：
+- 所有页面统一使用白底(#ffffff) + 紫色点缀(#a855f7 / #9333ea)配色
+- 检查以下偏离的页面并修复：
+  - hulu.html（绿色主题 → 改为紫色）
+  - google-temp-hold.html（蓝色主题 → 改为紫色）
+  - 其他使用非标准配色的页面
+- 统一使用 light-100(#f8f9fa)、light-300(#e5e7eb)、accent-600(#9333ea) 作为辅助色
+
+【任务2：补全缺失的合规声明】
+检查 pages\ 目录下所有文章，确保每篇都包含：
+"Based on community reports. This is not financial or legal advice. Verify with your bank."
+- 以下文章已知缺少合规声明：pypl.html、linkedin-premium.html、spotify-usa.html、foreign-transaction-fee.html、msft-charge.html、dri.html、dri-avast.html
+- 在每篇文章底部添加声明（放在Disclaimer区块内）
+
+【任务3：修复Report Error功能】
+将所有文章中的Report Error链接统一改为：
+<a href="mailto:decode@glq-api.asia?subject=Report%20Error%20-%20[MERCHANT_NAME]">📝 Report an error</a>
+其中 [MERCHANT_NAME] 替换为各文章的实际商户名。
+
+【任务4：补充缺失的OG/Twitter Card标签】
+检查 pages\ 目录下所有文章，确保每篇的 <head> 中都包含完整的OG标签（og:title、og:description、og:type、og:url、og:site_name）和Twitter Card标签（twitter:card、twitter:title、twitter:description）。
+已知缺失页面：msft-charge.html、pypl.html、linkedin-premium.html、spotify-usa.html、foreign-transaction-fee.html
+
+【任务5：统一Schema标记】
+检查 pages\ 目录下所有文章：
+- 每篇都必须包含FAQPage Schema（JSON-LD格式，含3个问答）
+- 每篇都必须包含Article Schema（JSON-LD格式）
+已知无Schema页面：pypl.html、linkedin-premium.html、spotify-usa.html、foreign-transaction-fee.html、aplprinces.html
+
+完成后部署到Vercel：cd "C:\Users\Administrator\Desktop\bulletwork-repo" && vercel --prod --yes

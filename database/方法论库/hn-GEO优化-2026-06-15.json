@@ -1,0 +1,119 @@
+{
+  "fetchedAt": "2026-06-15T15:21:44.393Z",
+  "direction": "GEO与AI搜索优化",
+  "keywords": [
+    "GEO optimization",
+    "Generative Engine Optimization",
+    "AI search ranking",
+    "AI overviews optimization"
+  ],
+  "sources": [
+    "https://hn.algolia.com/api/v1/search?query=GEO+optimization&tags=story&hitsPerPage=10",
+    "https://hn.algolia.com/api/v1/search?query=Generative+Engine+Optimization&tags=story&hitsPerPage=10",
+    "https://hn.algolia.com/api/v1/search?query=AI+search+ranking&tags=story&hitsPerPage=10",
+    "https://hn.algolia.com/api/v1/search?query=AI+overviews+optimization&tags=story&hitsPerPage=10"
+  ],
+  "count": 10,
+  "posts": [
+    {
+      "title": "How Generative Engine Optimization (GEO) rewrites the rules of search",
+      "link": "https://a16z.com/geo-over-seo/",
+      "hnUrl": "https://news.ycombinator.com/item?id=44133279",
+      "author": "eutropheon",
+      "points": 70,
+      "comments": 43,
+      "matchedKeyword": "GEO optimization",
+      "summary": "70 points and 43 comments on a16z.com."
+    },
+    {
+      "title": "Generative Engine Optimization (Geo) Rewrites the Rules of Search",
+      "link": "https://a16z.com/geo-over-seo/",
+      "hnUrl": "https://news.ycombinator.com/item?id=44118796",
+      "author": "mobilio",
+      "points": 4,
+      "comments": 0,
+      "matchedKeyword": "GEO optimization",
+      "summary": "4 points and 0 comments on a16z.com."
+    },
+    {
+      "title": "Geo Optimization and Evidentiary Contamination",
+      "link": "https://www.aivojournal.org/geo-optimization-and-evidentiary-contamination/",
+      "hnUrl": "https://news.ycombinator.com/item?id=46827492",
+      "author": "businessmate",
+      "points": 1,
+      "comments": 1,
+      "matchedKeyword": "GEO optimization",
+      "summary": "1 points and 1 comments on aivojournal.org."
+    },
+    {
+      "title": "Generative Engine Optimization (GEO): A technical blueprint for ranking in LLMs",
+      "link": "https://blog.vect.pro/generative-engine-optimization-guide",
+      "hnUrl": "https://news.ycombinator.com/item?id=46290040",
+      "author": "MMAFRAZ",
+      "points": 1,
+      "comments": 1,
+      "matchedKeyword": "GEO optimization",
+      "summary": "1 points and 1 comments on blog.vect.pro."
+    },
+    {
+      "title": "Show HN: Argeo – AI Visibility and Generative Engine Optimization (Geo) Advisory",
+      "link": "https://www.argeo.ai/en",
+      "hnUrl": "https://news.ycombinator.com/item?id=47077314",
+      "author": "faruk_tugtekin",
+      "points": 1,
+      "comments": 0,
+      "matchedKeyword": "GEO optimization",
+      "summary": "Hi HN, I'm Faruk, founder of ARGEO (argeo.ai).We're an advisory firm focused on AI visibility and Generative Engine Optimization (GEO) — helping brands manage how AI systems like ChatGPT, Claude, and Gemini interpret an…"
+    },
+    {
+      "title": "Generative Engine Optimization (Geo): A Blueprint for Ranking in AI Search",
+      "link": "https://blog.vect.pro/generative-engine-optimization-guide",
+      "hnUrl": "https://news.ycombinator.com/item?id=46302973",
+      "author": "MMAFRAZ",
+      "points": 1,
+      "comments": 0,
+      "matchedKeyword": "GEO optimization",
+      "summary": "1 points and 0 comments on blog.vect.pro."
+    },
+    {
+      "title": "Show HN: Amplift – AI agent for influencer marketing, GEO, and social listening",
+      "link": "https://amplift.ai/",
+      "hnUrl": "https://news.ycombinator.com/item?id=46236991",
+      "author": "dora_wu",
+      "points": 3,
+      "comments": 1,
+      "matchedKeyword": "GEO optimization",
+      "summary": "Hey HN, I'm building Amplift, an AI agent that combines influencer marketing, generative engine optimization (GEO), social listening, and AI writing into one conversational interface.Instead of juggling 5+ tools, you ca…"
+    },
+    {
+      "title": "Show HN: I built GEOfast to make your websites readable by AI",
+      "link": "https://geofast.me",
+      "hnUrl": "https://news.ycombinator.com/item?id=45517846",
+      "author": "glossardi",
+      "points": 2,
+      "comments": 1,
+      "matchedKeyword": "GEO optimization",
+      "summary": "It's a single, asynchronous JavaScript snippet you add to your site's <head>. It automatically converts it to clean Markdown, and makes it available for generative engines to consume.Think of it as creating a compliant,…"
+    },
+    {
+      "title": "Show HN: Bloq.ink – autonomous content pipeline (SEO and GEO for AI search)",
+      "link": "https://bloq.ink",
+      "hnUrl": "https://news.ycombinator.com/item?id=47429149",
+      "author": "dspv",
+      "points": 1,
+      "comments": 0,
+      "matchedKeyword": "GEO optimization",
+      "summary": "Hey guys. I built this to solve my own problem — as a solo founder I needed consistent content but couldn't afford the time or a team.The pipeline: keyword research → brief → Writer → Critic → Editor (up to 5 rounds) → …"
+    },
+    {
+      "title": "Show HN: We're cracking the AI discoverability code",
+      "link": "https://withnaya.framer.website/",
+      "hnUrl": "https://news.ycombinator.com/item?id=43087446",
+      "author": "Creator-io",
+      "points": 1,
+      "comments": 0,
+      "matchedKeyword": "GEO optimization",
+      "summary": "Hey HN,We’ve been watching how AI models like ChatGPT, Claude, Perplexity, and Google’s AI-generated search results are reshaping how people find information. Traditional SEO isn’t enough anymore—brands need to be optim…"
+    }
+  ]
+}

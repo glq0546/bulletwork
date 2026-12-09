@@ -1,0 +1,20 @@
+请对 ChargeDecode 项目执行 P1-B 修复，完成以下3项任务。
+
+项目路径：C:\Users\Administrator\Desktop\bulletwork-repo\charge-decode\
+
+【任务1：修复内链URL不一致】
+检查所有文章底部的 Related Articles 链接：
+- 将 adobe-creative-cloud.html 的链接目标改为 adobe-cc.html（实际文件名）
+- 确保所有内链指向的URL在 sitemap.xml 中真实存在
+- 确保所有内链使用相对路径（如 href="aplprinces.html"）而非绝对路径
+
+【任务2：修复首页A-Z索引】
+将 index.html 中A-Z索引的锚点链接（href="#A"）改为真实页面链接。
+当前已覆盖字母：A、D、F、G、H、I、L、M、P、S、U
+- 每个已覆盖字母下方添加对应文章的真实链接
+- 例如：字母A下方链接 href="pages/aplprinces.html"、href="pages/amzn-mktp.html"、href="pages/adobe-cc.html"
+
+【任务3：修复logo.png 404】
+如果 pages\ 目录下没有 logo.png 文件，在每篇文章的Schema JSON-LD中删除或注释掉引用logo.png的行。或者创建一个简单的logo占位文件。
+
+完成后部署到Vercel：cd "C:\Users\Administrator\Desktop\bulletwork-repo" && vercel --prod --yes

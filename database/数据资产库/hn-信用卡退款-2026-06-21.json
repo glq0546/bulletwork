@@ -1,0 +1,57 @@
+{
+  "fetchedAt": "2026-06-21T14:22:19.443Z",
+  "direction": "信用卡退款与争议",
+  "keywords": [
+    "credit card dispute",
+    "unauthorized charge",
+    "chargeback tips"
+  ],
+  "sources": [
+    "https://hn.algolia.com/api/v1/search?query=credit+card+dispute&tags=story&hitsPerPage=10",
+    "https://hn.algolia.com/api/v1/search?query=unauthorized+charge&tags=story&hitsPerPage=10",
+    "https://hn.algolia.com/api/v1/search?query=chargeback+tips&tags=story&hitsPerPage=10"
+  ],
+  "count": 4,
+  "posts": [
+    {
+      "title": "Ask HN: How can I win more chargebacks?",
+      "link": "https://news.ycombinator.com/item?id=15250625",
+      "hnUrl": "https://news.ycombinator.com/item?id=15250625",
+      "author": "corywatilo",
+      "points": 12,
+      "comments": 9,
+      "matchedKeyword": "chargeback tips",
+      "summary": "In running my online subscription business over the past 7 years, I have about a 33% success rate at winning chargebacks. This is pathetic, given my business is legit, we have solid terms of service, an easy refund poli…"
+    },
+    {
+      "title": "Hardware: 7 Tips to Reduce Your Merchant Fraud and Chargebacks",
+      "link": "http://blog.trycelery.com/7-tips-to-reduce-your-merchant-fraud-and-chargebacks/",
+      "hnUrl": "https://news.ycombinator.com/item?id=9624773",
+      "author": "HackerGarth",
+      "points": 1,
+      "comments": 0,
+      "matchedKeyword": "chargeback tips",
+      "summary": "1 points and 0 comments on blog.trycelery.com."
+    },
+    {
+      "title": "Chargeflow, which taps AI to fight chargebacks, raises $14M",
+      "link": "https://techcrunch.com/2023/08/08/chargeflow-which-taps-ai-to-fight-chargebacks-raises-14m/",
+      "hnUrl": "https://news.ycombinator.com/item?id=37124883",
+      "author": "PaulHoule",
+      "points": 1,
+      "comments": 0,
+      "matchedKeyword": "chargeback tips",
+      "summary": "1 points and 0 comments on techcrunch.com."
+    },
+    {
+      "title": "Tell HN: We just got screwed by PayPal",
+      "link": "https://news.ycombinator.com/item?id=2714593",
+      "hnUrl": "https://news.ycombinator.com/item?id=2714593",
+      "author": "elb0w",
+      "points": 23,
+      "comments": 19,
+      "matchedKeyword": "chargeback tips",
+      "summary": "We are a small startup here in Northern NJ. We decided to do a deal site, even though its getting a little hairy now, this idea had some twists we thought would be nice.After designing, conceptualizing, and building the…"
+    }
+  ]
+}

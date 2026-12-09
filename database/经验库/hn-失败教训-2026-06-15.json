@@ -1,0 +1,117 @@
+{
+  "fetchedAt": "2026-06-15T15:21:44.393Z",
+  "direction": "一人公司失败教训",
+  "keywords": [
+    "shutting down project",
+    "solo founder burnout",
+    "failed launch"
+  ],
+  "sources": [
+    "https://hn.algolia.com/api/v1/search?query=shutting+down+project&tags=story&hitsPerPage=10",
+    "https://hn.algolia.com/api/v1/search?query=solo+founder+burnout&tags=story&hitsPerPage=10",
+    "https://hn.algolia.com/api/v1/search?query=failed+launch&tags=story&hitsPerPage=10"
+  ],
+  "count": 10,
+  "posts": [
+    {
+      "title": "Google shutting down Project Tango",
+      "link": "https://twitter.com/projecttango/status/941730801791549440",
+      "hnUrl": "https://news.ycombinator.com/item?id=15938923",
+      "author": "yskchu",
+      "points": 24,
+      "comments": 1,
+      "matchedKeyword": "shutting down project",
+      "summary": "24 points and 1 comments on twitter.com."
+    },
+    {
+      "title": "Facebook is developing an internet satellite after shutting down drone project",
+      "link": "https://www.theverge.com/2018/7/21/17598418/facebook-athena-internet-satellite-project-fcc",
+      "hnUrl": "https://news.ycombinator.com/item?id=17583259",
+      "author": "0xbxd",
+      "points": 6,
+      "comments": 0,
+      "matchedKeyword": "shutting down project",
+      "summary": "6 points and 0 comments on theverge.com."
+    },
+    {
+      "title": "Google shutting down Project Tango in March 2018",
+      "link": "http://www.zdnet.com/article/google-shutting-down-project-tango-in-march-2018/",
+      "hnUrl": "https://news.ycombinator.com/item?id=15939493",
+      "author": "frik",
+      "points": 3,
+      "comments": 0,
+      "matchedKeyword": "shutting down project",
+      "summary": "3 points and 0 comments on zdnet.com."
+    },
+    {
+      "title": "After 19,314 lines of code, I'm shutting down my project",
+      "link": "https://alsado.ca/posts/shutting-down-colive-values/",
+      "hnUrl": "https://news.ycombinator.com/item?id=42443286",
+      "author": "majdalsado",
+      "points": 1,
+      "comments": 1,
+      "matchedKeyword": "shutting down project",
+      "summary": "1 points and 1 comments on alsado.ca."
+    },
+    {
+      "title": "Facebook is developing an internet satellite after shutting down drone project",
+      "link": "https://www.theverge.com/2018/7/21/17598418/facebook-athena-internet-satellite-project-fcc",
+      "hnUrl": "https://news.ycombinator.com/item?id=17586657",
+      "author": "ggiaco",
+      "points": 1,
+      "comments": 0,
+      "matchedKeyword": "shutting down project",
+      "summary": "1 points and 0 comments on theverge.com."
+    },
+    {
+      "title": "Electric car company Better Place shutting down",
+      "link": "http://www.washingtonpost.com/business/technology/israeli-electric-car-company-better-place-shutting-down-ending-project-to-rid-oil-dependency/2013/05/26/a68bd812-c5e3-11e2-9cd9-3b9a22a4000a_story.html",
+      "hnUrl": "https://news.ycombinator.com/item?id=5778127",
+      "author": "mikestew",
+      "points": 2,
+      "comments": 0,
+      "matchedKeyword": "shutting down project",
+      "summary": "2 points and 0 comments on washingtonpost.com."
+    },
+    {
+      "title": "Shutting down my side project of two years",
+      "link": "http://joshsharp.com.au/blog/view/shutting-down-blasterfm",
+      "hnUrl": "https://news.ycombinator.com/item?id=5282143",
+      "author": "joshsharp",
+      "points": 180,
+      "comments": 57,
+      "matchedKeyword": "shutting down project",
+      "summary": "180 points and 57 comments on joshsharp.com.au."
+    },
+    {
+      "title": "Google’s parent firm is shutting down Loon connectivity project",
+      "link": "https://techcrunch.com/2021/01/21/google-alphabet-is-shutting-down-loon-internet/",
+      "hnUrl": "https://news.ycombinator.com/item?id=25866785",
+      "author": "jmsflknr",
+      "points": 30,
+      "comments": 9,
+      "matchedKeyword": "shutting down project",
+      "summary": "30 points and 9 comments on techcrunch.com."
+    },
+    {
+      "title": "Shutting down a side project, my experience",
+      "link": "http://bachle.me",
+      "hnUrl": "https://news.ycombinator.com/item?id=5314735",
+      "author": "bmle",
+      "points": 26,
+      "comments": 23,
+      "matchedKeyword": "shutting down project",
+      "summary": "26 points and 23 comments on bachle.me."
+    },
+    {
+      "title": "The China Project Shutting Down",
+      "link": "https://thechinaproject.com/2023/11/06/some-sad-news/",
+      "hnUrl": "https://news.ycombinator.com/item?id=38661751",
+      "author": "DriftRegion",
+      "points": 4,
+      "comments": 1,
+      "matchedKeyword": "shutting down project",
+      "summary": "4 points and 1 comments on thechinaproject.com."
+    }
+  ]
+}

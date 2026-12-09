@@ -1,0 +1,20 @@
+Please generate 10 new, clean, white-and-purple HTML articles now. Here are the 10 target merchant descriptors formatted exactly as requested:
+
+1) BILL.COM (B2B payment processing descriptor)
+2) STK* / SHUTTERSTOCK (Shutterstock stock photo annual subscription trap)
+3) FNDSTREET / FUNDSTREET (Charity recurring donation billing trap)
+4) NYT* / NYTIMES (New York Times difficult subscription cancellation)
+5) DRI*PANDASECURITY (Panda Antivirus billed through Digital River)
+6) APL*ITUNES.COM/BILL (Apple iTunes confusing general billing code)
+7) MSFT *XBOX GAME PASS (Xbox Game Pass duplicate or sibling billing)
+8) WP- / WP* (WordPress or WooCommerce auto-renewals)
+9) ZOOM.US (Zoom Video Communications auto-renewals)
+10) CANVA (Canva graphic design subscription)
+
+For each of these 10 files:
+- Use our standard 10-module English consumer-help layout.
+- Implement our honest privacy & rights disclaimer in the footer.
+- Ensure the CTA links point strictly to: https://decodeglq.gumroad.com/l/charge-decoder-pro.
+- Update sitemap.xml to include these 10 new pages with lastmod date set to 2026-06-15.
+- Update robots.txt to point to this sitemap.
+- Run 'vercel --prod --yes' to deploy.

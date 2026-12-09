@@ -1,0 +1,33 @@
+打开 C:\Users\Administrator\Desktop\bulletwork-repo\charge-decode\refund-guide-pro.md
+
+逐条修正以下内容（只改指定条目，不改文件其他部分）：
+
+修正1：GOOGLE *TEMPORARY HOLD
+找到包含 "GOOGLE *TEMPORARY HOLD" 和 "Google (Pending)" 的行
+替换为：| GOOGLE *TEMPORARY HOLD | Google verification hold (not a real charge) | Hold | Easy |
+
+修正2：FOREIGN TRANSACTION FEE
+找到包含 "FOREIGN TRANSACTION FEE" 和 "Your Bank" 的行
+替换为：| FOREIGN TRANSACTION FEE | Bank fee for international purchases (1-3%) | Fee | Hard |
+
+修正3：DRI*AVAST SOFTWARE
+找到包含 "DRI*AVAST" 的行
+替换为：| DRI*AVAST SOFTWARE | Avast Antivirus (billed through Digital River) | Subscription | Medium |
+
+修正4：ADOBE CREATIVE CLOUD
+找到包含 "ADOBE CREATIVE CLOUD" 和 "Adobe CC" 的行
+替换为：| ADOBE CREATIVE CLOUD | Adobe Creative Cloud | Subscription | Easy |
+
+修正5：LINKEDIN PREMIUM
+找到包含 "LINKEDIN PREMIUM" 和 "LinkedIn" 的行
+替换为：| LINKEDIN PREMIUM | LinkedIn Premium (Career/Business) | Subscription | Easy |
+
+修正6：SPOTIFY USA
+找到包含 "SPOTIFY USA" 和 "Spotify" 的行
+替换为：| SPOTIFY USA | Spotify Premium | Subscription | Easy |
+
+修正7：UBER TRIP
+找到包含 "UBER TRIP" 和 "Uber" 的行
+替换为：| UBER TRIP | Uber (ride or Uber Eats) | One-time | Medium |
+
+全部修改完成后告诉我，不要修改文件其他任何内容。

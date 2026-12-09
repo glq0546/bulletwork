@@ -1,0 +1,87 @@
+{
+  "fetchedAt": "2026-06-15T15:21:44.393Z",
+  "direction": "一人公司法律合规",
+  "keywords": [
+    "solo founder legal compliance",
+    "YMYL content guidelines",
+    "digital product legal disclaimer"
+  ],
+  "sources": [
+    "https://hn.algolia.com/api/v1/search?query=solo+founder+legal+compliance&tags=story&hitsPerPage=10",
+    "https://hn.algolia.com/api/v1/search?query=YMYL+content+guidelines&tags=story&hitsPerPage=10",
+    "https://hn.algolia.com/api/v1/search?query=digital+product+legal+disclaimer&tags=story&hitsPerPage=10"
+  ],
+  "count": 7,
+  "posts": [
+    {
+      "title": "Ask HN: GDPR in 2022 – What do I need to know as a solo founder?",
+      "link": "https://news.ycombinator.com/item?id=33191701",
+      "hnUrl": "https://news.ycombinator.com/item?id=33191701",
+      "author": "vfc1",
+      "points": 64,
+      "comments": 78,
+      "matchedKeyword": "solo founder legal compliance",
+      "summary": "It looks like things have been getting worst on the GDPR front, for what I can tell.I am getting messages from users telling me that that can't use my service because things like Google Fonts and Google Analytics have b…"
+    },
+    {
+      "title": "Show HN: AI Tool to Simplify EU Regulatory Compliance (Solo Founder Journey)",
+      "link": "https://news.ycombinator.com/item?id=42472053",
+      "hnUrl": "https://news.ycombinator.com/item?id=42472053",
+      "author": "gapeslape",
+      "points": 11,
+      "comments": 2,
+      "matchedKeyword": "solo founder legal compliance",
+      "summary": "Hi HN,I’m a solo founder, and I’ve been working on an AI tool that helps companies and organizations navigate and comply with EU regulations. The platform leverages AI to provide insights, research capabilities, and com…"
+    },
+    {
+      "title": "Automated Legal&Compliance",
+      "link": "https://news.ycombinator.com/item?id=22375098",
+      "hnUrl": "https://news.ycombinator.com/item?id=22375098",
+      "author": "maciej_t",
+      "points": 1,
+      "comments": 0,
+      "matchedKeyword": "solo founder legal compliance",
+      "summary": "Guys, quick idea validation - a service that provides you with fully GDPR & CCPA compliant Terms of Service, Privacy Policy and Cookie Policy. This could be a workflow: 1) You submit your URL & basic info (e.g. how paym…"
+    },
+    {
+      "title": "Show HN: PDR AI – Open-source startup accelerator engine for non-technical chaos",
+      "link": "https://github.com/Deodat-Lawson/LaunchStack",
+      "hnUrl": "https://news.ycombinator.com/item?id=47374271",
+      "author": "DaggerDreaming",
+      "points": 2,
+      "comments": 1,
+      "matchedKeyword": "solo founder legal compliance",
+      "summary": "Show HN: PDR AI – Open-source startup accelerator engine for non-technical chaos (marketing, PRDs, onboarding)A couple weeks ago I shared PDR AI as an open-source tool for startup doc mess[](https:&#x2F;&#x2F;news.ycomb…"
+    },
+    {
+      "title": "Flying Solo Is an Unfair Advantage",
+      "link": "https://news.ycombinator.com/item?id=40971200",
+      "hnUrl": "https://news.ycombinator.com/item?id=40971200",
+      "author": "keely",
+      "points": 5,
+      "comments": 1,
+      "matchedKeyword": "solo founder legal compliance",
+      "summary": "I've always wanted to build and sell my own software.But I imagined nasty things like taxes, legal, support, and maintenance coming my way. I would be taken to jail for accidentally violating some esoteric tax regulatio…"
+    },
+    {
+      "title": "Show HN: Open-source compliance-as-code for crypto projects",
+      "link": "https://github.com/ShorPay/shor-compliance",
+      "hnUrl": "https://news.ycombinator.com/item?id=44697890",
+      "author": "daivikgoel",
+      "points": 7,
+      "comments": 2,
+      "matchedKeyword": "solo founder legal compliance",
+      "summary": "Hey Everyone! Avi and I (in the current YC S25 Batch) noticed how fragmented crypto compliance is with rules changing constantly, vary by region, and force developers and legal teams into a scramble.So we hacked togethe…"
+    },
+    {
+      "title": "All-in-one 32-in touch display piano (Mozart Piano)",
+      "link": "https://www.youtube.com/channel/UCm8fVcHzGuag8Bg3YVJbblg",
+      "hnUrl": "https://news.ycombinator.com/item?id=42496674",
+      "author": "imeduardog",
+      "points": 3,
+      "comments": 1,
+      "matchedKeyword": "digital product legal disclaimer",
+      "summary": "My name is Eduardo and I wanted to share I project I worked on between Dec 2020 and Dec 2024.Mozart is an all-in-one touch display piano. It is a digital piano with a 32-in touch display that powers a music-specific sof…"
+    }
+  ]
+}

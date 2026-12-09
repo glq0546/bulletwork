@@ -1,0 +1,79 @@
+{
+  "fetchedAt": "2026-06-23T15:50:51.475Z",
+  "direction": "GEO与AI搜索优化",
+  "keywords": [
+    "GEO optimization",
+    "Generative Engine Optimization",
+    "AI search ranking",
+    "AI overviews optimization"
+  ],
+  "sources": [
+    "https://hn.algolia.com/api/v1/search?query=GEO+optimization&tags=story&hitsPerPage=10",
+    "https://hn.algolia.com/api/v1/search?query=Generative+Engine+Optimization&tags=story&hitsPerPage=10",
+    "https://hn.algolia.com/api/v1/search?query=AI+search+ranking&tags=story&hitsPerPage=10",
+    "https://hn.algolia.com/api/v1/search?query=AI+overviews+optimization&tags=story&hitsPerPage=10"
+  ],
+  "count": 6,
+  "posts": [
+    {
+      "title": "Show HN: Hikoo – Track and optimize how AI search engines talk about your brand",
+      "link": "https://www.tryhikoo.com/en/",
+      "hnUrl": "https://news.ycombinator.com/item?id=47006581",
+      "author": "Niout",
+      "points": 2,
+      "comments": 2,
+      "matchedKeyword": "AI overviews optimization",
+      "summary": "Hey HN! We're building Hikoo, a GEO (Generative Engine Optimization) platform for businesses that want to understand and improve how they appear in AI-powered search (ChatGPT, Perplexity, Gemini, Google AI Overviews).Th…"
+    },
+    {
+      "title": "Show HN: BetterAEO – Measure AI search readiness and get AI recommendations",
+      "link": "https://betteraeo.com/",
+      "hnUrl": "https://news.ycombinator.com/item?id=44981064",
+      "author": "mukul767",
+      "points": 1,
+      "comments": 2,
+      "matchedKeyword": "AI overviews optimization",
+      "summary": "Hi HN,I’m launching betterAEO, a tool we’ve been building to help websites understand and improve how they appear in AI-generated answers from tools like ChatGPT, Google AI Overviews, Perplexity, and Claude.The motivati…"
+    },
+    {
+      "title": "Show HN: GetGPTScore – one-time check for your brand's AI visibility (ChatGPT)",
+      "link": "https://news.ycombinator.com/item?id=44890930",
+      "hnUrl": "https://news.ycombinator.com/item?id=44890930",
+      "author": "nobench",
+      "points": 1,
+      "comments": 0,
+      "matchedKeyword": "AI overviews optimization",
+      "summary": "I’ve been tinkering with AI search optimization and noticed a gap: most brands have no idea whether they show up when someone asks ChatGPT (or other LLMs) for relevant recommendations.If you’re invisible there, you’re i…"
+    },
+    {
+      "title": "Show HN: Relai-SDK – simulate → evaluate → optimize AI agents",
+      "link": "https://github.com/relai-ai/relai-sdk",
+      "hnUrl": "https://news.ycombinator.com/item?id=45723102",
+      "author": "sfeizi",
+      "points": 5,
+      "comments": 0,
+      "matchedKeyword": "AI overviews optimization",
+      "summary": "What relai-sdk is an open-source toolkit for making AI agents reliable via a complete learning loop: simulate → evaluate → optimize.Why Agent runs are stochastic; tool-calls fail; hard to reproduce, measure, and fix at …"
+    },
+    {
+      "title": "Show HN: Zero-downtime Kubernetes workload migration using CRIU",
+      "link": "https://cast.ai/solutions/container-live-migration/",
+      "hnUrl": "https://news.ycombinator.com/item?id=45277865",
+      "author": "Rainniis",
+      "points": 2,
+      "comments": 0,
+      "matchedKeyword": "AI overviews optimization",
+      "summary": "We've been working on container live migration for Kubernetes - moving running pods between nodes with zero downtime, preserving memory state, network connections, and process state.The problem: Traditional Kubernetes e…"
+    },
+    {
+      "title": "Hey HN – Metrx, scorecard for AI agents to understand and optimize their worth",
+      "link": "https://news.ycombinator.com/item?id=47354839",
+      "hnUrl": "https://news.ycombinator.com/item?id=47354839",
+      "author": "ckpark123",
+      "points": 1,
+      "comments": 0,
+      "matchedKeyword": "AI overviews optimization",
+      "summary": "The problem I kept hitting: I'm a solo founder running AI agents (Codex, Claude Code, custom pipelines) across my projects. I could see my total LLM bill. But I couldn't answer the question that actually matters: which …"
+    }
+  ]
+}

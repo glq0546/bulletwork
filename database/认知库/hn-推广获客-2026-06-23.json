@@ -1,0 +1,27 @@
+{
+  "fetchedAt": "2026-06-23T15:50:51.475Z",
+  "direction": "推广获客与冷启动",
+  "keywords": [
+    "reddit marketing",
+    "first paying customer",
+    "build in public"
+  ],
+  "sources": [
+    "https://hn.algolia.com/api/v1/search?query=reddit+marketing&tags=story&hitsPerPage=10",
+    "https://hn.algolia.com/api/v1/search?query=first+paying+customer&tags=story&hitsPerPage=10",
+    "https://hn.algolia.com/api/v1/search?query=build+in+public&tags=story&hitsPerPage=10"
+  ],
+  "count": 1,
+  "posts": [
+    {
+      "title": "Show HN: Bowora – A launchpad for build-in-public founders",
+      "link": "https://bowora.com",
+      "hnUrl": "https://news.ycombinator.com/item?id=48628883",
+      "author": "Nimaaksoy",
+      "points": 5,
+      "comments": 0,
+      "matchedKeyword": "build in public",
+      "summary": "5 points and 0 comments on bowora.com."
+    }
+  ]
+}

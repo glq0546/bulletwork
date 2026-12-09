@@ -1,0 +1,117 @@
+{
+  "fetchedAt": "2026-06-16T15:38:42.701Z",
+  "direction": "信用卡退款与争议",
+  "keywords": [
+    "credit card dispute",
+    "unauthorized charge",
+    "chargeback tips"
+  ],
+  "sources": [
+    "https://hn.algolia.com/api/v1/search?query=credit+card+dispute&tags=story&hitsPerPage=10",
+    "https://hn.algolia.com/api/v1/search?query=unauthorized+charge&tags=story&hitsPerPage=10",
+    "https://hn.algolia.com/api/v1/search?query=chargeback+tips&tags=story&hitsPerPage=10"
+  ],
+  "count": 10,
+  "posts": [
+    {
+      "title": "Report: Unauthorized phone charges cost Americans $2 billion a year",
+      "link": "http://www.cnn.com/2011/US/07/13/phone.charges/",
+      "hnUrl": "https://news.ycombinator.com/item?id=2763307",
+      "author": "d0ne",
+      "points": 2,
+      "comments": 0,
+      "matchedKeyword": "unauthorized charge",
+      "summary": "2 points and 0 comments on cnn.com."
+    },
+    {
+      "title": "Can Washington Charge Unauthorized Downloaders With Tax Evasion? ",
+      "link": "http://techdirt.com/article.php?sid=20090602/2349035107",
+      "hnUrl": "https://news.ycombinator.com/item?id=641509",
+      "author": "vaksel",
+      "points": 1,
+      "comments": 0,
+      "matchedKeyword": "unauthorized charge",
+      "summary": "1 points and 0 comments on techdirt.com."
+    },
+    {
+      "title": "Stripe is about to refund €147k worth of payments to my all of my customers",
+      "link": "https://news.ycombinator.com/item?id=34271815",
+      "hnUrl": "https://news.ycombinator.com/item?id=34271815",
+      "author": "lucas_adlp",
+      "points": 288,
+      "comments": 175,
+      "matchedKeyword": "unauthorized charge",
+      "summary": "As it seemingly stands, it looks like Stripe is about to refund €147.000,00 worth of payments to my all of my customers due to 2 account closures (customers that have already received their orders).I have been running 2…"
+    },
+    {
+      "title": "Tell HN: Considering legal action against Stripe",
+      "link": "https://news.ycombinator.com/item?id=36542371",
+      "hnUrl": "https://news.ycombinator.com/item?id=36542371",
+      "author": "gurgunday",
+      "points": 64,
+      "comments": 47,
+      "matchedKeyword": "unauthorized charge",
+      "summary": "Like many others, they just permanently damaged our platform by closing our account without notice. It's plain sad considering how much we've worked on it — for more than 2 years as a team of 2 college students.Despite …"
+    },
+    {
+      "title": "Tell HN: Amazon allows unauthorized parties to use credit cards",
+      "link": "https://news.ycombinator.com/item?id=32469633",
+      "hnUrl": "https://news.ycombinator.com/item?id=32469633",
+      "author": "nateb2022",
+      "points": 30,
+      "comments": 21,
+      "matchedKeyword": "unauthorized charge",
+      "summary": "About three weeks ago I noticed an unauthorized charge on my Discover card from Amazon -- I have the Discover mobile app and get instant notifications for every transaction. I immediately froze my account. After contact…"
+    },
+    {
+      "title": "Tell HN: Worst AWS service and support team experience",
+      "link": "https://news.ycombinator.com/item?id=31928266",
+      "hnUrl": "https://news.ycombinator.com/item?id=31928266",
+      "author": "citguru",
+      "points": 27,
+      "comments": 20,
+      "matchedKeyword": "unauthorized charge",
+      "summary": "Its been about 10 hours now that our core business operations is down because AWS security system decided that our account has unauthorized service usage and place a restriction on some part of services we can have acce…"
+    },
+    {
+      "title": "Ask HN: Unrecognized Google Cloud charge – scared to chargeback",
+      "link": "https://news.ycombinator.com/item?id=23378512",
+      "hnUrl": "https://news.ycombinator.com/item?id=23378512",
+      "author": "throwaway2019V",
+      "points": 20,
+      "comments": 13,
+      "matchedKeyword": "unauthorized charge",
+      "summary": "Hi all, updated with the same question.ORIGINAL: I recently found a charge from Google Cloud on my credit card statement (small charge ~$20) that I didn't recognize. Asked friends + family, no one has used my card. Chec…"
+    },
+    {
+      "title": "Ask HN: How to get back my domains with Porkbun after fraudulent dispute",
+      "link": "https://news.ycombinator.com/item?id=40869579",
+      "hnUrl": "https://news.ycombinator.com/item?id=40869579",
+      "author": "shlomo_z",
+      "points": 13,
+      "comments": 3,
+      "matchedKeyword": "unauthorized charge",
+      "summary": "Hi, I have been using Porkbun domains for almost a year, and have been really happy. Until, recently, I ran into an issue. My friend paid for a domain for me using his credit card. At the time, I didn't think twice. But…"
+    },
+    {
+      "title": "Ask HN: Anyone had their Cloudflare credit card information stolen recently?",
+      "link": "https://news.ycombinator.com/item?id=33725598",
+      "hnUrl": "https://news.ycombinator.com/item?id=33725598",
+      "author": "ftufek",
+      "points": 12,
+      "comments": 1,
+      "matchedKeyword": "unauthorized charge",
+      "summary": "I just noticed that there was an unauthorized charge on my company debit card that was only used at Cloudflare.Thankfully it was declined because they had the wrong expiration date, but it's really strange to me, especi…"
+    },
+    {
+      "title": "Stripe closed our non-profit's account with 0%",
+      "link": "https://news.ycombinator.com/item?id=47095657",
+      "hnUrl": "https://news.ycombinator.com/item?id=47095657",
+      "author": "littlesteps",
+      "points": 9,
+      "comments": 12,
+      "matchedKeyword": "unauthorized charge",
+      "summary": "I'm writing in desperation after our non-profit organization's account, Little Steps Foundation, was suddenly closed by Stripe. They are now holding $5,398.92 in crucial donation funds, and we've only received automated…"
+    }
+  ]
+}

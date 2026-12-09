@@ -1,0 +1,27 @@
+请用Python生成一份全新的PDF，保存到桌面覆盖旧文件。不要用MD转PDF的自动转换方式。
+
+【步骤1：读取源文件】
+读取 C:\Users\Administrator\Desktop\bulletwork-repo\charge-decode\refund-guide-pro.md 的全部内容。
+
+【步骤2：用Python手动渲染PDF】
+使用Python的 reportlab 库或 fpdf 库，直接渲染PDF。
+
+关键排版参数：
+- A4纸大小
+- 左边距30mm，右边距30mm
+- 上边距20mm，下边距20mm
+- 正文区域宽度不超过A4纸宽度的60%，确保任何情况下都不会被裁切
+- 长句子自动折行，绝不允许超出右侧边界
+
+【步骤3：强制页面排版】
+- Refund Difficulty Key标题必须和它的定义表格在同一个页面上，不允许分页分离
+
+【步骤4：生成后自检】
+PDF生成后逐页检查：
+1. 第8-11页争议信模板所有句子完整，无右侧裁切
+2. 5套模板的Disclaimer均以"your bank before sending."结尾
+3. Refund Difficulty Key标题和定义表格在同一页
+
+完成后告诉我：
+1. 文件大小
+2. 自检结果（特别是截断问题是否彻底解决）

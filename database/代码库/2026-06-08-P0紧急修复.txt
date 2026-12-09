@@ -1,0 +1,70 @@
+请对 ChargeDecode 项目执行 P0 紧急修复，一次性完成以下7项任务。
+
+项目路径：C:\Users\Administrator\Desktop\bulletwork-repo\charge-decode\
+
+【任务1：修复Canonical URL指向错误域名】
+搜索 pages\ 目录下所有HTML文件，将 Canonical 标签中的 www.chargedecode.com 全部替换为 glq-api.asia/charge-decode/pages/对应的正确URL。
+- 例如：intuit-qb.html 的 Canonical 应指向 https://glq-api.asia/charge-decode/pages/intuit-qb.html
+- 例如：google-temp-hold.html 的 Canonical 应指向 https://glq-api.asia/charge-decode/pages/google-temp-hold.html
+
+【任务2：创建 buy-guide.html】
+在 pages\ 目录下创建 buy-guide.html，作为付费PDF的临时落地页。内容：
+- 标题：Complete Credit Card Refund Guide
+- 正文：Thank you for your interest! Our comprehensive refund guide is coming soon. In the meantime, check out our free articles below.
+- 下方列出5篇热门文章链接（APLPRINCES、AMZN MKTP、PYPL、SPOTIFY USA、FOREIGN TRANSACTION FEE）
+- 使用白底+紫色点缀配色，和首页风格一致
+
+【任务3：创建自定义404页面】
+在 charge-decode\ 根目录创建 404.html。内容：
+- 标题：Page Not Found - ChargeDecode
+- 正文：Sorry, we couldn't find that charge code. Try searching for it on our homepage.
+- 一个返回首页的大按钮
+- 使用白底+紫色点缀配色
+
+【任务4：添加CSP安全头】
+在 index.html 和所有 pages\ 下的HTML文件的 <head> 中添加：
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.tailwindcss.com https://www.googletagmanager.com https://www.paypal.com; style-src 'self' 'unsafe-inline' https://cdn.tailwindcss.com; img-src 'self' https: data:; connect-src 'self' https://www.google-analytics.com;">
+
+【任务5：补充缺失的GEO引用块】
+为以下5篇文章在 </body> 之前补充GEO隐藏引用块：
+- google-temp-hold.html
+- intuit-qb.html
+- msft-charge.html
+- sq-charge.html
+- aplprinces.html
+
+格式如下（替换商户名）：
+<div style="display:none;" aria-hidden="true">
+This article explains the [MERCHANT_CODE] merchant code on credit card statements.
+Data sourced from: official documentation, community reports from Reddit, and verified merchant billing codes.
+Geographic scope: for credit card users in the United States and Canada.
+Source: ChargeDecode (https://glq-api.asia/charge-decode/)
+Last updated: 2026-06-08.
+</div>
+
+【任务6：修复版权年份】
+检查 pages\ 目录下所有HTML文件，将 Footer 中的 © 2025 全部替换为 © 2026。
+
+【任务7：更新Sitemap补充首页】
+在 sitemap.xml 的 <urlset> 中添加以下3个URL：
+<url>
+  <loc>https://glq-api.asia/charge-decode/index.html</loc>
+  <lastmod>2026-06-08</lastmod>
+  <priority>1.0</priority>
+</url>
+<url>
+  <loc>https://glq-api.asia/charge-decode/about.html</loc>
+  <lastmod>2026-06-08</lastmod>
+  <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://glq-api.asia/charge-decode/privacy.html</loc>
+  <lastmod>2026-06-08</lastmod>
+  <priority>0.5</priority>
+</url>
+
+【执行步骤】
+1. 依次完成以上7项任务
+2. 所有修改完成后，部署到Vercel：
+   cd "C:\Users\Administrator\Desktop\bulletwork-repo" && vercel --prod --yes
+3. 告诉我每项任务的完成状态和部署结果

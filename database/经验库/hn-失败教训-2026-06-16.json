@@ -1,0 +1,117 @@
+{
+  "fetchedAt": "2026-06-16T15:38:42.701Z",
+  "direction": "一人公司失败教训",
+  "keywords": [
+    "shutting down project",
+    "solo founder burnout",
+    "failed launch"
+  ],
+  "sources": [
+    "https://hn.algolia.com/api/v1/search?query=shutting+down+project&tags=story&hitsPerPage=10",
+    "https://hn.algolia.com/api/v1/search?query=solo+founder+burnout&tags=story&hitsPerPage=10",
+    "https://hn.algolia.com/api/v1/search?query=failed+launch&tags=story&hitsPerPage=10"
+  ],
+  "count": 10,
+  "posts": [
+    {
+      "title": "I've been fighting with burnout for 18 years",
+      "link": "https://news.ycombinator.com/item?id=44623075",
+      "hnUrl": "https://news.ycombinator.com/item?id=44623075",
+      "author": "ianberdin",
+      "points": 7,
+      "comments": 8,
+      "matchedKeyword": "solo founder burnout",
+      "summary": "I’ve been programming for 18 years and have run into all sorts of problems. But probably the most important and hardest one—the biggest bottleneck for me, and I think for many others—is that the body has its limits. It’…"
+    },
+    {
+      "title": "How do solo founders avoid burning out early?",
+      "link": "https://news.ycombinator.com/item?id=45289657",
+      "hnUrl": "https://news.ycombinator.com/item?id=45289657",
+      "author": "paulwilsonn",
+      "points": 3,
+      "comments": 0,
+      "matchedKeyword": "solo founder burnout",
+      "summary": "I’ve noticed many solo founders (myself included once) hit a wall not because of funding, but because of isolation and burnout.Curious what’s worked for you:Do you rely on communities?Hire earlier?Or just push through u…"
+    },
+    {
+      "title": "Ask HN: Career paths when you've been disillusioned by the software dev process?",
+      "link": "https://news.ycombinator.com/item?id=31043717",
+      "hnUrl": "https://news.ycombinator.com/item?id=31043717",
+      "author": "Trasmatta",
+      "points": 34,
+      "comments": 32,
+      "matchedKeyword": "solo founder burnout",
+      "summary": "I'm 10 years into my career, and I'm very tired of team based software development. I still enjoy programming but I've come to dread almost everything surrounding it.My work &#x2F; life balance is decent, I work for a p…"
+    },
+    {
+      "title": "Ask HN: How do you design your week routine?",
+      "link": "https://news.ycombinator.com/item?id=39939444",
+      "hnUrl": "https://news.ycombinator.com/item?id=39939444",
+      "author": "eltonlin",
+      "points": 2,
+      "comments": 0,
+      "matchedKeyword": "solo founder burnout",
+      "summary": "TL;DR: I feel very insecure whenever I hear about founders who work extremely hard, because I simply can't do the sameAs a solo founder, I really want to succeed, yet everytime I work too hard, I burn out. To combat tha…"
+    },
+    {
+      "title": "Show HN: Partner – An AI co-founder that remembers you",
+      "link": "https://getpartner.ai",
+      "hnUrl": "https://news.ycombinator.com/item?id=46656593",
+      "author": "ianberdin",
+      "points": 1,
+      "comments": 0,
+      "matchedKeyword": "solo founder burnout",
+      "summary": "Hi HN,I’m a solo founder (currently running PlayCode.io). For the last few years, I’ve been battling a specific kind of burnout: the loneliness of having no one to think with.I have friends and a wife, but they aren't i…"
+    },
+    {
+      "title": "Flow state is the best pleasure in life. How to keep it sustainable?",
+      "link": "https://news.ycombinator.com/item?id=45101152",
+      "hnUrl": "https://news.ycombinator.com/item?id=45101152",
+      "author": "ianberdin",
+      "points": 1,
+      "comments": 0,
+      "matchedKeyword": "solo founder burnout",
+      "summary": "Hey HN,I'm a solo founder, software developer, and for most of my adult life, I've been trapped in a brutal cycle: intense flow state with ultra high productivity followed by total burnout. I'd work 16-hour days, feel l…"
+    },
+    {
+      "title": "5 App ideas people are asking for on Reddit right now",
+      "link": "https://news.ycombinator.com/item?id=47618992",
+      "hnUrl": "https://news.ycombinator.com/item?id=47618992",
+      "author": "MoNagm",
+      "points": 2,
+      "comments": 2,
+      "matchedKeyword": "solo founder burnout",
+      "summary": "I've been spending the last few months doing something simple — reading Reddit and HN threads where people describe problems they're actively experiencing. Not trends. Not market reports. Just real complaints.I track th…"
+    },
+    {
+      "title": "Ask HN: Burned out SaaS founder: how to go minimal",
+      "link": "https://news.ycombinator.com/item?id=30226663",
+      "hnUrl": "https://news.ycombinator.com/item?id=30226663",
+      "author": "burnedout008",
+      "points": 34,
+      "comments": 56,
+      "matchedKeyword": "solo founder burnout",
+      "summary": "Not trolling. I am a regular HN'er but throwaway account. I the solo founder of a SAAS company and personally I made $400K from the business for myself last year. I have a million dollar home. I have paid off cars. I ha…"
+    },
+    {
+      "title": "People who have seen their work destroyed in a failed rocket launch",
+      "link": "https://www.theatlantic.com/science/archive/2017/03/rocket-launch-failure-spacex-antares/520287/",
+      "hnUrl": "https://news.ycombinator.com/item?id=13939534",
+      "author": "yarapavan",
+      "points": 158,
+      "comments": 63,
+      "matchedKeyword": "failed launch",
+      "summary": "158 points and 63 comments on theatlantic.com."
+    },
+    {
+      "title": "Post mortem of a failed HackerNews launch",
+      "link": "http://www.gigpeppers.com/post-mortem-of-a-failed-hackernews-launch/",
+      "hnUrl": "https://news.ycombinator.com/item?id=4847665",
+      "author": "gingerjoos",
+      "points": 150,
+      "comments": 101,
+      "matchedKeyword": "failed launch",
+      "summary": "150 points and 101 comments on gigpeppers.com."
+    }
+  ]
+}

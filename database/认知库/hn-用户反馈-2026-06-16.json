@@ -1,0 +1,47 @@
+{
+  "fetchedAt": "2026-06-16T15:38:42.701Z",
+  "direction": "用户反馈与评价收集",
+  "keywords": [
+    "solo founder collecting feedback",
+    "gumroad reviews strategy",
+    "early user feedback"
+  ],
+  "sources": [
+    "https://hn.algolia.com/api/v1/search?query=solo+founder+collecting+feedback&tags=story&hitsPerPage=10",
+    "https://hn.algolia.com/api/v1/search?query=gumroad+reviews+strategy&tags=story&hitsPerPage=10",
+    "https://hn.algolia.com/api/v1/search?query=early+user+feedback&tags=story&hitsPerPage=10"
+  ],
+  "count": 3,
+  "posts": [
+    {
+      "title": "Show HN: Spanly - See what AI agents do inside your MCP server",
+      "link": "https://spanly.com/",
+      "hnUrl": "https://news.ycombinator.com/item?id=48489664",
+      "author": "timq",
+      "points": 1,
+      "comments": 2,
+      "matchedKeyword": "solo founder collecting feedback",
+      "summary": "Hi HN, I'm Tim, solo founder of Spanly (https:&#x2F;&#x2F;spanly.com). I spent the last year working on MCP gateways, and debugging them with nothing better than HTTP-level APM was painful. Spanly runs its own MCP serve…"
+    },
+    {
+      "title": "Show HN: I built a way to validate new ideas before you launch on Product Hunt",
+      "link": "https://hackstarters.com/",
+      "hnUrl": "https://news.ycombinator.com/item?id=40341548",
+      "author": "danielkempe",
+      "points": 2,
+      "comments": 1,
+      "matchedKeyword": "early user feedback",
+      "summary": "Submit your new ideas Get early users and feedback Validate your ideas Meet potential angel investors Launch on Product Hunt"
+    },
+    {
+      "title": "Show HN: PullMaster – Recommends code reviewers from your repo history",
+      "link": "https://news.ycombinator.com/item?id=47160745",
+      "hnUrl": "https://news.ycombinator.com/item?id=47160745",
+      "author": "justinko",
+      "points": 2,
+      "comments": 0,
+      "matchedKeyword": "early user feedback",
+      "summary": "I've been a developer for 20+ years and reviewer selection has been a recurring problem at every company I've worked at. Either you're a CODEOWNER getting spammed on every PR, or you're in Slack trying to find someone w…"
+    }
+  ]
+}

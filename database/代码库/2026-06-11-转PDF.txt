@@ -1,0 +1,13 @@
+1. 打开 C:\Users\Administrator\.claude\settings.json，把内容显示出来。
+
+2. 不管配置文件有什么问题，先执行以下命令把MD转成PDF：
+
+先安装 Pandoc（如果还没装）：
+npm install -g pandoc
+
+然后执行转换：
+pandoc "C:\Users\Administrator\Desktop\bulletwork-repo\charge-decode\refund-guide-pro.md" -o "C:\Users\Administrator\Desktop\ChargeDecode-Refund-Guide-Pro.pdf" --pdf-engine=xelatex
+
+完成后告诉我：
+- PDF文件是否已保存到桌面
+- 文件路径和大小

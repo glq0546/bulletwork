@@ -1,0 +1,40 @@
+请对 ChargeDecode 项目执行 P2 优化，一次性完成以下6项任务。
+
+项目路径：C:\Users\Administrator\Desktop\bulletwork-repo\charge-decode\
+
+【任务1：CSS外部化】
+- 分析 pages\ 目录下所有文章的内联CSS样式，提取公共样式
+- 在 charge-decode\ 根目录创建 styles.css 文件，包含所有公共样式（白底配色、卡片样式、引用样式、FAQ折叠样式等）
+- 将所有文章页面的内联 <style> 块替换为 <link rel="stylesheet" href="../styles.css">
+- 注意：首页 index.html 使用Tailwind CDN，不替换
+
+【任务2：添加HSTS安全头】
+在 index.html 和所有文章页面的 <head> 中添加：
+<meta http-equiv="Strict-Transport-Security" content="max-age=31536000; includeSubDomains">
+
+【任务3：为CDN资源添加SRI校验】
+将所有页面中的 Tailwind CSS CDN 引用添加 integrity 属性：
+<script src="https://cdn.tailwindcss.com" integrity="sha384-..." crossorigin="anonymous"></script>
+如果无法获取正确的SRI哈希值，则添加 crossorigin="anonymous" 属性
+
+【任务4：邮箱防爬处理】
+将 about.html 和 privacy.html 中的明文邮箱地址（如 hello@glq-api.asia、privacy@glq-api.asia）改为HTML实体编码或JavaScript动态渲染，防止被爬虫抓取。
+
+【任务5：首页补充Canonical和OG标签】
+在 index.html 的 <head> 中添加：
+<link rel="canonical" href="https://glq-api.asia/charge-decode/">
+<meta property="og:title" content="ChargeDecode - Decode Your Credit Card Charges">
+<meta property="og:description" content="Find out what those cryptic merchant names on your credit card statement really mean.">
+<meta property="og:url" content="https://glq-api.asia/charge-decode/">
+<meta property="og:site_name" content="ChargeDecode">
+
+【任务6：创建HTML版站点地图】
+在 charge-decode\ 根目录创建 sitemap-page.html。
+内容：
+- 标题：Site Map - ChargeDecode
+- 按字母顺序列出全部20篇文章的链接
+- 包含首页、关于页、隐私政策页的链接
+- 使用白底+紫色点缀配色
+- 在首页Footer中添加指向 sitemap-page.html 的链接
+
+完成后部署到Vercel：cd "C:\Users\Administrator\Desktop\bulletwork-repo" && vercel --prod --yes

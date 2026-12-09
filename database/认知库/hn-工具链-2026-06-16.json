@@ -1,0 +1,117 @@
+{
+  "fetchedAt": "2026-06-16T15:38:42.701Z",
+  "direction": "独立开发者工具链",
+  "keywords": [
+    "indie developer tool stack",
+    "free AI tools for solo founder",
+    "low cost SaaS infrastructure"
+  ],
+  "sources": [
+    "https://hn.algolia.com/api/v1/search?query=indie+developer+tool+stack&tags=story&hitsPerPage=10",
+    "https://hn.algolia.com/api/v1/search?query=free+AI+tools+for+solo+founder&tags=story&hitsPerPage=10",
+    "https://hn.algolia.com/api/v1/search?query=low+cost+SaaS+infrastructure&tags=story&hitsPerPage=10"
+  ],
+  "count": 10,
+  "posts": [
+    {
+      "title": "An AI That Writes, Schedules and Posts Content for Solo Founders – Hands-Free",
+      "link": "https://news.ycombinator.com/item?id=42865793",
+      "hnUrl": "https://news.ycombinator.com/item?id=42865793",
+      "author": "samehsbs",
+      "points": 1,
+      "comments": 0,
+      "matchedKeyword": "free AI tools for solo founder",
+      "summary": "Hey HN,As a solo founder, I struggled to keep my LinkedIn personal page and product blog active while running my business. So, I’m building an AI-powered tool that:Understands your brand & products automatically to crea…"
+    },
+    {
+      "title": "Solo founder here – shipped after months of grinding. Thoughts?",
+      "link": "https://news.ycombinator.com/item?id=46357729",
+      "hnUrl": "https://news.ycombinator.com/item?id=46357729",
+      "author": "innovalabs",
+      "points": 2,
+      "comments": 2,
+      "matchedKeyword": "free AI tools for solo founder",
+      "summary": "I am a solo founder, I finally got this thing live: ArahiAI, a no-code platform for building AI agents. You describe what you need in plain English, connect to tools like Gmail or Slack (over 2800 apps), and it creates …"
+    },
+    {
+      "title": "Show HN: Free AI Email Newsletter Generator",
+      "link": "https://www.aiemailnewsletter.com",
+      "hnUrl": "https://news.ycombinator.com/item?id=45633363",
+      "author": "ignalex",
+      "points": 3,
+      "comments": 3,
+      "matchedKeyword": "free AI tools for solo founder",
+      "summary": "Hello dear Hackernews Community, I'm Alex and I’m an indiehacker building products as a solo founder for a wide audience. I had been dreaming about this for nearly six months and this is my story: I was a C-level execut…"
+    },
+    {
+      "title": "Show HN: Scout0 – Learn from AI code reviews, don't just copy fixes",
+      "link": "https://scout0.com",
+      "hnUrl": "https://news.ycombinator.com/item?id=45699272",
+      "author": "everaur",
+      "points": 2,
+      "comments": 0,
+      "matchedKeyword": "free AI tools for solo founder",
+      "summary": "Hiya HN,I built Scout, an AI code review tool that helps you learn instead of just patch code.Tools like ChatGPT or Copilot make it really easy to get working code. But it's also easy to skip understanding! You paste, i…"
+    },
+    {
+      "title": "Show HN: Actionable AI for Founders: Turning Ideas into Shippable Plans",
+      "link": "https://intutivai.com",
+      "hnUrl": "https://news.ycombinator.com/item?id=44897476",
+      "author": "macraft",
+      "points": 2,
+      "comments": 0,
+      "matchedKeyword": "free AI tools for solo founder",
+      "summary": "Hello HN,I'm a solo founder, and for years, I've seen a recurring problem in the startup world: while AI has made brainstorming incredibly accessible, the output is often a raw, unstructured chat transcript. Great for i…"
+    },
+    {
+      "title": "Ask HN: Would an AI That Writes, Schedules and Posts Content Help Solo Founders?",
+      "link": "https://news.ycombinator.com/item?id=42866025",
+      "hnUrl": "https://news.ycombinator.com/item?id=42866025",
+      "author": "samehsbs",
+      "points": 1,
+      "comments": 2,
+      "matchedKeyword": "free AI tools for solo founder",
+      "summary": "Hey HN,As a solo founder, I struggled to keep my LinkedIn personal page and product blog active while running my business. So, I’m validating an idea for an AI-powered tool that:Understands your brand & products automat…"
+    },
+    {
+      "title": "Show HN: BrainGrid – The AI Product Planner: Structure Your Ideas for AI",
+      "link": "https://www.braingrid.ai/blog/ai-product-planner",
+      "hnUrl": "https://news.ycombinator.com/item?id=46964575",
+      "author": "acossta",
+      "points": 5,
+      "comments": 0,
+      "matchedKeyword": "free AI tools for solo founder",
+      "summary": "Hi HN,I’m Nico, one of the co-founders of BrainGrid.We built this after spending the last year building software almost entirely with AI coding tools like Claude Code and Cursor. Writing code was fast. Finishing anythin…"
+    },
+    {
+      "title": "Show HN: Forezia – Free AI Forecasting for Small Shopify Stores",
+      "link": "https://news.ycombinator.com/item?id=44287314",
+      "hnUrl": "https://news.ycombinator.com/item?id=44287314",
+      "author": "luistatera",
+      "points": 2,
+      "comments": 1,
+      "matchedKeyword": "free AI tools for solo founder",
+      "summary": "I built Forezia to help small Shopify merchants stop guessing what to reorder. https:&#x2F;&#x2F;www.forezia.comIt’s a free tool — no login, no app install. Just upload your Shopify CSV, confirm your email, and get a cl…"
+    },
+    {
+      "title": "Show HN: A labelling tool to easily extract and label Wikipedia data",
+      "link": "https://news.ycombinator.com/item?id=29595512",
+      "hnUrl": "https://news.ycombinator.com/item?id=29595512",
+      "author": "mariarmestre",
+      "points": 116,
+      "comments": 13,
+      "matchedKeyword": "free AI tools for solo founder",
+      "summary": "Hi HN! I am Maria, solo founder of DataQA (https:&#x2F;&#x2F;dataqa.ai&#x2F;), a tool to search and label documents for various NLP tasks (e.g. entity extraction, entity linking, etc).I have worked as a data scientist a…"
+    },
+    {
+      "title": "Show HN: Indie AI Directory – A Curated List of Indie AI Tools",
+      "link": "https://indieai.directory/",
+      "hnUrl": "https://news.ycombinator.com/item?id=47131976",
+      "author": "kristoff0601",
+      "points": 2,
+      "comments": 0,
+      "matchedKeyword": "free AI tools for solo founder",
+      "summary": "I’m the maker of Indie AI Directory — a purpose-built catalog that highlights independent AI tools, startups, APIs, and experiments built by makers who aren’t backed by big funds or traditional marketplaces.What It IsIn…"
+    }
+  ]
+}

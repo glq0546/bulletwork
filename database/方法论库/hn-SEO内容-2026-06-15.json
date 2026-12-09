@@ -1,0 +1,115 @@
+{
+  "fetchedAt": "2026-06-15T15:21:44.393Z",
+  "direction": "SEO与内容营销",
+  "keywords": [
+    "SEO for solo founder",
+    "content marketing without budget"
+  ],
+  "sources": [
+    "https://hn.algolia.com/api/v1/search?query=SEO+for+solo+founder&tags=story&hitsPerPage=10",
+    "https://hn.algolia.com/api/v1/search?query=content+marketing+without+budget&tags=story&hitsPerPage=10"
+  ],
+  "count": 10,
+  "posts": [
+    {
+      "title": "Ask HN: Best SEO tools for solo founder?",
+      "link": "https://news.ycombinator.com/item?id=39717427",
+      "hnUrl": "https://news.ycombinator.com/item?id=39717427",
+      "author": "b20000",
+      "points": 3,
+      "comments": 2,
+      "matchedKeyword": "SEO for solo founder",
+      "summary": "3 points and 2 comments on news.ycombinator.com."
+    },
+    {
+      "title": "Show HN: I made an affordable SEO tool for Startup Founders",
+      "link": "https://ranqio.com",
+      "hnUrl": "https://news.ycombinator.com/item?id=42207212",
+      "author": "lisboua",
+      "points": 1,
+      "comments": 2,
+      "matchedKeyword": "SEO for solo founder",
+      "summary": "I launched my second product last month (October).Ranqio was born to be an easy and affordable SEO tool for startup solofounders like me.Here is the background:I'm not an SEO expert, and I don't have +$100 to use a robu…"
+    },
+    {
+      "title": "Recommend Project Management (Game Development) Software for a Solo Founder",
+      "link": "https://news.ycombinator.com/item?id=21360818",
+      "hnUrl": "https://news.ycombinator.com/item?id=21360818",
+      "author": "Blakestr",
+      "points": 3,
+      "comments": 1,
+      "matchedKeyword": "SEO for solo founder",
+      "summary": "I've been developing in the Unreal engine (VR) part time for the past three years. I'm at the point where my startup needs to have something to transition to where other developers can jump on board and work on it.When …"
+    },
+    {
+      "title": "Ask HN: How to learn to sell?",
+      "link": "https://news.ycombinator.com/item?id=33224240",
+      "hnUrl": "https://news.ycombinator.com/item?id=33224240",
+      "author": "rasulkireev",
+      "points": 355,
+      "comments": 150,
+      "matchedKeyword": "SEO for solo founder",
+      "summary": "Hey HN,I am a solo founder that just finished writing code for my project (MVP) and am ready to find clients.- for the sake of the question, my clients will be small physical businesses. Think, Family Doctor's Office, L…"
+    },
+    {
+      "title": "Show HN: Jottings; Anti-social microblog for your thoughts",
+      "link": "https://jottings.me/",
+      "hnUrl": "https://news.ycombinator.com/item?id=46242071",
+      "author": "vishalvshekkar",
+      "points": 28,
+      "comments": 16,
+      "matchedKeyword": "SEO for solo founder",
+      "summary": "I built Jottings because I was tired of my own thoughts getting trapped inside algorithmic feeds where I had to perform. There was a huge mental load before posting something on X or Instagram.Every time I wanted to sha…"
+    },
+    {
+      "title": "Show HN: Dating website where ladies get paid",
+      "link": "https://news.ycombinator.com/item?id=4992090",
+      "hnUrl": "https://news.ycombinator.com/item?id=4992090",
+      "author": "wiradikusuma",
+      "points": 11,
+      "comments": 14,
+      "matchedKeyword": "SEO for solo founder",
+      "summary": "Happy new year fellow HNers! This is my first Show HN... and it's a dating website. The crowd here is not my target market, so I'm not looking for SEO/traffic, but looking for feedbacks. Lots of it. I'm fully prepared t…"
+    },
+    {
+      "title": "Why Are SaaS Boilerplates Still This Expensive? So I Built My Own",
+      "link": "https://news.ycombinator.com/item?id=44452742",
+      "hnUrl": "https://news.ycombinator.com/item?id=44452742",
+      "author": "Shreyan19",
+      "points": 3,
+      "comments": 0,
+      "matchedKeyword": "SEO for solo founder",
+      "summary": "Hey HN,I've been building indie SaaS products for a while now, and one thing kept bugging me:Why are SaaS boilerplates so damn expensive — and still so incomplete?$199 for boilerplates that don’t even include payments?S…"
+    },
+    {
+      "title": "Show HN: Why Are SaaS Boilerplates Still This Expensive? So I Built My Own",
+      "link": "https://saasrocket.pro",
+      "hnUrl": "https://news.ycombinator.com/item?id=44479824",
+      "author": "Shreyan19",
+      "points": 2,
+      "comments": 0,
+      "matchedKeyword": "SEO for solo founder",
+      "summary": "I've been building indie SaaS products for a while now, and one thing kept bugging me:Why are SaaS boilerplates so damn expensive — and still so incomplete?$199 for boilerplates that don’t even include payments?Some don…"
+    },
+    {
+      "title": "Ask HN: How much should a bootstrapper spend to give an idea a fair shot?",
+      "link": "https://news.ycombinator.com/item?id=47439168",
+      "hnUrl": "https://news.ycombinator.com/item?id=47439168",
+      "author": "shadabshs",
+      "points": 1,
+      "comments": 1,
+      "matchedKeyword": "SEO for solo founder",
+      "summary": "I have been rethinking the ultra-lean version of bootstrapping&#x2F;indiehackingRecently I had a call with an SEO professional to review the SEO efforts for my product. One thing it reinforced for me is that some parts …"
+    },
+    {
+      "title": "Ask HN: Is it still worth building an AI tools directory in 2026?",
+      "link": "https://news.ycombinator.com/item?id=46689626",
+      "hnUrl": "https://news.ycombinator.com/item?id=46689626",
+      "author": "NewWebDev",
+      "points": 1,
+      "comments": 0,
+      "matchedKeyword": "SEO for solo founder",
+      "summary": "I’m thinking about building an AI tools directory &#x2F; navigation site, but I’m honestly unsure if it’s still worth doing at this stage. The space feels very crowded, and many large directories already have strong SEO…"
+    }
+  ]
+}

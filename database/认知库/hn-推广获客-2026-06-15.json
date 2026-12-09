@@ -1,0 +1,117 @@
+{
+  "fetchedAt": "2026-06-15T15:21:44.393Z",
+  "direction": "推广获客与冷启动",
+  "keywords": [
+    "reddit marketing",
+    "first paying customer",
+    "build in public"
+  ],
+  "sources": [
+    "https://hn.algolia.com/api/v1/search?query=reddit+marketing&tags=story&hitsPerPage=10",
+    "https://hn.algolia.com/api/v1/search?query=first+paying+customer&tags=story&hitsPerPage=10",
+    "https://hn.algolia.com/api/v1/search?query=build+in+public&tags=story&hitsPerPage=10"
+  ],
+  "count": 10,
+  "posts": [
+    {
+      "title": "SaaS Founders Don't Realize the Power of Reddit for Marketing, if it's used well",
+      "link": "https://www.alextmoriarty.com/blog/reddit-for-content-marketing-everything-youll-want-to-know",
+      "hnUrl": "https://news.ycombinator.com/item?id=35539697",
+      "author": "alextmoriarty",
+      "points": 6,
+      "comments": 4,
+      "matchedKeyword": "reddit marketing",
+      "summary": "6 points and 4 comments on alextmoriarty.com."
+    },
+    {
+      "title": "The Sleazy World of Reddit Marketing, Everything Is Fake",
+      "link": "https://larslofgren.com/reddit-marketing/",
+      "hnUrl": "https://news.ycombinator.com/item?id=41397559",
+      "author": "skilled",
+      "points": 5,
+      "comments": 1,
+      "matchedKeyword": "reddit marketing",
+      "summary": "5 points and 1 comments on larslofgren.com."
+    },
+    {
+      "title": "Marketing Reddit: Have an Awesome Product and Tie it to a Fantastic Brand",
+      "link": "http://thestartupfoundry.com/2011/03/17/marketing-reddit-have-an-awesome-product-and-tie-it-to-a-fantastic-brand/",
+      "hnUrl": "https://news.ycombinator.com/item?id=2337687",
+      "author": "g0atbutt",
+      "points": 3,
+      "comments": 2,
+      "matchedKeyword": "reddit marketing",
+      "summary": "3 points and 2 comments on thestartupfoundry.com."
+    },
+    {
+      "title": "Using AI Agents to Flood Reddit with Marketing Slop",
+      "link": "https://gizmodo.com/oh-no-this-startup-is-using-ai-agents-to-flood-reddit-with-marketing-slop-2000548827",
+      "hnUrl": "https://news.ycombinator.com/item?id=42677734",
+      "author": "elorant",
+      "points": 3,
+      "comments": 0,
+      "matchedKeyword": "reddit marketing",
+      "summary": "3 points and 0 comments on gizmodo.com."
+    },
+    {
+      "title": "YC funds AI-powered Reddit marketing bot",
+      "link": "https://www.ycombinator.com/launches/Mmb-casixty-your-reddit-marketing-agent-for-technical-audiences",
+      "hnUrl": "https://news.ycombinator.com/item?id=43027023",
+      "author": "jackienotchan",
+      "points": 2,
+      "comments": 5,
+      "matchedKeyword": "reddit marketing",
+      "summary": "2 points and 5 comments on ycombinator.com."
+    },
+    {
+      "title": "Show HN: I built SupaRedd, Reddit marketing with power of human-like AI",
+      "link": "https://suparedd.com/",
+      "hnUrl": "https://news.ycombinator.com/item?id=45452219",
+      "author": "uaghazade",
+      "points": 2,
+      "comments": 3,
+      "matchedKeyword": "reddit marketing",
+      "summary": "2 points and 3 comments on suparedd.com."
+    },
+    {
+      "title": "AI-powered Reddit marketing for indie founders",
+      "link": "https://simplemarketing.tech",
+      "hnUrl": "https://news.ycombinator.com/item?id=44982881",
+      "author": "Georgii007",
+      "points": 2,
+      "comments": 3,
+      "matchedKeyword": "reddit marketing",
+      "summary": "2 points and 3 comments on simplemarketing.tech."
+    },
+    {
+      "title": "Show HN: Redplus – A browser extension for better Reddit marketing",
+      "link": "https://redplus.ai/",
+      "hnUrl": "https://news.ycombinator.com/item?id=42514062",
+      "author": "EasyComment",
+      "points": 2,
+      "comments": 0,
+      "matchedKeyword": "reddit marketing",
+      "summary": "Hi HN! I built Redplus to help developers and creators better monitor and engage with Reddit discussions. It's a free browser extension that combines keyword monitoring with AI assistance.Core features: - Automated keyw…"
+    },
+    {
+      "title": "Outside the Box Reddit Marketing Agency",
+      "link": "https://redditgrowth.com/",
+      "hnUrl": "https://news.ycombinator.com/item?id=42336489",
+      "author": "eminaslan",
+      "points": 2,
+      "comments": 0,
+      "matchedKeyword": "reddit marketing",
+      "summary": "2 points and 0 comments on redditgrowth.com."
+    },
+    {
+      "title": "How to Do Reddit Marketing?",
+      "link": "https://haveyouheard.io/blog/how-to-do-reddit-marketing",
+      "hnUrl": "https://news.ycombinator.com/item?id=42039980",
+      "author": "se7entyse7en",
+      "points": 2,
+      "comments": 0,
+      "matchedKeyword": "reddit marketing",
+      "summary": "2 points and 0 comments on haveyouheard.io."
+    }
+  ]
+}

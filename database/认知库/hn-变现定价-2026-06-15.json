@@ -1,0 +1,117 @@
+{
+  "fetchedAt": "2026-06-15T15:21:44.393Z",
+  "direction": "独立开发者变现与定价",
+  "keywords": [
+    "gumroad pricing",
+    "solo founder revenue",
+    "digital product pricing"
+  ],
+  "sources": [
+    "https://hn.algolia.com/api/v1/search?query=gumroad+pricing&tags=story&hitsPerPage=10",
+    "https://hn.algolia.com/api/v1/search?query=solo+founder+revenue&tags=story&hitsPerPage=10",
+    "https://hn.algolia.com/api/v1/search?query=digital+product+pricing&tags=story&hitsPerPage=10"
+  ],
+  "count": 10,
+  "posts": [
+    {
+      "title": "Show HN: Low-Cost Gumroad Alternative",
+      "link": "https://zylvie.com",
+      "hnUrl": "https://news.ycombinator.com/item?id=37580582",
+      "author": "boeing767",
+      "points": 4,
+      "comments": 0,
+      "matchedKeyword": "gumroad pricing",
+      "summary": "Decided to build a Gumroad alternative for creators who want to sell digital products but not give up ~14% of their margins.Gumroad's higher pricing is a result of its MoR responsibilities (e.g. helping creators with VA…"
+    },
+    {
+      "title": "New, Simplified Pricing on Gumroad: Pay Less as You Earn More",
+      "link": "https://gumroad.gumroad.com/p/new-simplified-pricing-on-gumroad-pay-less-as-you-earn-more",
+      "hnUrl": "https://news.ycombinator.com/item?id=28355509",
+      "author": "sahillavingia",
+      "points": 5,
+      "comments": 1,
+      "matchedKeyword": "gumroad pricing",
+      "summary": "5 points and 1 comments on gumroad.gumroad.com."
+    },
+    {
+      "title": "A Thought on Television Pricing, Featuring Gumroad",
+      "link": "http://amandapeyton.com/blog/2012/04/a-thought-on-television-pricing-featuring-gumroad/",
+      "hnUrl": "https://news.ycombinator.com/item?id=3853368",
+      "author": "alecperkins",
+      "points": 2,
+      "comments": 0,
+      "matchedKeyword": "gumroad pricing",
+      "summary": "2 points and 0 comments on amandapeyton.com."
+    },
+    {
+      "title": "A Penny Saved: Psychological Pricing",
+      "link": "https://medium.com/@gumroad/a-penny-saved-psychological-pricing-57e6acb3ae14?source=reading-list",
+      "hnUrl": "https://news.ycombinator.com/item?id=9422191",
+      "author": "sahillavingia",
+      "points": 1,
+      "comments": 0,
+      "matchedKeyword": "gumroad pricing",
+      "summary": "1 points and 0 comments on medium.com."
+    },
+    {
+      "title": "Show HN: Rust Guideposts – 100+ topics to help learn about Rust",
+      "link": "https://news.ycombinator.com/item?id=35521888",
+      "hnUrl": "https://news.ycombinator.com/item?id=35521888",
+      "author": "jph",
+      "points": 2,
+      "comments": 0,
+      "matchedKeyword": "gumroad pricing",
+      "summary": "I'm teaching Rust to compsci students and recent grads who are joining tech teams. I'm creating a guide of many Rust topics and their summaries.https:&#x2F;&#x2F;github.com&#x2F;sixarm&#x2F;rust-guidepostsThe guide is f…"
+    },
+    {
+      "title": "A Penny Saved: Psychological Pricing",
+      "link": "http://blog.gumroad.com/post/64417917582/a-penny-saved-psychological-pricing",
+      "hnUrl": "https://news.ycombinator.com/item?id=6574150",
+      "author": "sahillavingia",
+      "points": 83,
+      "comments": 44,
+      "matchedKeyword": "gumroad pricing",
+      "summary": "83 points and 44 comments on blog.gumroad.com."
+    },
+    {
+      "title": "The Data Behind Pay-What-You-Want Pricing",
+      "link": "http://blog.gumroad.com/post/44000438330/the-data-behind-pay-what-you-want-pricing",
+      "hnUrl": "https://news.ycombinator.com/item?id=5281656",
+      "author": "ryandelk",
+      "points": 12,
+      "comments": 1,
+      "matchedKeyword": "gumroad pricing",
+      "summary": "12 points and 1 comments on blog.gumroad.com."
+    },
+    {
+      "title": "Is Pay What You Want Pricing for You?",
+      "link": "http://blog.gumroad.com/post/75707736685/is-pay-what-you-want-pricing-for-you?hn",
+      "hnUrl": "https://news.ycombinator.com/item?id=7213573",
+      "author": "duck",
+      "points": 2,
+      "comments": 0,
+      "matchedKeyword": "gumroad pricing",
+      "summary": "2 points and 0 comments on blog.gumroad.com."
+    },
+    {
+      "title": "Is Pay What You Want Pricing For You?",
+      "link": "http://blog.gumroad.com/post/75707736685/is-pay-what-you-want-pricing-for-you",
+      "hnUrl": "https://news.ycombinator.com/item?id=7186404",
+      "author": "sahillavingia",
+      "points": 2,
+      "comments": 0,
+      "matchedKeyword": "gumroad pricing",
+      "summary": "2 points and 0 comments on blog.gumroad.com."
+    },
+    {
+      "title": "Show HN: Open-source, Self-hosted, Dockerized Gumroad alternative",
+      "link": "https://github.com/abishekmuthian/open-payment-host",
+      "hnUrl": "https://news.ycombinator.com/item?id=34084651",
+      "author": "Abishek_Muthian",
+      "points": 2,
+      "comments": 0,
+      "matchedKeyword": "gumroad pricing",
+      "summary": "As an indie I have to pay multiple commissions for selling digital items on payments hosts like Gumroad.Indies are subjected to arbitrary content censorship, Payment delays, Unfair discovery algorithms, Account banning …"
+    }
+  ]
+}

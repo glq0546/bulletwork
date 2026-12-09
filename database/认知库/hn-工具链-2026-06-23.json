@@ -1,0 +1,16 @@
+{
+  "fetchedAt": "2026-06-23T15:50:51.475Z",
+  "direction": "独立开发者工具链",
+  "keywords": [
+    "indie developer tool stack",
+    "free AI tools for solo founder",
+    "low cost SaaS infrastructure"
+  ],
+  "sources": [
+    "https://hn.algolia.com/api/v1/search?query=indie+developer+tool+stack&tags=story&hitsPerPage=10",
+    "https://hn.algolia.com/api/v1/search?query=free+AI+tools+for+solo+founder&tags=story&hitsPerPage=10",
+    "https://hn.algolia.com/api/v1/search?query=low+cost+SaaS+infrastructure&tags=story&hitsPerPage=10"
+  ],
+  "count": 0,
+  "posts": []
+}

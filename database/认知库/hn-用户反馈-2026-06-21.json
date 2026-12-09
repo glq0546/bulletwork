@@ -1,0 +1,16 @@
+{
+  "fetchedAt": "2026-06-21T14:22:19.443Z",
+  "direction": "用户反馈与评价收集",
+  "keywords": [
+    "solo founder collecting feedback",
+    "gumroad reviews strategy",
+    "early user feedback"
+  ],
+  "sources": [
+    "https://hn.algolia.com/api/v1/search?query=solo+founder+collecting+feedback&tags=story&hitsPerPage=10",
+    "https://hn.algolia.com/api/v1/search?query=gumroad+reviews+strategy&tags=story&hitsPerPage=10",
+    "https://hn.algolia.com/api/v1/search?query=early+user+feedback&tags=story&hitsPerPage=10"
+  ],
+  "count": 0,
+  "posts": []
+}

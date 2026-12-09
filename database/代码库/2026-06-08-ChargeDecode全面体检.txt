@@ -1,0 +1,63 @@
+请对 ChargeDecode 项目（https://glq-api.asia/charge-decode/）进行一次360度全面体检。不要只说好话，必须诚实、挑剔。
+
+【项目背景】
+- 定位：海外信用卡用户账单乱码翻译百科站
+- 技术：单页HTML + Tailwind CSS（CDN）+ Vercel静态部署
+- 状态：20篇文章已上线，Sitemap已提交GSC但显示"无法抓取"
+- 本地路径：C:\Users\Administrator\Desktop\bulletwork-repo\charge-decode\
+
+【审查清单 - 逐项检查，给出具体结论和证据】
+
+一、安全漏洞（重点排查）
+1. 所有页面是否使用HTTPS？HTTP请求是否自动跳转HTTPS？
+2. 依赖风险：Tailwind CSS通过CDN引入，是否有被篡改的风险？是否需要SRI校验？
+3. XSS风险：搜索框、URL参数等用户输入点是否有注入可能？
+4. 敏感信息泄露：HTML代码中是否暴露了API密钥、邮箱地址、内部路径？
+5. 点击劫持：是否缺少X-Frame-Options或CSP头？
+6. 目录遍历：尝试访问 /charge-decode/../ 、/.git/ 等路径，看是否暴露敏感文件
+7. 第三方资源：GA4、PayPal按钮等外部脚本是否加载正常？是否影响隐私合规？
+8. 表单安全：如果有任何表单，是否有CSRF保护？
+
+二、技术架构与性能
+9. 页面加载速度：首屏渲染时间、TTFB、LCP等核心指标（用Lighthouse标准）
+10. 移动端适配：在375px、768px、1024px三种宽度下是否正常显示？
+11. 代码质量：HTML标签是否正确闭合？Schema JSON-LD语法是否有效？
+12. 缓存策略：静态资源是否设置了合理的Cache-Control头？
+13. 404页面：访问不存在的URL时是否有友好的404页面？
+
+三、SEO与GEO
+14. 检查所有20篇文章的Meta标签完整性（Title、Description、OG、Twitter Card、Canonical）
+15. 检查FAQ Schema的JSON-LD语法是否正确，能否被Google正确解析
+16. Sitemap问题排查（重点）：
+    a. 线上sitemap文件是否可访问：直接访问 https://glq-api.asia/charge-decode/sitemap.xml，能否正常显示XML内容？如果显示404或报错，是什么错误？
+    b. 检查Vercel部署配置：vercel.json中是否有charge-decode目录的路由配置？是否可能把/charge-decode/下的请求错误重定向了？
+    c. 检查sitemap.xml文件：本地文件内容是否完整？XML格式是否正确（标签闭合、特殊字符转义）？URL数量是否和文章数量一致？
+    d. 模拟Google抓取：从GSC角度分析，为什么Google能访问首页但抓取sitemap失败？是文件格式问题还是路径问题？
+    e. 给出修复建议：如何让这个sitemap在GSC中从"无法抓取"变成"成功"？
+17. Robots.txt是否配置正确？是否误拦截了重要页面？
+18. 内链检查：每篇文章底部的Related Articles链接是否指向正确的URL？
+19. 首页A-Z索引是否完整覆盖20篇文章？
+20. GEO引用块：每篇文章是否包含隐藏的GEO Citation Block？
+
+四、内容与合规
+21. 随机抽查3-5篇文章，验证商户名翻译、客服电话、退款网址是否真实准确
+22. 合规声明：每篇文章是否包含"not financial or legal advice"声明？
+23. 版权年份：Footer的©年份是否为2026？
+24. Report an error链接是否存在且可用？
+25. 隐私政策页和关于页是否内容完整？
+
+五、用户体验
+26. 视觉一致性：所有页面是否统一使用白底+紫色点缀配色？
+27. 导航体验：面包屑导航是否正确？搜索框是否可用？
+28. 可访问性：按钮是否有足够的对比度？图片是否有alt文本？
+29. 断链检查：站内所有链接是否都能正常访问，没有404？
+30. CTA按钮：所有"Get the Complete Refund Guide"按钮是否存在且引导逻辑一致？
+
+【输出要求】
+- 按五个维度分组汇报
+- 每个问题标注严重程度：🔴致命 / 🟠高 / 🟡中 / 🟢低
+- 给出具体的问题URL或代码片段作为证据
+- 每个问题附带修复建议
+- 最后给出项目整体安全评分和技术健康度评分（1-10分）
+- Sitemap问题单独作为一个优先级板块，给出完整的修复步骤
+- 如果你发现任何可能导致网站被黑、数据泄露、法律风险的漏洞，请置顶标注

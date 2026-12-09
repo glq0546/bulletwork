@@ -1,0 +1,52 @@
+{
+  "fetchedAt": "2026-06-15T15:05:43.668Z",
+  "source": "https://hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=5",
+  "count": 5,
+  "posts": [
+    {
+      "title": "Firewood Splitting Simulator",
+      "link": "https://screen.toys/firewood/",
+      "hnUrl": "https://news.ycombinator.com/item?id=48471638",
+      "author": "memalign",
+      "points": 909,
+      "comments": 263,
+      "summary": "909 points and 263 comments on screen.toys."
+    },
+    {
+      "title": "Your ePub Is fine",
+      "link": "https://andreklein.net/your-epub-is-fine-kobo-disagrees-blame-adobe/",
+      "hnUrl": "https://news.ycombinator.com/item?id=48533848",
+      "author": "sohkamyung",
+      "points": 778,
+      "comments": 258,
+      "summary": "778 points and 258 comments on andreklein.net."
+    },
+    {
+      "title": "Show HN: Kage – Shadow any website to a single binary for offline viewing",
+      "link": "https://github.com/tamnd/kage",
+      "hnUrl": "https://news.ycombinator.com/item?id=48529990",
+      "author": "tamnd",
+      "points": 626,
+      "comments": 121,
+      "summary": "626 points and 121 comments on github.com."
+    },
+    {
+      "title": "Curl will not accept vulnerability reports during July 2026",
+      "link": "https://daniel.haxx.se/blog/2026/06/15/curl-summer-of-bliss/",
+      "hnUrl": "https://news.ycombinator.com/item?id=48537165",
+      "author": "secret-noun",
+      "points": 613,
+      "comments": 240,
+      "summary": "613 points and 240 comments on daniel.haxx.se."
+    },
+    {
+      "title": "Windows 11 users are tired of MS account requirements creeping into everything",
+      "link": "https://www.windowscentral.com/microsoft/windows-11/windows-11-users-are-tired-of-microsoft-account-requirements-and-workarounds",
+      "hnUrl": "https://news.ycombinator.com/item?id=48533101",
+      "author": "josephcsible",
+      "points": 483,
+      "comments": 338,
+      "summary": "483 points and 338 comments on windowscentral.com."
+    }
+  ]
+}

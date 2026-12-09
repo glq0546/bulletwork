@@ -1,0 +1,117 @@
+{
+  "fetchedAt": "2026-06-16T15:38:42.701Z",
+  "direction": "合同解读与条款翻译",
+  "keywords": [
+    "contract reading tool",
+    "lease agreement explained",
+    "legal document translation"
+  ],
+  "sources": [
+    "https://hn.algolia.com/api/v1/search?query=contract+reading+tool&tags=story&hitsPerPage=10",
+    "https://hn.algolia.com/api/v1/search?query=lease+agreement+explained&tags=story&hitsPerPage=10",
+    "https://hn.algolia.com/api/v1/search?query=legal+document+translation&tags=story&hitsPerPage=10"
+  ],
+  "count": 10,
+  "posts": [
+    {
+      "title": "Is it risky to rent a short sale condo in Naples?",
+      "link": "http://www.adeltarealty.net/blog/naples-florida-real-estate/renting-naples-short-sale-condo/",
+      "hnUrl": "https://news.ycombinator.com/item?id=1552904",
+      "author": "glenng",
+      "points": 1,
+      "comments": 0,
+      "matchedKeyword": "lease agreement explained",
+      "summary": "Today’s question from the email bag come from Michelle - “I am interested in renting a condo, however was a bit put off when the broker explained that the unit was in short sale but the lease would not be affected. It’s…"
+    },
+    {
+      "title": "Does Pre-Earned Karma on Social Blogs Have Latent Financial Value?",
+      "link": "https://news.ycombinator.com/item?id=28463162",
+      "hnUrl": "https://news.ycombinator.com/item?id=28463162",
+      "author": "cubano",
+      "points": 2,
+      "comments": 0,
+      "matchedKeyword": "lease agreement explained",
+      "summary": "Hi... cubano here on hackernews and at the risk of totally breaking all kinds of TOS agreements and such, I am declaring that I am totally flat broke at the moment [ https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=2…"
+    },
+    {
+      "title": "One wierd trick can save Californians $37",
+      "link": "https://news.ycombinator.com/item?id=33701036",
+      "hnUrl": "https://news.ycombinator.com/item?id=33701036",
+      "author": "Animats",
+      "points": 94,
+      "comments": 42,
+      "matchedKeyword": "lease agreement explained",
+      "summary": "If you're in California, you may have received a \"California Middle Class Tax Refund\" gift card, in the form of a VISA debit card. This is a \"stimulus program\" payment.The debit card comes with fees. Lots of fees. About…"
+    },
+    {
+      "title": "My startup crossed $2M/yr and now co-founder is going for a power grab",
+      "link": "https://news.ycombinator.com/item?id=36109851",
+      "hnUrl": "https://news.ycombinator.com/item?id=36109851",
+      "author": "potluckdinner",
+      "points": 34,
+      "comments": 59,
+      "matchedKeyword": "lease agreement explained",
+      "summary": "So 3 years ago, me and 4 guys start a company. Roles are as follow: CEO COO Chief Development Officer Chief UX officer (CUXO) Chief Data officer (Me)Everyone is 20% owner.Currently my team has 9 people. Chief UX officer…"
+    },
+    {
+      "title": "Ask HN: Carolynn Levy of YC said Not paying Founders a salary is illegal, is it?",
+      "link": "https://news.ycombinator.com/item?id=9105081",
+      "hnUrl": "https://news.ycombinator.com/item?id=9105081",
+      "author": "himax",
+      "points": 8,
+      "comments": 9,
+      "matchedKeyword": "lease agreement explained",
+      "summary": "Carolynn Levy YC lawyer said Not paying Founders a salary is illegal, is it?I was watching Y Combination lectures at Stanford University and on lecture 17 at 32m30s they started to say that not paying founders is illega…"
+    },
+    {
+      "title": "DECONSTRUCTING THE MYTH ABOUT VENTURE RISK: A WAY OUT OF DILUTION",
+      "link": "https://news.ycombinator.com/item?id=1937172",
+      "hnUrl": "https://news.ycombinator.com/item?id=1937172",
+      "author": "anchority",
+      "points": 1,
+      "comments": 1,
+      "matchedKeyword": "lease agreement explained",
+      "summary": "DECONSTRUCTING THE MYTH ABOUT VENTURE RISK: A WAY OUT OF DILUTIONVCs are just great. They are there waiting at the finish-line to see startups through the race. Angels are so graceful. They are the proverbial friend who…"
+    },
+    {
+      "title": "Tell HN: ACTA negotiations to conclude in 2010",
+      "link": "http://en.wikipedia.org/wiki/Anti-Counterfeiting_Trade_Agreement#6th_Round_of_Negotiation.2C_Seoul.2C_November_2009",
+      "hnUrl": "https://news.ycombinator.com/item?id=1009671",
+      "author": "blintson",
+      "points": 1,
+      "comments": 1,
+      "matchedKeyword": "lease agreement explained",
+      "summary": "Everybody here knows if the leaks from the treaty are real ACTA will be a very bad thing. Since negotiations are supposed to conclude in January 2010 it's probably best people start raising hell now. I've called and ema…"
+    },
+    {
+      "title": "Ask HN: How do you serve clients who are under NDA with their own clients?",
+      "link": "https://news.ycombinator.com/item?id=25758916",
+      "hnUrl": "https://news.ycombinator.com/item?id=25758916",
+      "author": "newsbinator",
+      "points": 5,
+      "comments": 1,
+      "matchedKeyword": "legal document translation",
+      "summary": "I've been preparing a B2B service in which my customers are under NDA with their own customers, but they would be submitting business content to me.That means they have an obligation to report to their customers that th…"
+    },
+    {
+      "title": "Ask HN: Why not make English computational, just like LaTeX, to ensure lock-in?",
+      "link": "https://news.ycombinator.com/item?id=46811061",
+      "hnUrl": "https://news.ycombinator.com/item?id=46811061",
+      "author": "amichail",
+      "points": 1,
+      "comments": 15,
+      "matchedKeyword": "legal document translation",
+      "summary": "Imagine a version of English extended so that anyone writing for precision—scientists, lawyers, engineers, or anyone documenting complex ideas—uses sentences that embed non-trivial computations. Understanding such text …"
+    },
+    {
+      "title": "Show HN: Mida, Website Localization with LLMs",
+      "link": "https://localize.trymida.com/",
+      "hnUrl": "https://news.ycombinator.com/item?id=43213949",
+      "author": "1080pieces",
+      "points": 1,
+      "comments": 0,
+      "matchedKeyword": "legal document translation",
+      "summary": "Hi all! We built a tool that automatically translates your website into more than 50 languages with one line of code. It uses LLMs to create translations that balance precision and accuracy with cultural sensitivity and…"
+    }
+  ]
+}

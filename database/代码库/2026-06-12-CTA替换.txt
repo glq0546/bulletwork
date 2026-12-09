@@ -1,0 +1,27 @@
+请对 bulletwork-repo/charge-decode/pages/ 目录下所有文章进行分层修复。
+
+Gumroad购买链接：https://decodeglq.gumroad.com/l/charge-decoder
+
+【修复一：替换aplprinces.html的旧CTA链接】
+找到 aplprinces.html 中指向 "buy-guide.html" 的链接，替换为：
+https://decodeglq.gumroad.com/l/charge-decoder
+
+【修复二：修复19篇文章的无链接按钮】
+以下19篇文章的CTA按钮是没有href的纯按钮，点击无反应：
+amzn-mktp.html, sq-charge.html, intuit-qb.html, msft-charge.html, google-temp-hold.html, pypl.html, dri.html, pos-debit.html, youtube-premium.html, dri-avast.html, paypal-netflix.html, microsoft365.html, adobe-cc.html, linkedin-premium.html, spotify-usa.html, hulu.html, godaddy.html, uber-trip.html, foreign-transaction-fee.html
+
+将每篇的CTA按钮改为可点击链接：
+<a href="https://decodeglq.gumroad.com/l/charge-decoder" style="display:inline-block;padding:0.75rem 2rem;background:#9333ea;color:#fff;font-weight:600;border-radius:0.75rem;text-decoration:none;">Download Now</a>
+
+【修复三：20篇文章退款步骤后加Pro版引导语】
+在每篇文章的退款步骤区域末尾插入：
+<div style="margin-top:1.5rem;padding:1rem;background:#f8f9fa;border-radius:0.5rem;border-left:3px solid #a855f7;">
+💡 <strong>Want complete dispute templates and bank phone scripts?</strong> <a href="https://decodeglq.gumroad.com/l/charge-decoder" style="color:#9333ea;font-weight:600;">Get the Pro Guide →</a>
+</div>
+
+【修复四：buy-guide.html的CTA也替换】
+将 buy-guide.html 中的 alert('Coming soon!') 改为跳转到：
+https://decodeglq.gumroad.com/l/charge-decoder
+
+【完成后】
+部署到Vercel并验证3篇文章的CTA按钮可正常跳转。

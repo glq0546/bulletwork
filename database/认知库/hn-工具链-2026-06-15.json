@@ -1,0 +1,117 @@
+{
+  "fetchedAt": "2026-06-15T15:21:44.393Z",
+  "direction": "独立开发者工具链",
+  "keywords": [
+    "indie developer tool stack",
+    "free AI tools for solo founder",
+    "low cost SaaS infrastructure"
+  ],
+  "sources": [
+    "https://hn.algolia.com/api/v1/search?query=indie+developer+tool+stack&tags=story&hitsPerPage=10",
+    "https://hn.algolia.com/api/v1/search?query=free+AI+tools+for+solo+founder&tags=story&hitsPerPage=10",
+    "https://hn.algolia.com/api/v1/search?query=low+cost+SaaS+infrastructure&tags=story&hitsPerPage=10"
+  ],
+  "count": 10,
+  "posts": [
+    {
+      "title": "Show HN: Widify – An AI auto-blogging tool that commits directly to GitHub",
+      "link": "https://widify.site/ja",
+      "hnUrl": "https://news.ycombinator.com/item?id=47151114",
+      "author": "x-fifteen",
+      "points": 2,
+      "comments": 0,
+      "matchedKeyword": "indie developer tool stack",
+      "summary": "Hi HN,I’m an indie developer from Japan , and I’m sharing Widify today: an automated blogging tool that generates SEO-optimized articles and translations, then pushes them directly to your GitHub repository.Why I built …"
+    },
+    {
+      "title": "Show HN: Open-source observability for LLM apps",
+      "link": "https://github.com/llmonitor/llmonitor",
+      "hnUrl": "https://news.ycombinator.com/item?id=38049439",
+      "author": "vincelt",
+      "points": 10,
+      "comments": 1,
+      "matchedKeyword": "indie developer tool stack",
+      "summary": "Hi HN,Hugh and Vince here.LLMonitor helps you record, trace & search your LLM queries and chatbot conversations.You can also capture user feedback on your frontend and correlate it with backend LLM queries then use that…"
+    },
+    {
+      "title": "Show HN: IconLab – AI-Powered App Icon Generator by a 13-Year-Old Dev",
+      "link": "https://www.iconlab.site/",
+      "hnUrl": "https://news.ycombinator.com/item?id=44995701",
+      "author": "supermarios",
+      "points": 8,
+      "comments": 0,
+      "matchedKeyword": "indie developer tool stack",
+      "summary": "Hey HN, I'm a 13-year-old full-stack dev and ML engineer who built IconLab, an AI-powered tool to generate app icons for indie developers. I know how tough it is to create professional icons without hiring a designer or…"
+    },
+    {
+      "title": "Show HN: Startfa.st – A curated, fast directory of AI, dev, and product tools",
+      "link": "https://startfa.st",
+      "hnUrl": "https://news.ycombinator.com/item?id=45964138",
+      "author": "shdalex",
+      "points": 5,
+      "comments": 0,
+      "matchedKeyword": "indie developer tool stack",
+      "summary": "Hi HN! I’ve been building startfa.st, a curated directory of AI, developer, and product tools. Link: https:&#x2F;&#x2F;startfa.stLike many people building in AI&#x2F;dev, I found myself drowning in new tools every day, …"
+    },
+    {
+      "title": "Show HN: Sylvio AI – Your Smartest Quiet Teammate",
+      "link": "https://www.sylvioai.xyz",
+      "hnUrl": "https://news.ycombinator.com/item?id=44816926",
+      "author": "PraiseAsuquo",
+      "points": 3,
+      "comments": 1,
+      "matchedKeyword": "indie developer tool stack",
+      "summary": "*Sylvio AI* is an intelligent, all-in-one developer companion app that brings together powerful AI tools to streamline software development, content creation, debugging, documentation, and learning—all in one place. Whe…"
+    },
+    {
+      "title": "Show HN: Reveal – A stateless, zero-DB blur curtain for suspicious links",
+      "link": "https://app.iddqd.kr/reveal/",
+      "hnUrl": "https://news.ycombinator.com/item?id=46430574",
+      "author": "iddqd_park",
+      "points": 2,
+      "comments": 0,
+      "matchedKeyword": "indie developer tool stack",
+      "summary": "IDDQD Internet builds zero-DB, zero-signup tools powered by pure HTML&#x2F;JS for instant browser execution. Even with AI features, we keep it stateless and record-free.Hi HN,I built Reveal, a simple web-based tool to p…"
+    },
+    {
+      "title": "Show HN: Flowchart AI – Write English, get a flowchart",
+      "link": "https://flowchartai.org",
+      "hnUrl": "https://news.ycombinator.com/item?id=44615231",
+      "author": "tanchaowen84",
+      "points": 2,
+      "comments": 0,
+      "matchedKeyword": "indie developer tool stack",
+      "summary": "Hi HN,I’m an indie developer who kept running into the same bottleneck during code reviews and product planning: Someone would describe a process—“A → B if success else C”—and I’d stop everything to sketch it out. So I …"
+    },
+    {
+      "title": "UpgradeLink – An Open-Source All-in-One Cross-Platform App Upgrade System",
+      "link": "https://news.ycombinator.com/item?id=46585449",
+      "hnUrl": "https://news.ycombinator.com/item?id=46585449",
+      "author": "toolsetlink",
+      "points": 1,
+      "comments": 0,
+      "matchedKeyword": "indie developer tool stack",
+      "summary": "Hey fellow devs!As a developer who’s been building cross-platform apps for years, I’ve been *frustrated to no end* by app upgrades over the past six months: - For the Tauri app I built at work, I had to maintain three s…"
+    },
+    {
+      "title": "Show HN: Codenhack – An interactive terminal and live editor for beginners",
+      "link": "https://codenhack.com/",
+      "hnUrl": "https://news.ycombinator.com/item?id=46411388",
+      "author": "codenhack",
+      "points": 1,
+      "comments": 0,
+      "matchedKeyword": "indie developer tool stack",
+      "summary": "Hi HN,I’m an indie developer and I built Codenhack because I’m tired of the \"setup barrier\" for new learners. I believe that if someone wants to learn, they should be coding within 10 seconds—not spending 2 hours debugg…"
+    },
+    {
+      "title": "Show HN: AICMaker – Generate Origina Characters for Games and Animation",
+      "link": "https://aiocmaker.com",
+      "hnUrl": "https://news.ycombinator.com/item?id=44950703",
+      "author": "qianjin1979",
+      "points": 1,
+      "comments": 0,
+      "matchedKeyword": "indie developer tool stack",
+      "summary": "Hi HN,I’m excited to launch AICMaker (AI Original Character Maker), a tool we built to solve a persistent problem in AI image generation: character consistency.If you've ever tried to create a story or game concept with…"
+    }
+  ]
+}

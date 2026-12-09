@@ -1,0 +1,67 @@
+{
+  "fetchedAt": "2026-06-23T15:50:51.475Z",
+  "direction": "合同解读与条款翻译",
+  "keywords": [
+    "contract reading tool",
+    "lease agreement explained",
+    "legal document translation"
+  ],
+  "sources": [
+    "https://hn.algolia.com/api/v1/search?query=contract+reading+tool&tags=story&hitsPerPage=10",
+    "https://hn.algolia.com/api/v1/search?query=lease+agreement+explained&tags=story&hitsPerPage=10",
+    "https://hn.algolia.com/api/v1/search?query=legal+document+translation&tags=story&hitsPerPage=10"
+  ],
+  "count": 5,
+  "posts": [
+    {
+      "title": "Launch HN: Axdraft (YC W19) - Legal documents for startups in minutes",
+      "link": "https://news.ycombinator.com/item?id=19372623",
+      "hnUrl": "https://news.ycombinator.com/item?id=19372623",
+      "author": "yuriy_zaremba",
+      "points": 172,
+      "comments": 64,
+      "matchedKeyword": "legal document translation",
+      "summary": "Hi HN! We are Yuriy and Oleg, founders of Axdraft (https:&#x2F;&#x2F;business.axdraft.com&#x2F;en&#x2F;business). Axdraft offers free legal documents for startups.We have built Axdraft, because we believe that sometimes…"
+    },
+    {
+      "title": "Show HN: Salvobase – MongoDB-compatible DB in Go maintained by AI agents",
+      "link": "https://news.ycombinator.com/item?id=47304607",
+      "hnUrl": "https://news.ycombinator.com/item?id=47304607",
+      "author": "inder1",
+      "points": 3,
+      "comments": 0,
+      "matchedKeyword": "legal document translation",
+      "summary": "MongoDB is great until you read the SSPL. Then you're either paying Atlas prices, running an old 4.x build, or pretending FerretDB is production-ready. We built a third option. Salvobase is a MongoDB wire-protocol-compa…"
+    },
+    {
+      "title": "Ask HN: How do you manage your “family data warehouse”?",
+      "link": "https://news.ycombinator.com/item?id=37520374",
+      "hnUrl": "https://news.ycombinator.com/item?id=37520374",
+      "author": "coderatlarge",
+      "points": 127,
+      "comments": 135,
+      "matchedKeyword": "legal document translation",
+      "summary": "By \"Family Data Warehouse\" I refer to all the info and documents that one tracks over the years, perhaps for one's self, but then also potentially for spouses, kids, parents, siblings, relatives, etc.Some common categor…"
+    },
+    {
+      "title": "Show HN: Hero 2.0 – Notion for formal docs",
+      "link": "https://www.myhero.so",
+      "hnUrl": "https://news.ycombinator.com/item?id=44912184",
+      "author": "kevintouati",
+      "points": 2,
+      "comments": 1,
+      "matchedKeyword": "legal document translation",
+      "summary": "Hey HN!We just launched HERO 2.0 - collaborative workspace combining the flexibility of text, the structure of databases and the power of integrations.It's built for teams who write formal, structured documents like leg…"
+    },
+    {
+      "title": "Show HN: Hero 2.0 – Notion for formal docs (contracts, specs, memos, SOPs, etc.)",
+      "link": "https://www.myhero.so",
+      "hnUrl": "https://news.ycombinator.com/item?id=44866638",
+      "author": "kevintouati",
+      "points": 2,
+      "comments": 1,
+      "matchedKeyword": "legal document translation",
+      "summary": "Hey HN!We just launched HERO 2.0 - a collaborative workspace combining the flexibility of text, the structure of databases and the power of integrations.It's built for teams who write formal & structured documents like …"
+    }
+  ]
+}

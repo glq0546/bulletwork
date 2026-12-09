@@ -1,0 +1,105 @@
+{
+  "fetchedAt": "2026-06-16T15:38:42.701Z",
+  "direction": "SEO与内容营销",
+  "keywords": [
+    "SEO for solo founder",
+    "content marketing without budget"
+  ],
+  "sources": [
+    "https://hn.algolia.com/api/v1/search?query=SEO+for+solo+founder&tags=story&hitsPerPage=10",
+    "https://hn.algolia.com/api/v1/search?query=content+marketing+without+budget&tags=story&hitsPerPage=10"
+  ],
+  "count": 9,
+  "posts": [
+    {
+      "title": "Hit 1k signups with HypeDesk – and now I'm changing direction. Here's why",
+      "link": "https://news.ycombinator.com/item?id=44511998",
+      "hnUrl": "https://news.ycombinator.com/item?id=44511998",
+      "author": "coursecrumbs",
+      "points": 3,
+      "comments": 0,
+      "matchedKeyword": "content marketing without budget",
+      "summary": "Hey everyone! I’m Alex, founder of HypeDesk.io — a niche marketing platform I built to help indie devs grow without spending money on ads.The original idea was simple: Create tools that help you get noticed with zero bu…"
+    },
+    {
+      "title": "Ask HN: Is affiliate marketing mainly about SEO",
+      "link": "https://news.ycombinator.com/item?id=3304144",
+      "hnUrl": "https://news.ycombinator.com/item?id=3304144",
+      "author": "krelian",
+      "points": 2,
+      "comments": 1,
+      "matchedKeyword": "content marketing without budget",
+      "summary": "I worked at a company that did affiliate marketing about a year ago. I quit because I was burned out but I was also in disagreement about the focus the company had which was more about SEO than building an innovative pr…"
+    },
+    {
+      "title": "EatDoSleep – AI Travel Planner with Free Membership",
+      "link": "https://news.ycombinator.com/item?id=43936369",
+      "hnUrl": "https://news.ycombinator.com/item?id=43936369",
+      "author": "eatdosleep",
+      "points": 1,
+      "comments": 2,
+      "matchedKeyword": "content marketing without budget",
+      "summary": "Hey HN, I’m excited to share EatDoSleep (https:&#x2F;&#x2F;www.eatdosleep.com), a micro-SaaS I’ve been working on to simplify travel planning with AI. It’s designed for solo travelers, groups, or anyone who wants a seam…"
+    },
+    {
+      "title": "Show HN: Is Manual Social Posting Tanking Your Startup's Reach and Sanity?",
+      "link": "https://www.postlayer.co",
+      "hnUrl": "https://news.ycombinator.com/item?id=44113250",
+      "author": "officialvikram",
+      "points": 1,
+      "comments": 1,
+      "matchedKeyword": "content marketing without budget",
+      "summary": "Hey HN,Vikram here. We all know social media is a necessary beast for getting a startup off the ground. But let's be honest, manually managing and scheduling posts across multiple platforms can feel like a one-way ticke…"
+    },
+    {
+      "title": "Ask HN: Is a cheap alternative to paid ads for startups on a budget needed?",
+      "link": "https://news.ycombinator.com/item?id=40209463",
+      "hnUrl": "https://news.ycombinator.com/item?id=40209463",
+      "author": "m_mngadi",
+      "points": 1,
+      "comments": 2,
+      "matchedKeyword": "content marketing without budget",
+      "summary": "Hey HN, I am hoping to validate a startup idea for a cheap alternative to paid ads for other start-ups on a low budget. I would really appreciate some constructive criticism and feedback on the idea.Here is a little bac…"
+    },
+    {
+      "title": "Show HN: I built a tool to make early-stage marketing on LinkedIn less painful",
+      "link": "https://www.viralbuddy.io/",
+      "hnUrl": "https://news.ycombinator.com/item?id=44145093",
+      "author": "alex_bob",
+      "points": 1,
+      "comments": 0,
+      "matchedKeyword": "content marketing without budget",
+      "summary": "Hi HN – I’m a marketer with 10+ years of experience. I used to work in big companies, with big brands and big budgets. We had full creative teams, external agencies, media buyers, and enough money to test everything.Bac…"
+    },
+    {
+      "title": "Codelia – Automate Your Marketing and Scale Your Projects Faster",
+      "link": "https://news.ycombinator.com/item?id=32000634",
+      "hnUrl": "https://news.ycombinator.com/item?id=32000634",
+      "author": "edoval",
+      "points": 1,
+      "comments": 0,
+      "matchedKeyword": "content marketing without budget",
+      "summary": "Hi HN! I want to share with you something we're working on from some months, Codelia Headless CMS (https:&#x2F;&#x2F;codeliacms.com&#x2F;). It's a content platform based on APIs that makes able to model content without …"
+    },
+    {
+      "title": "Ask HN: I openly dissect my workshop planning efforts. Pls, destroy my ego.",
+      "link": "https://news.ycombinator.com/item?id=3587399",
+      "hnUrl": "https://news.ycombinator.com/item?id=3587399",
+      "author": "mikegreenberg",
+      "points": 8,
+      "comments": 11,
+      "matchedKeyword": "content marketing without budget",
+      "summary": "Hello HN. def tldr(): (return 'A shallow attempt at casual humor to engage(bait) HN readers into reading my dissection for a promotional landing page. The subject is an Arduino Hands-on Workshop It's not converting very…"
+    },
+    {
+      "title": "I spent a year building a GPS-ephemeral social network. Here's what happened",
+      "link": "https://news.ycombinator.com/item?id=47349962",
+      "hnUrl": "https://news.ycombinator.com/item?id=47349962",
+      "author": "fariniasty",
+      "points": 5,
+      "comments": 3,
+      "matchedKeyword": "content marketing without budget",
+      "summary": "I was doom-scrolling Instagram when I asked myself: Why am I even doing this?I'm a graphic designer, not a professional dev, but I decided to build the opposite of the \"engagement at all costs\" machine. No algorithm. No…"
+    }
+  ]
+}

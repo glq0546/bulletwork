@@ -1,0 +1,52 @@
+请按以下标准，逐批检查 C:\Users\Administrator\Desktop\bulletwork-repo\charge-decode\pages\ 目录下的所有20篇HTML文章。
+
+【检查标准（共14项）】
+
+1. 文件名规范：商户名小写.html，无多余后缀（如 pypl-charge.html 不规范）
+2. GEO引用块：
+   - 隐藏div是否存在
+   - 三要素是否齐全（数据来源+地理范围+权威信号）
+   - 地理范围是否为"United States and Canada"，不是虚构城市
+3. 退款步骤编号：连续无跳号（Step 1→2→3→4）
+4. Reddit讨论格式：u/用户名: "对话内容"自然对话体，无引述标签（如"One Reddit user shared:"）
+5. AI套话：无禁用词（However、Moreover、Additionally、Furthermore）和禁用短语（"The honest assessment is"、"do not panic right away"等）
+6. 10个模块完整性：Summary→Full Name→Common Scenarios→Is This a Scam?→Customer Service→Reddit Discussions→Refund Steps→CTA Box→GEO Citation Block→Disclaimer
+7. 客服电话真实性：核实电话是否为官方公开号码
+8. 商户名翻译准确性：商户代码解释与官方信息一致
+9. 合规声明：包含"Based on community reports. This is not financial or legal advice."
+10. Footer年份：2026
+11. A-Z索引链接格式：统一为"商户名 — 公司名/说明"
+12. SEO标签：Title、Meta Description、OG标签、Twitter Card、canonical齐全
+13. FAQ Schema：JSON-LD格式，3个问答，每个答案2-3句
+14. 内链：
+    - 每篇文章底部的"Related Articles"区块是否至少包含2篇链接
+    - 链接是否有效（指向的页面是否存在）
+    - 链接文本是否格式统一
+
+【进度追踪】
+每检查完1篇，输出当前进度：
+✅ 已完成：X/20
+🔴 当前：正在检查 [文件名]
+⏳ 待查：剩余 Y 篇
+
+【输出格式】
+每批5篇检查完后，输出汇总表：
+
+| 文件名 | 状态 | 问题项 | 问题说明 |
+|--------|------|--------|---------|
+| xxx.html | ✅ | - | - |
+| yyy.html | ❌ | 3, 7 | 退款步骤跳号，客服电话错误 |
+
+全部20篇检查完后，输出总结：
+- 总文章数：20
+- 通过数：X
+- 需要修正数：Y
+- 修正优先级排序（P0/P1/P2）
+
+【批次划分】
+第一批：adobe-cc.html, amzn-mktp.html, aplprinces.html, dri-avast.html, dri.html
+第二批：foreign-transaction-fee.html, godaddy.html, google-temp-hold.html, hulu.html, intuit-qb.html
+第三批：linkedin-premium.html, microsoft365.html, msft-charge.html, paypal-netflix.html, pos-debit.html
+第四批：pypl.html, spotify-usa.html, sq-charge.html, uber-trip.html, youtube-premium.html
+
+现在开始第一批5篇的检查。

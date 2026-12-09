@@ -1,0 +1,117 @@
+{
+  "fetchedAt": "2026-06-15T15:21:44.393Z",
+  "direction": "合同解读与条款翻译",
+  "keywords": [
+    "contract reading tool",
+    "lease agreement explained",
+    "legal document translation"
+  ],
+  "sources": [
+    "https://hn.algolia.com/api/v1/search?query=contract+reading+tool&tags=story&hitsPerPage=10",
+    "https://hn.algolia.com/api/v1/search?query=lease+agreement+explained&tags=story&hitsPerPage=10",
+    "https://hn.algolia.com/api/v1/search?query=legal+document+translation&tags=story&hitsPerPage=10"
+  ],
+  "count": 10,
+  "posts": [
+    {
+      "title": "Code Is Cheap. Coherence Is the New Bottleneck",
+      "link": "https://news.ycombinator.com/item?id=46600376",
+      "hnUrl": "https://news.ycombinator.com/item?id=46600376",
+      "author": "moshael",
+      "points": 2,
+      "comments": 2,
+      "matchedKeyword": "contract reading tool",
+      "summary": "TL;DR: Code is cheap now. Coherence is expensive. If you still treat an LLM like a smarter autocomplete, you will ship fast and drift faster. The next mental model is not \"coder with AI\" but \"architect managing a synthe…"
+    },
+    {
+      "title": "Show HN: Viberails – Easy AI Audit and Control",
+      "link": "https://www.viberails.io/",
+      "hnUrl": "https://news.ycombinator.com/item?id=46890306",
+      "author": "maximelb",
+      "points": 7,
+      "comments": 3,
+      "matchedKeyword": "contract reading tool",
+      "summary": "Hello HN. I'm Maxime, founder at LimaCharlie (https:&#x2F;&#x2F;limacharlie.io), a Hyperscaler for SecOps (access building blocks you need to build security operations, like AWS does for IT).We’ve engineered a new produ…"
+    },
+    {
+      "title": "Show HN: I built CareerMind AI – an AI tool to Level Up your career",
+      "link": "https://career-mindai.vercel.app",
+      "hnUrl": "https://news.ycombinator.com/item?id=44293978",
+      "author": "Roshan_Shams",
+      "points": 2,
+      "comments": 1,
+      "matchedKeyword": "contract reading tool",
+      "summary": "Hey HN,I’m an 18-year-old solo developer and I recently built CareerMind AI — an AI-powered platform that helps job seekers and freelancers manage the messy stuff: resumes, outreach, proposals, and contracts.I built it …"
+    },
+    {
+      "title": "Show HN: Simple Metrics – AI-powered contract analysis and chat",
+      "link": "https://www.simplemetrics.app",
+      "hnUrl": "https://news.ycombinator.com/item?id=41546497",
+      "author": "fistondev",
+      "points": 1,
+      "comments": 0,
+      "matchedKeyword": "contract reading tool",
+      "summary": "Simple Metrics is an AI-powered tool that analyzes contracts, detects potential risks and opportunities, and allows users to chat with their contracts.Key features: - Automatic contract type detection - Comprehensive ri…"
+    },
+    {
+      "title": "Ask HN: Internal tools should be sold or killed'",
+      "link": "https://news.ycombinator.com/item?id=24146913",
+      "hnUrl": "https://news.ycombinator.com/item?id=24146913",
+      "author": "jimmynopension",
+      "points": 1,
+      "comments": 0,
+      "matchedKeyword": "contract reading tool",
+      "summary": "A friend is in a weird situation and I didn't know how to advise so I thought I'd throw it out here given I have no experience of this:-He managed the build out of some internal software used for running the businesses …"
+    },
+    {
+      "title": "Launch HN: Humanloop (YC S20) – A platform to annotate, train and deploy NLP",
+      "link": "https://news.ycombinator.com/item?id=23987353",
+      "hnUrl": "https://news.ycombinator.com/item?id=23987353",
+      "author": "jordn",
+      "points": 157,
+      "comments": 33,
+      "matchedKeyword": "contract reading tool",
+      "summary": "Hey HN.We’re Peter, Raza and Jordan of Humanloop (https:&#x2F;&#x2F;humanloop.com) and we’re building a low code platform to annotate data, rapidly train and then deploy Natural Language Processing (NLP) models. We use …"
+    },
+    {
+      "title": "Navigating a Broken Dev Culture",
+      "link": "https://news.ycombinator.com/item?id=43149437",
+      "hnUrl": "https://news.ycombinator.com/item?id=43149437",
+      "author": "lightserver",
+      "points": 60,
+      "comments": 46,
+      "matchedKeyword": "contract reading tool",
+      "summary": "My Current Job is a Mess—But I Won’t Let It Define Me(Disclaimer: Not here to trash my company, just sharing my experience.)I work on the AI team at my current job, meaning I get to play with cutting-edge generative AI …"
+    },
+    {
+      "title": "Launch HN: Dioptra (YC W22) – Improve ML models by improving their training data",
+      "link": "https://news.ycombinator.com/item?id=31825473",
+      "hnUrl": "https://news.ycombinator.com/item?id=31825473",
+      "author": "farahg",
+      "points": 55,
+      "comments": 19,
+      "matchedKeyword": "contract reading tool",
+      "summary": "Hi HN! We're Pierre, Jacques, and Farah from Dioptra (https:&#x2F;&#x2F;dioptra.ai). Dioptra tracks ML metrics to identify model error patterns and suggest the best data curation strategy to fix them.We’ve seen a shift …"
+    },
+    {
+      "title": "Ask HN: How to advocate for prospective employers to show us their codebases?",
+      "link": "https://news.ycombinator.com/item?id=31706187",
+      "hnUrl": "https://news.ycombinator.com/item?id=31706187",
+      "author": "_ivi7",
+      "points": 41,
+      "comments": 58,
+      "matchedKeyword": "contract reading tool",
+      "summary": "It's common for prospective employers to ask for some examples that prove our ability to code, whether through a sample assignment, an online programming test, whiteboarding, etc.Sometimes a new job or contract will com…"
+    },
+    {
+      "title": "Programming language choice - sometimes there is none.",
+      "link": "https://news.ycombinator.com/item?id=901411",
+      "hnUrl": "https://news.ycombinator.com/item?id=901411",
+      "author": "RiderOfGiraffes",
+      "points": 39,
+      "comments": 33,
+      "matchedKeyword": "contract reading tool",
+      "summary": "Over in the discussion of this topic: http://news.ycombinator.com/item?id=901101 Seven Languages in Seven Weeks http://rapidred.com/blog/seven_languages people were talking about how useful it is for programmers to know…"
+    }
+  ]
+}

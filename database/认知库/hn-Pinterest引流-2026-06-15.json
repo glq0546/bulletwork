@@ -1,0 +1,117 @@
+{
+  "fetchedAt": "2026-06-15T15:21:44.393Z",
+  "direction": "Pinterest引流策略",
+  "keywords": [
+    "pinterest marketing",
+    "pinterest SEO traffic",
+    "pinterest content strategy"
+  ],
+  "sources": [
+    "https://hn.algolia.com/api/v1/search?query=pinterest+marketing&tags=story&hitsPerPage=10",
+    "https://hn.algolia.com/api/v1/search?query=pinterest+SEO+traffic&tags=story&hitsPerPage=10",
+    "https://hn.algolia.com/api/v1/search?query=pinterest+content+strategy&tags=story&hitsPerPage=10"
+  ],
+  "count": 10,
+  "posts": [
+    {
+      "title": "Pinterest marketing startup Ahalogy raises $3.1m Series A",
+      "link": "http://techcrunch.com/2014/01/21/pinterest-marketing-platform-ahalogy-scores-3-million-series-a-by-helping-brands-with-content-optimizations/",
+      "hnUrl": "https://news.ycombinator.com/item?id=7096490",
+      "author": "_ouxp",
+      "points": 4,
+      "comments": 2,
+      "matchedKeyword": "pinterest marketing",
+      "summary": "4 points and 2 comments on techcrunch.com."
+    },
+    {
+      "title": "Automating Pinterest Marketing",
+      "link": "https://pingenerator.com",
+      "hnUrl": "https://news.ycombinator.com/item?id=29104665",
+      "author": "OllieB",
+      "points": 2,
+      "comments": 1,
+      "matchedKeyword": "pinterest marketing",
+      "summary": "2 points and 1 comments on pingenerator.com."
+    },
+    {
+      "title": "Pinterest Marketing: Why And How To Do It Right",
+      "link": "http://blog.3dcart.com/why-to-use-pinterest-for-marketing-and-how-to-do-it-right/",
+      "hnUrl": "https://news.ycombinator.com/item?id=3539175",
+      "author": "MRonney",
+      "points": 2,
+      "comments": 0,
+      "matchedKeyword": "pinterest marketing",
+      "summary": "2 points and 0 comments on blog.3dcart.com."
+    },
+    {
+      "title": "Consider Pinterest Marketing",
+      "link": "https://image4.io/en/blog/3-reasons-why-you-should-use-pinterest-marketing/",
+      "hnUrl": "https://news.ycombinator.com/item?id=22404247",
+      "author": "image4io",
+      "points": 2,
+      "comments": 0,
+      "matchedKeyword": "pinterest marketing",
+      "summary": "2 points and 0 comments on image4.io."
+    },
+    {
+      "title": "Tips on how to use Pinterest for Marketing",
+      "link": "http://blog.sokasu.com/how-to-use-pinterest-for-marketing/",
+      "hnUrl": "https://news.ycombinator.com/item?id=9531430",
+      "author": "sokasu",
+      "points": 1,
+      "comments": 0,
+      "matchedKeyword": "pinterest marketing",
+      "summary": "1 points and 0 comments on blog.sokasu.com."
+    },
+    {
+      "title": "How To Use Pinterest For Marketing?",
+      "link": "http://www.sourcepep.com/how-to-use-pinterest-for-marketing/",
+      "hnUrl": "https://news.ycombinator.com/item?id=6832924",
+      "author": "mayureshpep",
+      "points": 1,
+      "comments": 0,
+      "matchedKeyword": "pinterest marketing",
+      "summary": "Pinterest is one of the top ten social media platforms today. It’s important to leverage this platform for your business. It can dramatically increase the traffic and give exposure to your brand to a wider audience."
+    },
+    {
+      "title": "How To Use Pinterest For Marketing? ",
+      "link": "http://www.sourcepep.com/how-to-use-pinterest-for-marketing/ ",
+      "hnUrl": "https://news.ycombinator.com/item?id=6822845",
+      "author": "mayureshpep",
+      "points": 1,
+      "comments": 0,
+      "matchedKeyword": "pinterest marketing",
+      "summary": "Pinterest is one of the top ten social media platforms today. It’s important to leverage this platform for your business. It can dramatically increase the traffic and give exposure to your brand to a wider audience."
+    },
+    {
+      "title": "Lessons from Pinterest Marketing",
+      "link": "https://medium.com/germinate/lessons-from-pinterest-marketing-b01427c10024",
+      "hnUrl": "https://news.ycombinator.com/item?id=19764786",
+      "author": "junwuwriting",
+      "points": 1,
+      "comments": 0,
+      "matchedKeyword": "pinterest marketing",
+      "summary": "1 points and 0 comments on medium.com."
+    },
+    {
+      "title": "Pinterest Tips : Get More Pins And RePins –  ",
+      "link": "http://dennisjsmith.com/index.php/2012/04/13/pinterest-tips-get-more-pins-and-repins-infographic/",
+      "hnUrl": "https://news.ycombinator.com/item?id=3873854",
+      "author": "djsmith",
+      "points": 2,
+      "comments": 0,
+      "matchedKeyword": "pinterest marketing",
+      "summary": "Here is some great information below on what you could be doing to get your Pinterest Pins Repinned. Taller images tend to catch more attention and descriptions around 200 characters work well. Have in tricks you use to…"
+    },
+    {
+      "title": "How to Use Pinterest Messages in Your Marketing Strategy",
+      "link": "http://www.massplanner.com/new-pinterest-use-pinterest-messages-marketing/ ",
+      "hnUrl": "https://news.ycombinator.com/item?id=8208160",
+      "author": "zoesummers",
+      "points": 5,
+      "comments": 1,
+      "matchedKeyword": "pinterest marketing",
+      "summary": "5 points and 1 comments on massplanner.com."
+    }
+  ]
+}

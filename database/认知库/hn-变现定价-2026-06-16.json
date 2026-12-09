@@ -1,0 +1,117 @@
+{
+  "fetchedAt": "2026-06-16T15:38:42.701Z",
+  "direction": "独立开发者变现与定价",
+  "keywords": [
+    "gumroad pricing",
+    "solo founder revenue",
+    "digital product pricing"
+  ],
+  "sources": [
+    "https://hn.algolia.com/api/v1/search?query=gumroad+pricing&tags=story&hitsPerPage=10",
+    "https://hn.algolia.com/api/v1/search?query=solo+founder+revenue&tags=story&hitsPerPage=10",
+    "https://hn.algolia.com/api/v1/search?query=digital+product+pricing&tags=story&hitsPerPage=10"
+  ],
+  "count": 10,
+  "posts": [
+    {
+      "title": "Ask HN: When’s the Right Time to Incorporate?",
+      "link": "https://news.ycombinator.com/item?id=31735304",
+      "hnUrl": "https://news.ycombinator.com/item?id=31735304",
+      "author": "iamnnk",
+      "points": 2,
+      "comments": 1,
+      "matchedKeyword": "solo founder revenue",
+      "summary": "Is it necessary to incorporate if someone’s a solo founder and doesn’t have investors? Can the revenue coming into the ‘company’ be accepted into a separate account created by the founder in their own name? How will inv…"
+    },
+    {
+      "title": "Ask HN: How do you handle marketing as a solo technical founder?",
+      "link": "https://news.ycombinator.com/item?id=47667504",
+      "hnUrl": "https://news.ycombinator.com/item?id=47667504",
+      "author": "lazarkap",
+      "points": 147,
+      "comments": 112,
+      "matchedKeyword": "solo founder revenue",
+      "summary": "I've shipped multiple products over the past few years. Every single one followed the same pattern: build, post, get 12 likes from friends, a bit of organic traction, then nothing. Back to coding a new thing.I know I ne…"
+    },
+    {
+      "title": "Ask HN: Solo founder and MVP. New co-founder equity split?",
+      "link": "https://news.ycombinator.com/item?id=16491152",
+      "hnUrl": "https://news.ycombinator.com/item?id=16491152",
+      "author": "Blackstone4",
+      "points": 52,
+      "comments": 63,
+      "matchedKeyword": "solo founder revenue",
+      "summary": "I am a solo founder looking to bring on a co-founder. My original idea came to me over a year ago and I've worked on it evening and weekends. Four months ago, I left my job to work on my startup full-time.I'm in my earl…"
+    },
+    {
+      "title": "My tiny startup just hit $1k MRR (solo-founder)",
+      "link": "https://news.ycombinator.com/item?id=36361962",
+      "hnUrl": "https://news.ycombinator.com/item?id=36361962",
+      "author": "jayra",
+      "points": 19,
+      "comments": 5,
+      "matchedKeyword": "solo founder revenue",
+      "summary": "Hi all, this may seem tiny compared to what some of you make with your side-projects, but I just hit the $1k MRR milestone for www.startups.fyi and I'm over the moon.The website usually makes around $3-$5k&#x2F;mo on av…"
+    },
+    {
+      "title": "Tell HN: My tiny side-project now makes $3k-$5k/mo in 4 months (solo-founder)",
+      "link": "https://news.ycombinator.com/item?id=34535275",
+      "hnUrl": "https://news.ycombinator.com/item?id=34535275",
+      "author": "jrbuilds",
+      "points": 14,
+      "comments": 4,
+      "matchedKeyword": "solo founder revenue",
+      "summary": "I started my newsletter (https:&#x2F;&#x2F;www.startups.fyi) as a side-project back around June 2022 but only started monetizing it via sponsors after a complete pivot in October.I had just sold another project for mid …"
+    },
+    {
+      "title": "New Way to Fund Solo-Founders?",
+      "link": "https://news.ycombinator.com/item?id=43846932",
+      "hnUrl": "https://news.ycombinator.com/item?id=43846932",
+      "author": "Slava27",
+      "points": 11,
+      "comments": 17,
+      "matchedKeyword": "solo founder revenue",
+      "summary": "I dare to say that ‘Pre-Seed funding’ is dying. And maybe the next unicorn isn’t the only target anymore.Let me explain. In ‘Agency Eating the World’ - a brilliant article by Gian Segato - he shows how AI supercharges h…"
+    },
+    {
+      "title": "I built AI agents that do the grunt work solo founders hate",
+      "link": "https://news.ycombinator.com/item?id=47203220",
+      "hnUrl": "https://news.ycombinator.com/item?id=47203220",
+      "author": "Seleci",
+      "points": 5,
+      "comments": 8,
+      "matchedKeyword": "solo founder revenue",
+      "summary": "Hey HN,I'm a solo founder. Every morning I was spending 2 hours doing the same things: checking competitors, reading AI news, monitoring my Stripe dashboard, looking at Google Trends for content ideas.So I built Seleci …"
+    },
+    {
+      "title": "I Built Revenue‑Generating SaaS with Loveable, N8n, and Helpful Freelancers",
+      "link": "https://news.ycombinator.com/item?id=44872910",
+      "hnUrl": "https://news.ycombinator.com/item?id=44872910",
+      "author": "emmanol",
+      "points": 4,
+      "comments": 1,
+      "matchedKeyword": "solo founder revenue",
+      "summary": "TL;DR: I built a small SaaS product using Loveable for UI and n8n for backend automation. It looked good at first but quickly broke under real usage. I tried to fix it myself, then brought in help through Fiverr. That i…"
+    },
+    {
+      "title": "The Journey of Sidekiq from Open Source Tool to Over $1M Annual Revenue",
+      "link": "https://launched.app/blog/how-a-solo-founder-grew-an-open-source-tool-to-over-1m-arr/",
+      "hnUrl": "https://news.ycombinator.com/item?id=18295244",
+      "author": "makeee",
+      "points": 4,
+      "comments": 0,
+      "matchedKeyword": "solo founder revenue",
+      "summary": "4 points and 0 comments on launched.app."
+    },
+    {
+      "title": "Side job at VC backed startup? CEO does not like it and wants my revenue",
+      "link": "https://news.ycombinator.com/item?id=33181463",
+      "hnUrl": "https://news.ycombinator.com/item?id=33181463",
+      "author": "AdanRicci",
+      "points": 3,
+      "comments": 1,
+      "matchedKeyword": "solo founder revenue",
+      "summary": "Started a VC backed startup with 3 people.The CEO is a hard person to deal with (as he should be to an extent, you want these qualities to an extent).But he's so into his own thing that one of the co-founders left due t…"
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "fetchedAt": "2026-06-21T14:22:19.443Z",
+  "direction": "Pinterest引流策略",
+  "keywords": [
+    "pinterest marketing",
+    "pinterest SEO traffic",
+    "pinterest content strategy"
+  ],
+  "sources": [
+    "https://hn.algolia.com/api/v1/search?query=pinterest+marketing&tags=story&hitsPerPage=10",
+    "https://hn.algolia.com/api/v1/search?query=pinterest+SEO+traffic&tags=story&hitsPerPage=10",
+    "https://hn.algolia.com/api/v1/search?query=pinterest+content+strategy&tags=story&hitsPerPage=10"
+  ],
+  "count": 10,
+  "posts": [
+    {
+      "title": "Seo expert seeking lamp cofounder or startup to join",
+      "link": "https://news.ycombinator.com/item?id=5293705",
+      "hnUrl": "https://news.ycombinator.com/item?id=5293705",
+      "author": "robertaoliu",
+      "points": 1,
+      "comments": 0,
+      "matchedKeyword": "pinterest SEO traffic",
+      "summary": "Hi i am Rob. I am looking for an interesting startup to join for equity share or a lamp/django cofounder.About me: I run dealsextra.com.au and dealsextra.co.uk, one of the largestest daily deal aggregators / discount di…"
+    },
+    {
+      "title": "Seo marketing expert seeking lamp/django cofounder or startup to join in sf",
+      "link": "https://news.ycombinator.com/item?id=5293464",
+      "hnUrl": "https://news.ycombinator.com/item?id=5293464",
+      "author": "robertaoliu",
+      "points": 1,
+      "comments": 0,
+      "matchedKeyword": "pinterest SEO traffic",
+      "summary": "Hi i am Rob. I am looking for an interesting startup to join for equity share or a lamp/django cofounder.About me: I run dealsextra.com.au and dealsextra.co.uk, one of the largestest daily deal aggregators / discount di…"
+    },
+    {
+      "title": "Show HN: DailyGame.online – a minimal daily puzzle arcade built with GPT-5.2",
+      "link": "https://dailygame.online",
+      "hnUrl": "https://news.ycombinator.com/item?id=46244765",
+      "author": "xmasdong",
+      "points": 1,
+      "comments": 0,
+      "matchedKeyword": "pinterest SEO traffic",
+      "summary": "Hi HN — I owned the domain dailygame.online and wanted to build something small that could eventually make money, but I didn’t have a clear idea at first. Around the same time GPT-5.2 came out, so I treated this as an e…"
+    },
+    {
+      "title": "Ask HN: We're building a saving app for European savers and need GTM advice",
+      "link": "https://news.ycombinator.com/item?id=46994985",
+      "hnUrl": "https://news.ycombinator.com/item?id=46994985",
+      "author": "AlePra00",
+      "points": 6,
+      "comments": 16,
+      "matchedKeyword": "pinterest SEO traffic",
+      "summary": "Hey HN, I'm Alessandro, founder of unflat.finance. We're an Italian startup building a stablecoin yield app for everyday Europeans people who have never touched a wallet, don't know what Morpho is, and have no interest …"
+    },
+    {
+      "title": "Ask HN: Commercial viability testing?",
+      "link": "https://news.ycombinator.com/item?id=1845594",
+      "hnUrl": "https://news.ycombinator.com/item?id=1845594",
+      "author": "borismus",
+      "points": 2,
+      "comments": 0,
+      "matchedKeyword": "pinterest SEO traffic",
+      "summary": "Dear HN,I'm working on a web based service that helps make purchase decisions. The service can potentially apply to any kind of purchase (ex. car, electronics, wine, etc). However I'd like to know its commercial viabili…"
+    },
+    {
+      "title": "How Pinterest Has Changed the Way Brands Create Content",
+      "link": "http://blog.curalate.com/how-pinterest-has-changed-brands-content-strategy/",
+      "hnUrl": "https://news.ycombinator.com/item?id=5300812",
+      "author": "gzapico",
+      "points": 1,
+      "comments": 0,
+      "matchedKeyword": "pinterest content strategy",
+      "summary": "1 points and 0 comments on blog.curalate.com."
+    },
+    {
+      "title": "Ask HN: Should medium, pinterest, WSJ, etc. be banned by search engines and HN?",
+      "link": "https://news.ycombinator.com/item?id=21816674",
+      "hnUrl": "https://news.ycombinator.com/item?id=21816674",
+      "author": "behnamoh",
+      "points": 3,
+      "comments": 0,
+      "matchedKeyword": "pinterest content strategy",
+      "summary": "Weblogs that are based on medium.com have no control over how their content is delivered. Basically, if you don't buy a plan, you cannot read an article on such websites.Another, less greedy, approach is also taken by p…"
+    },
+    {
+      "title": "Launch HN: Promoted (YC W21) - Search and feed ranking for marketplaces",
+      "link": "https://news.ycombinator.com/item?id=29071609",
+      "hnUrl": "https://news.ycombinator.com/item?id=29071609",
+      "author": "andrewyates2020",
+      "points": 74,
+      "comments": 34,
+      "matchedKeyword": "pinterest content strategy",
+      "summary": "Hi HN, we’re Andrew and Dan, and we founded Promoted (http:&#x2F;&#x2F;promoted.ai). We produce better search results and feed ranking for marketplaces, matching buyers and sellers more efficiently. This includes listin…"
+    },
+    {
+      "title": "Why You Need Video on Your Landing Page",
+      "link": "https://news.ycombinator.com/item?id=12969353",
+      "hnUrl": "https://news.ycombinator.com/item?id=12969353",
+      "author": "TrueFilmPro",
+      "points": 2,
+      "comments": 0,
+      "matchedKeyword": "pinterest content strategy",
+      "summary": "If you’re looking to generate conversion for your new or existing website it is imperative that you have an attention grabbing landing page. Think about the number of times you’ve visited websites and have left just as …"
+    },
+    {
+      "title": "Ask HN: What's a good strategy to get revenue from a content-based side hustle?",
+      "link": "https://news.ycombinator.com/item?id=33809108",
+      "hnUrl": "https://news.ycombinator.com/item?id=33809108",
+      "author": "illusiveman",
+      "points": 3,
+      "comments": 1,
+      "matchedKeyword": "pinterest content strategy",
+      "summary": "I'm going to try a side hustle based on learning content.What do you think is the best approach to get some revenue between these two?- Free content until building a user base, then start with \"premium\" content like for…"
+    }
+  ]
+}

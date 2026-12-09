@@ -1,0 +1,117 @@
+{
+  "fetchedAt": "2026-06-16T15:38:42.701Z",
+  "direction": "推广获客与冷启动",
+  "keywords": [
+    "reddit marketing",
+    "first paying customer",
+    "build in public"
+  ],
+  "sources": [
+    "https://hn.algolia.com/api/v1/search?query=reddit+marketing&tags=story&hitsPerPage=10",
+    "https://hn.algolia.com/api/v1/search?query=first+paying+customer&tags=story&hitsPerPage=10",
+    "https://hn.algolia.com/api/v1/search?query=build+in+public&tags=story&hitsPerPage=10"
+  ],
+  "count": 10,
+  "posts": [
+    {
+      "title": "How we got our first 100 paying customers",
+      "link": "https://www.stackfield.com/blog/how-we-got-our-first-100-paying-customers-33",
+      "hnUrl": "https://news.ycombinator.com/item?id=11057474",
+      "author": "mattiemass",
+      "points": 110,
+      "comments": 35,
+      "matchedKeyword": "first paying customer",
+      "summary": "110 points and 35 comments on stackfield.com."
+    },
+    {
+      "title": "How I Got the First Paying Customers for My Startup",
+      "link": "https://medium.com/@JonTuckerUSA/how-i-got-the-first-paying-customers-for-my-startup-in-10-days-e6054495a672",
+      "hnUrl": "https://news.ycombinator.com/item?id=8783791",
+      "author": "jteusa",
+      "points": 106,
+      "comments": 39,
+      "matchedKeyword": "first paying customer",
+      "summary": "106 points and 39 comments on medium.com."
+    },
+    {
+      "title": "Ask HN: How did you get your first paying customer?",
+      "link": "https://news.ycombinator.com/item?id=1698842",
+      "hnUrl": "https://news.ycombinator.com/item?id=1698842",
+      "author": "mailarchis",
+      "points": 68,
+      "comments": 24,
+      "matchedKeyword": "first paying customer",
+      "summary": "We are building a web application targeted towards educational institutions. We have recently started the sales process and have begun with making cold calls/visits to potential customers. Will appreciate it if you can …"
+    },
+    {
+      "title": "Our Journey to the First Paying Customer",
+      "link": "https://monolist.co/blog/2019/09/paying-customer-one/",
+      "hnUrl": "https://news.ycombinator.com/item?id=21011079",
+      "author": "scootingscooter",
+      "points": 34,
+      "comments": 0,
+      "matchedKeyword": "first paying customer",
+      "summary": "34 points and 0 comments on monolist.co."
+    },
+    {
+      "title": "Ask HN: How to get first 10 paying customers?",
+      "link": "https://news.ycombinator.com/item?id=26134790",
+      "hnUrl": "https://news.ycombinator.com/item?id=26134790",
+      "author": "usersys",
+      "points": 25,
+      "comments": 20,
+      "matchedKeyword": "first paying customer",
+      "summary": "My own network is not tech savvy or suitable to try my product. I am digging up cold emails but chance of success is pretty low.My product is partially complete. Before I invest further time and discover harsh truth, ho…"
+    },
+    {
+      "title": "Ask HN: How did you get your first paying customers?",
+      "link": "https://news.ycombinator.com/item?id=15074001",
+      "hnUrl": "https://news.ycombinator.com/item?id=15074001",
+      "author": "designerlye",
+      "points": 24,
+      "comments": 13,
+      "matchedKeyword": "first paying customer",
+      "summary": "24 points and 13 comments on news.ycombinator.com."
+    },
+    {
+      "title": "The Anatomy of Sales or How Andrew Warner Became Our First Paying Customer",
+      "link": "https://zapier.com/blog/2012/06/25/anatomy-of-sale-or-how-andrew-warner-became-our-first-paying-user/",
+      "hnUrl": "https://news.ycombinator.com/item?id=4157985",
+      "author": "WadeF",
+      "points": 23,
+      "comments": 1,
+      "matchedKeyword": "first paying customer",
+      "summary": "23 points and 1 comments on zapier.com."
+    },
+    {
+      "title": "Just introduced paid plans in my SaaS and got the first paying customer",
+      "link": "https://news.ycombinator.com/item?id=21776054",
+      "hnUrl": "https://news.ycombinator.com/item?id=21776054",
+      "author": "federiconitidi",
+      "points": 20,
+      "comments": 7,
+      "matchedKeyword": "first paying customer",
+      "summary": "As per the title, Today I just introduced a couple of paid options for my Saas and I just recorded the first payment, for a yearly Pro plan ($150).The tool is in the niche of Decentralized Finance (DeFi) and allows user…"
+    },
+    {
+      "title": "How I got my first paying customer",
+      "link": "http://www.lscott3.com/how-i-gotmy-first-paying-customer/",
+      "hnUrl": "https://news.ycombinator.com/item?id=4080451",
+      "author": "lscott3",
+      "points": 16,
+      "comments": 12,
+      "matchedKeyword": "first paying customer",
+      "summary": "16 points and 12 comments on lscott3.com."
+    },
+    {
+      "title": "Tell HN: My startup just got its first paying customer - woohoo",
+      "link": "https://news.ycombinator.com/item?id=2682874",
+      "hnUrl": "https://news.ycombinator.com/item?id=2682874",
+      "author": "jawns",
+      "points": 16,
+      "comments": 7,
+      "matchedKeyword": "first paying customer",
+      "summary": "Over the past few years, I've written about 60 small Facebook applications -- mostly having to do with enhancing productivity -- and recently, I gathered the 10 most useful and packaged them in a bundle:http://fab.press…"
+    }
+  ]
+}

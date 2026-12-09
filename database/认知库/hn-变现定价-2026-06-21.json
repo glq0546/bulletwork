@@ -1,0 +1,107 @@
+{
+  "fetchedAt": "2026-06-21T14:22:19.443Z",
+  "direction": "独立开发者变现与定价",
+  "keywords": [
+    "gumroad pricing",
+    "solo founder revenue",
+    "digital product pricing"
+  ],
+  "sources": [
+    "https://hn.algolia.com/api/v1/search?query=gumroad+pricing&tags=story&hitsPerPage=10",
+    "https://hn.algolia.com/api/v1/search?query=solo+founder+revenue&tags=story&hitsPerPage=10",
+    "https://hn.algolia.com/api/v1/search?query=digital+product+pricing&tags=story&hitsPerPage=10"
+  ],
+  "count": 9,
+  "posts": [
+    {
+      "title": "Ask HN: Recommended resources for pricing digital products/services?",
+      "link": "https://news.ycombinator.com/item?id=29954871",
+      "hnUrl": "https://news.ycombinator.com/item?id=29954871",
+      "author": "TheStagHeart",
+      "points": 44,
+      "comments": 8,
+      "matchedKeyword": "digital product pricing",
+      "summary": "What to price the things I make feels too much like guesswork to me. I would love to know any recommended advice for how to price digital products and services. How did you come up with the price for your project?"
+    },
+    {
+      "title": "Show HN: ParityDeals – Purchasing power parity pricing for digital products",
+      "link": "https://www.paritydeals.com/",
+      "hnUrl": "https://news.ycombinator.com/item?id=33618823",
+      "author": "sachinneravath",
+      "points": 2,
+      "comments": 0,
+      "matchedKeyword": "digital product pricing",
+      "summary": "2 points and 0 comments on paritydeals.com."
+    },
+    {
+      "title": "Ask HN: Does PPP (Parity Pricing) work for one-time digital products?",
+      "link": "https://apmcommunication.com/tech-lead",
+      "hnUrl": "https://news.ycombinator.com/item?id=46590480",
+      "author": "pingananth",
+      "points": 6,
+      "comments": 13,
+      "matchedKeyword": "digital product pricing",
+      "summary": "6 points and 13 comments on apmcommunication.com."
+    },
+    {
+      "title": "Why purchasing power parity pricing is a must for digital products?",
+      "link": "https://www.paritydeals.com/blog/why-purchasing-power-parity-pricing-is-a-must-for-digital-products/",
+      "hnUrl": "https://news.ycombinator.com/item?id=45297809",
+      "author": "sachinneravath",
+      "points": 1,
+      "comments": 0,
+      "matchedKeyword": "digital product pricing",
+      "summary": "1 points and 0 comments on paritydeals.com."
+    },
+    {
+      "title": "Dynamic Pricing: Let your prices rise or fall until you maximize revenue",
+      "link": "http://informationarchitects.jp/dynamic-pricing-for-digital-goods/ ",
+      "hnUrl": "https://news.ycombinator.com/item?id=954347",
+      "author": "_david",
+      "points": 25,
+      "comments": 14,
+      "matchedKeyword": "digital product pricing",
+      "summary": "I think this idea has potential.&#60;p&#62;Most freelancers/consultants know the prevailing advice for pricing you're work is to start your hourly rate off with an educated guess, based on the minimum income you need to…"
+    },
+    {
+      "title": "Ask HN: How to make international app pricing fair?",
+      "link": "https://news.ycombinator.com/item?id=27710263",
+      "hnUrl": "https://news.ycombinator.com/item?id=27710263",
+      "author": "eyeswideopen",
+      "points": 5,
+      "comments": 7,
+      "matchedKeyword": "digital product pricing",
+      "summary": "TL;DR Is pricing my app (iOS&#x2F;Android) based on PPP (purchasing power parity)[0] or the Big-Mac-Index[1] a good idea to mitigate the overpricing in poorer countries resulting from Apples&#x2F;Googles currency based …"
+    },
+    {
+      "title": "Part Two: Execution – Hatclone.com: A Study in Hybrid Physical/Digital Virality",
+      "link": "https://news.ycombinator.com/item?id=22286545",
+      "hnUrl": "https://news.ycombinator.com/item?id=22286545",
+      "author": "jonward",
+      "points": 3,
+      "comments": 0,
+      "matchedKeyword": "digital product pricing",
+      "summary": "Read Part One here -> https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=22286527How I built this. I needed a mobile-friendly and good-looking static page with a stripe checkout link. I decided to incorporate QR-codes …"
+    },
+    {
+      "title": "Launch HN: Goodcover (YC S17) – Cooperative renters insurance for half the price",
+      "link": "https://news.ycombinator.com/item?id=22368112",
+      "hnUrl": "https://news.ycombinator.com/item?id=22368112",
+      "author": "chrisplotz",
+      "points": 158,
+      "comments": 86,
+      "matchedKeyword": "digital product pricing",
+      "summary": "Hi HN, we’re Chris and Dan, co-founders of Goodcover (https:&#x2F;&#x2F;www.goodcover.com). Goodcover provides renters insurance (only in California at the moment) and operates as a cooperative. We take a fixed fee on e…"
+    },
+    {
+      "title": "Show HN: We built a zero-webhook Merchant of Record for SaaS",
+      "link": "https://www.kelviq.com/",
+      "hnUrl": "https://news.ycombinator.com/item?id=47245821",
+      "author": "alokdubey007",
+      "points": 3,
+      "comments": 4,
+      "matchedKeyword": "digital product pricing",
+      "summary": "Hi HN,We've been building Kelviq for the last couple of months and it's finally ready to share.Kelviq is a Merchant of Record (MoR) and monetization platform that you can integrate without building a custom webhook-to-d…"
+    }
+  ]
+}

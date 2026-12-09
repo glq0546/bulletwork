@@ -1,0 +1,119 @@
+{
+  "fetchedAt": "2026-06-21T14:22:19.443Z",
+  "direction": "GEO与AI搜索优化",
+  "keywords": [
+    "GEO optimization",
+    "Generative Engine Optimization",
+    "AI search ranking",
+    "AI overviews optimization"
+  ],
+  "sources": [
+    "https://hn.algolia.com/api/v1/search?query=GEO+optimization&tags=story&hitsPerPage=10",
+    "https://hn.algolia.com/api/v1/search?query=Generative+Engine+Optimization&tags=story&hitsPerPage=10",
+    "https://hn.algolia.com/api/v1/search?query=AI+search+ranking&tags=story&hitsPerPage=10",
+    "https://hn.algolia.com/api/v1/search?query=AI+overviews+optimization&tags=story&hitsPerPage=10"
+  ],
+  "count": 10,
+  "posts": [
+    {
+      "title": "As of June 2023, Google Search Ranking Treats .ai as a gTLD",
+      "link": "https://nicenic.net/news/messview.php?ID=37512",
+      "hnUrl": "https://news.ycombinator.com/item?id=36968304",
+      "author": "sandGorgon",
+      "points": 2,
+      "comments": 1,
+      "matchedKeyword": "AI search ranking",
+      "summary": "2 points and 1 comments on nicenic.net."
+    },
+    {
+      "title": "Ask HN: Does AI-Generated Text/Images Affect Search Engine Rankings?",
+      "link": "https://news.ycombinator.com/item?id=41625860",
+      "hnUrl": "https://news.ycombinator.com/item?id=41625860",
+      "author": "ankit84",
+      "points": 1,
+      "comments": 0,
+      "matchedKeyword": "AI search ranking",
+      "summary": "Is it safe to assume that search engines are now mainstream in detecting and ranking AI-generated content lower, especially if it’s repetitive or of lower quality?- How do search engines handle thousands of auto-generat…"
+    },
+    {
+      "title": "Why \"Rankings\" Don't Apply to AI Search",
+      "link": "https://semking.com/rankings-dont-apply-ai-search/",
+      "hnUrl": "https://news.ycombinator.com/item?id=43193279",
+      "author": "semking",
+      "points": 1,
+      "comments": 0,
+      "matchedKeyword": "AI search ranking",
+      "summary": "1 points and 0 comments on semking.com."
+    },
+    {
+      "title": "Getting started with machine-learned search ranking using Vespa.ai",
+      "link": "https://medium.com/vespa/learning-to-rank-with-vespa-9928bbda98bf",
+      "hnUrl": "https://news.ycombinator.com/item?id=21691451",
+      "author": "bratao",
+      "points": 1,
+      "comments": 0,
+      "matchedKeyword": "AI search ranking",
+      "summary": "1 points and 0 comments on medium.com."
+    },
+    {
+      "title": "Show HN: AsoLift – ASO Tools to Boost App Store and Google Play Rankings",
+      "link": "https://asolift.com/",
+      "hnUrl": "https://news.ycombinator.com/item?id=41787434",
+      "author": "krisozy",
+      "points": 3,
+      "comments": 0,
+      "matchedKeyword": "AI search ranking",
+      "summary": "Hey everyone!I’ve developed a few mobile apps and realized how time-consuming and challenging it is to create titles, subtitles, keywords, descriptions and localizations for a new app. To simplify this process, I create…"
+    },
+    {
+      "title": "Show HN:Fiig-The best way to mark up PDFs with AI [video]",
+      "link": "https://www.youtube.com/watch?v=FnOJnQvAbyw",
+      "hnUrl": "https://news.ycombinator.com/item?id=44963096",
+      "author": "ieuanking",
+      "points": 1,
+      "comments": 0,
+      "matchedKeyword": "AI search ranking",
+      "summary": "Hi HN!Big AI keeps missing the mark for students. Study Mode and current chatbots do not reinforce or build critical thinking skills to turn information into knowledge. Unlike ChatGPT or classic chatbots, we focused on …"
+    },
+    {
+      "title": "Show HN: Beginner's Guide to Answer Engine Optimization – The Future of Search?",
+      "link": "https://drive.google.com/file/d/15-5VOBDMLqIfEzLgIytw57cvS7kKtYLV/view?usp=drive_link",
+      "hnUrl": "https://news.ycombinator.com/item?id=44736329",
+      "author": "sukhmani1303",
+      "points": 1,
+      "comments": 0,
+      "matchedKeyword": "AI overviews optimization",
+      "summary": "Hi HN,I recently did a small research project exploring Answer Engine Optimization (AEO) — a rising field that focuses on helping content appear as the answer inside AI platforms like ChatGPT, Google AI Overviews, Bing …"
+    },
+    {
+      "title": "Launch HN: Sitefire (YC W26) – Automating actions to improve AI visibility",
+      "link": "https://news.ycombinator.com/item?id=47457472",
+      "hnUrl": "https://news.ycombinator.com/item?id=47457472",
+      "author": "vincko",
+      "points": 36,
+      "comments": 27,
+      "matchedKeyword": "AI overviews optimization",
+      "summary": "Hi HN! We're Vincent and Jochen from sitefire (https:&#x2F;&#x2F;sitefire.ai). Our platform makes it easy for brands to improve their visibility in AI search.We’ve been working together for years and have backgrounds in…"
+    },
+    {
+      "title": "Show HN: Crawlie – Free open-source SEO audit tool for humans and agents",
+      "link": "https://github.com/spronta/crawlie",
+      "hnUrl": "https://news.ycombinator.com/item?id=48592731",
+      "author": "seandotexe",
+      "points": 19,
+      "comments": 6,
+      "matchedKeyword": "AI overviews optimization",
+      "summary": "With AI, it's faster than ever to ship a marketing site... but most of what gets generated is slop that was never built to be found. Plus the tools meant to catch that fall short: most SEO auditors cost money, don't pla…"
+    },
+    {
+      "title": "After writing over 10k+ blogs, here's what I learned about AEO",
+      "link": "https://news.ycombinator.com/item?id=43751004",
+      "hnUrl": "https://news.ycombinator.com/item?id=43751004",
+      "author": "proriterz",
+      "points": 2,
+      "comments": 4,
+      "matchedKeyword": "AI overviews optimization",
+      "summary": "Before I proceed, I'm sure by now you know AEO is Answer Engine Optimization, or as some people call it- Ask Engine Optimization.This is a new term which is used to denote how your contents and the website you're postin…"
+    }
+  ]
+}

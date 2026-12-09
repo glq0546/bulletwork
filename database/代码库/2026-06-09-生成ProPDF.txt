@@ -1,0 +1,77 @@
+请为 ChargeDecode 项目生成一份 Pro 版退款指南 PDF，保存为 bulletwork-repo/charge-decode/refund-guide-pro.md。
+
+【PDF产品信息】
+- 标题：Credit Card Charge Decoder: The Ultimate Refund & Dispute Guide
+- 副标题：Your Complete Toolkit to Identify, Dispute, and Refund Unwanted Credit Card Charges
+- 定价：$19.99
+- 格式：先输出 Markdown 文件，后续可转为 PDF
+
+【内容结构 - 五大模块】
+
+模块一：100+ Merchant Code Quick-Reference Dictionary
+- 按字母顺序列出常见商户代码
+- 每个条目包含：乱码名称 → 真实公司名 → 扣款类型 → 退款难度（Easy/Medium/Hard）
+- 示例格式：
+  | 乱码 | 真实公司 | 扣款类型 | 退款难度 |
+  |------|---------|---------|:--------:|
+  | APLPRINCES | Apple iCloud | 订阅 | Easy |
+  | AMZN MKTP | Amazon Marketplace | 一次性 | Medium |
+- 从我们已有的20篇文章中提取数据，再补充80个常见商户代码
+- 退款难度判断标准：
+  - Easy = 公司有明确的退款政策和自助退款入口
+  - Medium = 需要联系客服，通常能退款
+  - Hard = 退款政策严格，或需要银行介入
+
+模块二：5 Ready-to-Use Dispute Letter Templates
+- 每封信包含：适用场景说明 + 完整信件正文（用户填空处用 [方括号] 标注）
+- 模板1：Unauthorized Charge Dispute（未授权扣款）
+- 模板2：Cancelled Subscription Still Billing（取消后仍被扣款）
+- 模板3：Duplicate Charge Dispute（重复扣款）
+- 模板4：Product Not Received Dispute（商品未收到）
+- 模板5：DCC / Hidden Fee Dispute（动态货币转换费/隐藏费用）
+- 每封信后面注明：什么时候用这封信、寄给哪个部门、预期处理时间
+- 信件语言：正式但不过度法律化，普通消费者能直接复制使用
+
+模块三：Bank Refund & Dispute Phone Number Quick-Reference
+- 按银行字母顺序列出美国主要银行的退款热线
+- 至少覆盖：Chase, Bank of America, Citi, Wells Fargo, Amex, Capital One, Discover, US Bank, PNC, TD Bank
+- 每个银行包含：客服电话、争议部门电话（如不同）、处理争议的通常时间、在线争议提交网址
+- 附加提示：如何高效与银行客服沟通（准备好哪些信息、如何陈述争议理由）
+
+模块四：Hidden Subscription Audit Checklist
+- 一份用户可以打印的清单，帮助审计自己的信用卡账单
+- 包含检查项：
+  - [ ] 检查过去3个月的所有循环扣款
+  - [ ] 识别免费试用转换的订阅
+  - [ ] 检查家庭成员是否使用我的卡订阅了服务
+  - [ ] 检查App Store/Google Play订阅
+  - [ ] 检查PayPal自动付款协议
+  - [ ] 检查Amazon Subscribe & Save
+  - [ ] 检查域名和网站托管续费
+  - [ ] 检查云存储服务（iCloud, Google One, Dropbox）
+  - [ ] 检查流媒体服务（Netflix, Hulu, Spotify, YouTube等）
+  - [ ] 检查软件订阅（Adobe, Microsoft 365, antivirus等）
+  - 等等，共15-20项
+- 每项附带操作指引（在哪里检查、如何取消）
+
+模块五：Pro Tips for Maximizing Refund Success Rate
+- 5-8个经过验证的提高退款成功率的技巧
+- 示例方向：
+  - 最佳打电话时间（避开高峰期）
+  - 如何礼貌但坚定地与客服沟通
+  - 什么时候提"chargeback"这个词能加速处理
+  - 如何利用银行App的自动争议功能
+  - 如何保留证据（截图、邮件、聊天记录）
+  - 争议被拒后如何升级（CFPB投诉等）
+- 每个技巧附带简要说明和具体操作步骤
+
+【格式要求】
+- Markdown格式，方便后续导出为PDF
+- 英文撰写，8年级阅读水平
+- 使用表格、清单、标题层级让内容结构化
+- 总长度：25-35页内容（Markdown约5000-8000字）
+- 封面页包含标题、副标题、ChargeDecode品牌标识
+- 末尾包含合规声明："This guide provides templates and tips for informational purposes only. It does not constitute legal or financial advice. Individual results may vary."
+
+【完成后】
+保存文件并告诉我内容总字数和模块完整性，等待下一步上传指令。

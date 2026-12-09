@@ -1,0 +1,25 @@
+
+打开 C:\Users\Administrator\Desktop\bulletwork-repo\charge-decode\refund-guide-pro.md
+
+第一项修正：商户代码7条
+1. 找到包含 "GOOGLE *TEMPORARY HOLD" 和 "Google (Pending)" 的行，替换为：| GOOGLE *TEMPORARY HOLD | Google verification hold (not a real charge) | Hold | Easy |
+2. 找到包含 "FOREIGN TRANSACTION FEE" 和 "Your Bank" 的行，替换为：| FOREIGN TRANSACTION FEE | Bank fee for international purchases (1-3%) | Fee | Hard |
+3. 找到包含 "DRI*AVAST" 的行，替换为：| DRI*AVAST SOFTWARE | Avast Antivirus (billed through Digital River) | Subscription | Medium |
+4. 找到包含 "ADOBE CREATIVE CLOUD" 和 "Adobe CC" 的行，替换为：| ADOBE CREATIVE CLOUD | Adobe Creative Cloud | Subscription | Easy |
+5. 找到包含 "LINKEDIN PREMIUM" 和 "LinkedIn" 的行，替换为：| LINKEDIN PREMIUM | LinkedIn Premium (Career/Business) | Subscription | Easy |
+6. 找到包含 "SPOTIFY USA" 和 "Spotify" 的行，替换为：| SPOTIFY USA | Spotify Premium | Subscription | Easy |
+7. 找到包含 "UBER TRIP" 和 "Uber" 的行，替换为：| UBER TRIP | Uber (ride or Uber Eats) | One-time | Medium |
+
+第二项修正：争议信5套加合规声明
+在模块二Template 1末尾 "Enclosures:" 部分之后，Template 2末尾 "Enclosures:" 部分之后，Template 3末尾 "Enclosures:" 部分之后，Template 4末尾 "Enclosures:" 部分之后，Template 5末尾 "Enclosures:" 部分之后，各加上：
+**Disclaimer:** This template is for reference only. It does not constitute legal or financial advice. Please verify all information with your bank before submitting a dispute.
+
+第三项修正：银行电话
+找到 TD Bank 的电话号码条目，1-800-937-2000 替换为：1-888-751-9000
+
+第四项修正：银行处理时间
+- American Express 的 "30-45 days" 改为 "20-40 days"
+- Citi 的 "30-45 days" 改为 "30-60 days"
+- Wells Fargo 的 "30-45 days" 改为 "30-60 days"
+
+全部完成后，逐项告诉我修正结果。这次必须确认每一处修改都实际保存到了文件中。

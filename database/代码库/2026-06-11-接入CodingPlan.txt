@@ -1,0 +1,15 @@
+打开 C:\Users\Administrator\.claude\settings.json
+
+如果没有 .claude 文件夹和 settings.json 文件，就新建它们。
+
+写入以下配置：
+{
+  "env": {
+    "ANTHROPIC_AUTH_TOKEN": "YOUR_ARK_API_KEY_HERE",
+    "ANTHROPIC_BASE_URL": "https://ark.cn-beijing.volces.com/api/coding",
+    "ANTHROPIC_MODEL": "ark-code-latest",
+    "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": "1"
+  }
+}
+
+保存文件。完成后告诉我配置是否写入成功。

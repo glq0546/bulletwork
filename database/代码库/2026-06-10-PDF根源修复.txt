@@ -1,0 +1,34 @@
+
+请修复 bulletwork-repo/charge-decode/refund-guide-pro.md 文件，然后重新生成PDF覆盖桌面旧文件。
+
+【根源修复：文本截断】
+谷歌审计发现争议信模板中以下句子仍未完整。请直接检查MD文件原文并补全：
+1. Template 1："...nor did I authorize anyone else to use my card for t" → 补全为完整句子
+2. Template 1："...Under the Fair Credit Billing Act, I have the right to di" → 补全为完整句子
+3. Template 1-5：所有模板末尾的合规声明都被截断（如"your ba"、"your ban"）→ 补全为"your bank."
+
+确保模板中每一句话都是完整句子，不再有截断。同时确保每个模板末尾的Disclaimer完整显示为：
+"**Disclaimer:** This template is for reference only. It does not constitute legal or financial advice. Please verify all information with your bank before sending."
+
+【修复二：FCBA法律提示强化】
+在Tip 8（第16页）中补充醒目的FCBA警告框：
+"> ⚠️ Important: While calling your bank is fast, only a written dispute mailed to the billing inquiries address within 60 days of the statement date legally preserves your rights under the Fair Credit Billing Act."
+
+【修复三：寄送地址指引强化】
+在Template 1的"Who to Send It To"部分改为：
+"Who to Send It To: Your card issuer's Billing Inquiries department. Use the Billing Inquiries address on your statement — NOT the payment address where you mail checks. Sending disputes to the wrong address may delay or void your FCBA rights."
+
+【修复四：排版修复】
+将第1页底部孤立的"Refund Difficulty Key"标题移到第2页顶部，紧挨着Key定义上方。
+
+【修复五：URL更新】
+将第17页（或免责声明页）中的 https://glq-api.asia/charge-decode/ 替换为 https://glq-api.asia/charge-decode/（确认是否使用正式域名）。
+
+【修复六：重新生成PDF】
+调整容器宽度确保所有文本在A4页面内完整显示，不裁切。
+重新生成PDF到桌面：C:\Users\Administrator\Desktop\ChargeDecode-Refund-Guide-Pro.pdf，覆盖旧文件。
+
+完成后告诉我：
+1. 每项修复的状态
+2. 新PDF文件大小
+3. 确认Template 1-5所有句子完整无截断

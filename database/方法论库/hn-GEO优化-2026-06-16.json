@@ -1,0 +1,119 @@
+{
+  "fetchedAt": "2026-06-16T15:38:42.701Z",
+  "direction": "GEO与AI搜索优化",
+  "keywords": [
+    "GEO optimization",
+    "Generative Engine Optimization",
+    "AI search ranking",
+    "AI overviews optimization"
+  ],
+  "sources": [
+    "https://hn.algolia.com/api/v1/search?query=GEO+optimization&tags=story&hitsPerPage=10",
+    "https://hn.algolia.com/api/v1/search?query=Generative+Engine+Optimization&tags=story&hitsPerPage=10",
+    "https://hn.algolia.com/api/v1/search?query=AI+search+ranking&tags=story&hitsPerPage=10",
+    "https://hn.algolia.com/api/v1/search?query=AI+overviews+optimization&tags=story&hitsPerPage=10"
+  ],
+  "count": 10,
+  "posts": [
+    {
+      "title": "AI Search Visibility: The Practical Guide to Generative Engine Optimization",
+      "link": "https://chatbenchmark.com/blog/ai-search-visibility-geo-guide/",
+      "hnUrl": "https://news.ycombinator.com/item?id=48132195",
+      "author": "zbiku",
+      "points": 3,
+      "comments": 1,
+      "matchedKeyword": "Generative Engine Optimization",
+      "summary": "3 points and 1 comments on chatbenchmark.com."
+    },
+    {
+      "title": "Generative Engine Optimization: How to Dominate AI Search",
+      "link": "https://arxiv.org/abs/2509.08919",
+      "hnUrl": "https://news.ycombinator.com/item?id=45242405",
+      "author": "pongogogo",
+      "points": 3,
+      "comments": 1,
+      "matchedKeyword": "Generative Engine Optimization",
+      "summary": "3 points and 1 comments on arxiv.org."
+    },
+    {
+      "title": "Geo – Generative Engine Optimization for LLM Discovery (Juicylinks.ai)",
+      "link": "https://www.juicylinks.ai",
+      "hnUrl": "https://news.ycombinator.com/item?id=45483192",
+      "author": "pruufsocial",
+      "points": 2,
+      "comments": 1,
+      "matchedKeyword": "Generative Engine Optimization",
+      "summary": "2 points and 1 comments on juicylinks.ai."
+    },
+    {
+      "title": "Show HN: We Built a Tool for Geo (Generative Engine Optimization)",
+      "link": "https://geofast.me/",
+      "hnUrl": "https://news.ycombinator.com/item?id=45495087",
+      "author": "furgesson",
+      "points": 1,
+      "comments": 1,
+      "matchedKeyword": "Generative Engine Optimization",
+      "summary": "1 points and 1 comments on geofast.me."
+    },
+    {
+      "title": "Generative Engine Optimization Platform Launch",
+      "link": "https://geogen.io",
+      "hnUrl": "https://news.ycombinator.com/item?id=44507763",
+      "author": "alexela84",
+      "points": 1,
+      "comments": 1,
+      "matchedKeyword": "Generative Engine Optimization",
+      "summary": "1 points and 1 comments on geogen.io."
+    },
+    {
+      "title": "Generative Engine Optimization Tools",
+      "link": "https://github.com/izak-fisher/generative-engine-optimization-tools",
+      "hnUrl": "https://news.ycombinator.com/item?id=44389063",
+      "author": "pneumaticteam",
+      "points": 1,
+      "comments": 1,
+      "matchedKeyword": "Generative Engine Optimization",
+      "summary": "1 points and 1 comments on github.com."
+    },
+    {
+      "title": "Generative Engine Optimization",
+      "link": "https://agentpatterns.ai/geo/",
+      "hnUrl": "https://news.ycombinator.com/item?id=48268160",
+      "author": "ankitg12",
+      "points": 1,
+      "comments": 0,
+      "matchedKeyword": "Generative Engine Optimization",
+      "summary": "1 points and 0 comments on agentpatterns.ai."
+    },
+    {
+      "title": "Show HN: I'm helping founders rank #1 on ChatGPT, Perplexity, Grok and other LLM",
+      "link": "https://llmseo.com",
+      "hnUrl": "https://news.ycombinator.com/item?id=43495169",
+      "author": "kogekar",
+      "points": 1,
+      "comments": 0,
+      "matchedKeyword": "AI search ranking",
+      "summary": "Hey guys, I’m the founder of AuthenticPosts .com and ValidatedSaaS .comOver the past few months, I’ve been digging into how LLMs rank websites. Now, I’m on a mission to help 500+ founders and creators improve their AI s…"
+    },
+    {
+      "title": "Traqer: Track keyword rankings in AI Search",
+      "link": "https://www.traqer.ai/",
+      "hnUrl": "https://news.ycombinator.com/item?id=44204640",
+      "author": "pizzathyme",
+      "points": 2,
+      "comments": 0,
+      "matchedKeyword": "AI search ranking",
+      "summary": "2 points and 0 comments on traqer.ai."
+    },
+    {
+      "title": "The Verge Mocking Its Search Rankings with AI",
+      "link": "https://www.seroundtable.com/google-responds-verge-mocking-search-rankings-37228.html",
+      "hnUrl": "https://news.ycombinator.com/item?id=40061686",
+      "author": "vincent_s",
+      "points": 2,
+      "comments": 0,
+      "matchedKeyword": "AI search ranking",
+      "summary": "2 points and 0 comments on seroundtable.com."
+    }
+  ]
+}

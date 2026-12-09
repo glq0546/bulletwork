@@ -1,0 +1,37 @@
+请修复 bulletwork-repo/charge-decode/refund-guide-pro.md 文件，然后重新生成PDF到桌面。
+
+【修复一：文本截断问题（谷歌审计发现，必须修）】
+检查并修复以下争议信模板中句子被截断的问题，确保所有句子完整：
+
+1. Template 1 (Unauthorized Charge Dispute)：
+   - 补全："...nor did I authorize anyone else to use my card for this transaction."
+   - 补全："...I have the right to dispute billing errors under the Fair Credit Billing Act."
+
+2. Template 4 (Product Not Received Dispute)：
+   - 补全："...but received no response / was told to wait indefinitely."
+
+3. Template 5 (DCC / Hidden Fee Dispute)：
+   - 补全："...additional charge of $[Fee Amount] labeled as [Fee Name]."
+   - 补全："...transaction was in my home currency, so no foreign transaction fee or conversion fee should have applied."
+
+【修复二：每套争议信模板末尾补全合规声明】
+5套模板的末尾都加上完整声明：
+"Disclaimer: This template is for reference only. It does not constitute legal or financial advice. Please verify all information with your bank before sending."
+
+【修复三：补充FCBA法律提示（合规要求）】
+在模块三（银行电话速查）末尾或模块五（专业技巧）Tip 8后面，添加一段醒目的FCBA提示：
+> "Note: While calling your bank is often the fastest way to resolve an issue under bank policy, only mailing a written dispute letter to your card issuer's dedicated billing inquiry address within 60 days legally preserves your rights under the Fair Credit Billing Act (FCBA). The issuer must acknowledge your dispute within 30 days and resolve it within 90 days."
+
+【修复四：修正寄送地址指引】
+在模块二的发送指引中，将"Who to Send It To"的说明改为：
+"Who to Send It To: Your credit card issuer's Billing Inquiries department. Use the Billing Inquiries address on your statement — NOT the payment address. Sending disputes to the wrong address may delay or void your rights."
+
+【修复五：PDF重新生成】
+调整页面边距确保文字不被裁切（最小安全边距：上下20mm、左右15mm）。
+重新生成PDF保存到桌面：C:\Users\Administrator\Desktop\ChargeDecode-Refund-Guide-Pro.pdf
+覆盖旧文件。
+
+完成后告诉我：
+1. 修改了多少处
+2. 新PDF文件路径和文件大小
+3. 确认文字截断问题已修复

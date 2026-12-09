@@ -1,0 +1,117 @@
+{
+  "fetchedAt": "2026-06-21T14:22:19.443Z",
+  "direction": "独立开发者工具链",
+  "keywords": [
+    "indie developer tool stack",
+    "free AI tools for solo founder",
+    "low cost SaaS infrastructure"
+  ],
+  "sources": [
+    "https://hn.algolia.com/api/v1/search?query=indie+developer+tool+stack&tags=story&hitsPerPage=10",
+    "https://hn.algolia.com/api/v1/search?query=free+AI+tools+for+solo+founder&tags=story&hitsPerPage=10",
+    "https://hn.algolia.com/api/v1/search?query=low+cost+SaaS+infrastructure&tags=story&hitsPerPage=10"
+  ],
+  "count": 10,
+  "posts": [
+    {
+      "title": "Show HN: Simple Routing – Low Cost Vehicle Routing APIs",
+      "link": "https://www.simplerouting.io",
+      "hnUrl": "https://news.ycombinator.com/item?id=47494042",
+      "author": "tristanmk",
+      "points": 3,
+      "comments": 2,
+      "matchedKeyword": "low cost SaaS infrastructure",
+      "summary": "At my last job, I worked on vehicle routing logistics - think traveling salesman problem, but with hundreds of vehicles across thousands of locations. I rewrote the entire routing platform, and in doing so I researched …"
+    },
+    {
+      "title": "Ask HN: Crowdsourcing a Map in Rural Africa",
+      "link": "https://news.ycombinator.com/item?id=27846143",
+      "hnUrl": "https://news.ycombinator.com/item?id=27846143",
+      "author": "bobberkarl",
+      "points": 2,
+      "comments": 1,
+      "matchedKeyword": "low cost SaaS infrastructure",
+      "summary": "Hi HN!I am asking for your guidance again.The problem: In Subsaharan Africa, maps are unreliable and&#x2F;or unavailable. Excluding city centers, there are no addresses, street names or the likes.The context: I was shoc…"
+    },
+    {
+      "title": "Making the analytics dashboard public for my SaaS after 6 months",
+      "link": "https://news.ycombinator.com/item?id=25915644",
+      "hnUrl": "https://news.ycombinator.com/item?id=25915644",
+      "author": "RaulOnRails",
+      "points": 1,
+      "comments": 0,
+      "matchedKeyword": "low cost SaaS infrastructure",
+      "summary": "I launched a remote job board on the 1st of Jun, 2020 on ProductHunt. It hit #4 at the end of the day, but we didn't get featured on Twitter or anywhere else. It's no wonder since it was a lousy launch. I didn't have a …"
+    },
+    {
+      "title": "Tell HN: We modeled the cost of boilerplate (it's ~80% of the budget)",
+      "link": "https://news.ycombinator.com/item?id=47260560",
+      "hnUrl": "https://news.ycombinator.com/item?id=47260560",
+      "author": "thesssaism",
+      "points": 3,
+      "comments": 0,
+      "matchedKeyword": "low cost SaaS infrastructure",
+      "summary": "We spent the last month modeling software budgets to figure out why velocity often feels so low even with senior teams. The short answer seems to be structural: about 80% of engineering time goes to non-differentiating …"
+    },
+    {
+      "title": "Multi-tenant SaaS is dead for mid-market (and why K8s namespaces are the future)",
+      "link": "https://news.ycombinator.com/item?id=46684686",
+      "hnUrl": "https://news.ycombinator.com/item?id=46684686",
+      "author": "nthypes",
+      "points": 1,
+      "comments": 0,
+      "matchedKeyword": "low cost SaaS infrastructure",
+      "summary": "After selling to mid-market customers, I've become convinced that multi-tenant SaaS architecture is the wrong model for anything beyond PLG at low price points.Enterprise procurement (and some mid-market) wants dedicate…"
+    },
+    {
+      "title": "Launch HN: Drifting in Space (YC W22) – A server process for every user",
+      "link": "https://driftingin.space/",
+      "hnUrl": "https://news.ycombinator.com/item?id=30502978",
+      "author": "paulgb",
+      "points": 108,
+      "comments": 57,
+      "matchedKeyword": "low cost SaaS infrastructure",
+      "summary": "Hi HN, we’re Paul and Taylor, and we’re launching Drifting in Space (https:&#x2F;&#x2F;driftingin.space). We build server software for performance-intensive browser-based applications. We make it easy to give every user…"
+    },
+    {
+      "title": "Show HN: Reviewskits – Open-source, headless, and self-hostable social proof",
+      "link": "https://reviewskits.com",
+      "hnUrl": "https://news.ycombinator.com/item?id=47614298",
+      "author": "LordKode",
+      "points": 6,
+      "comments": 2,
+      "matchedKeyword": "low cost SaaS infrastructure",
+      "summary": "Hi HN,I built Reviewskits because of a recurring frustration I faced while working for a web agency in Switzerland.Our designers created beautiful, pixel-perfect layouts, but when it came to testimonials, we were stuck …"
+    },
+    {
+      "title": " I Think Security Wins OmniCompete’s Cyber Security Challenge III ",
+      "link": "https://news.ycombinator.com/item?id=3183710",
+      "hnUrl": "https://news.ycombinator.com/item?id=3183710",
+      "author": "jessicalchalk",
+      "points": 1,
+      "comments": 0,
+      "matchedKeyword": "low cost SaaS infrastructure",
+      "summary": "After pitching its data security solution QI before a live audience of investors, industry, government, VCs and peers, I Think Security Ltd has been named the winner of the Cyber Security Challenge III: Data Leakage, in…"
+    },
+    {
+      "title": "Ask HN: How can one deal with bad management?",
+      "link": "https://news.ycombinator.com/item?id=304806",
+      "hnUrl": "https://news.ycombinator.com/item?id=304806",
+      "author": "bad_user",
+      "points": 22,
+      "comments": 23,
+      "matchedKeyword": "low cost SaaS infrastructure",
+      "summary": "I'm working at a big and renowned software company, but I'm not living in the USA, so my experience could be different from people working there. After all, big companies only come in third-world countries for cost-savi…"
+    },
+    {
+      "title": "Ask HN: Is Your Cloud Optimized? Or Are You Just Seeing Pretty Dashboards?",
+      "link": "https://news.ycombinator.com/item?id=42440338",
+      "hnUrl": "https://news.ycombinator.com/item?id=42440338",
+      "author": "BenjaminRey_",
+      "points": 2,
+      "comments": 0,
+      "matchedKeyword": "low cost SaaS infrastructure",
+      "summary": "Is Your Cloud Really Optimized? Or Are You Just Seeing Pretty Dashboards?Your cloud dashboard says you’re optimized. Your FinOps tool gives you gold stars for right-sizing instances and shutting down unused resources. B…"
+    }
+  ]
+}
