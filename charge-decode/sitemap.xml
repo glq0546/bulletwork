@@ -186,6 +186,21 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://glq-api.asia/charge-decode/pages/t-mobile-explained</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://glq-api.asia/charge-decode/pages/comcast-explained</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://glq-api.asia/charge-decode/pages/verizon-explained</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://glq-api.asia/charge-decode/pages/canva</loc>
     <lastmod>2026-06-15</lastmod>
     <priority>0.7</priority>
