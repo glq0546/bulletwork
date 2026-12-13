@@ -45,31 +45,12 @@ Honestly, it's not a scam in the sense that a hacker stole your card. It's a leg
 
 ## Customer Service
 
-**Phone:**
-
-1-866-538-3588
-
-Digital River Shopper Support
-
 **Website:**
 
 avast.com
 
 Account portal → Auto-renewal settings
 
-## Reddit User Discussions
-
-"I was so mad when I saw $90 gone from my account, but then I remembered I signed up for that $2 intro deal last summer."
-
-— u/LaptopLarry
-
-"Digital River handles a ton of software bills, so don't be scared by the DRI prefix, it's just their payment system."
-
-— u/SecureSally
-
-"You have to go into the Avast portal and click like three different buttons to actually stop the auto-billing, otherwise it just keeps coming back every year."
-
-— u/TechFixer92
 
 ## How to Get a Refund
 
@@ -95,7 +76,7 @@ You must log into your account at avast.com and turn off the auto-renewal settin
 
 **Can I get a refund if I didn't want the renewal?**
 
-Yes, Avast typically offers a 30-day money-back guarantee for annual renewals. You need to submit a refund request through their website or call Digital River support at 1-866-538-3588 within that window.
+Yes, Avast typically offers a 30-day money-back guarantee for annual renewals. You need to submit a refund request through their website within that window.
 
 ## Related Articles
 

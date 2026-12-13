@@ -51,19 +51,6 @@ In most cases, SQ * charges are perfectly legitimate. But they can look suspicio
 
 **Receipt Search:** Search your email inbox and text messages for "Square" or "receipt." Square automatically sends digital receipts if you've used your card at any Square merchant before.
 
-## Reddit User Discussions
-
-"I saw a charge for SQ * TOAST on my statement and panicked. Thought it was a restaurant I never went to. Turns out it was the mobile bar at a wedding last weekend. They used 'Toast' as their Square business name."
-
-— r/CreditCards
-
-"I had an SQ * charge from a name I'd never heard of. My wife bought yarn at a local knitting circle and the teacher used her own Square reader. Always check with family before calling the bank!"
-
-— r/personalfinance
-
-"Watch out for generic SQ * names. I had 'SQ * SERVICE' and spent three days trying to remember. It was the handyman who fixed my screen door — he swiped my card on his iPhone."
-
-— r/PersonalFinance
 
 ## How to Get a Refund
 

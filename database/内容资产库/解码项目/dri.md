@@ -45,31 +45,12 @@ Honestly, most of these are fine. It's usually a purchase you forgot about or an
 
 ## Customer Service
 
-**Phone:**
-
-1-866-538-3588
-
-Digital River Shopper Support
-
 **Website:**
 
 digitalriver.com
 
 Shopper Support → Order Lookup Tool
 
-## Reddit User Discussions
-
-"I freaked out when I saw DRI*Avast on my card statement. I thought someone stole my identity! Then I checked my email and realized it was just my antivirus auto-renewing. I wish they'd use the actual software name first."
-
-— u/tech_confused_22
-
-"My statement had a charge for DRI*NitroPDF. I completely forgot I signed up for their tool last year for a school project. Checked my bank app, saw DRI*, and immediately thought it was a hack. Don't worry, it's just Digital River."
-
-— u/software_guy_90
-
-"I always get confused by DRI* charges on my credit card. It's never the name of the app I bought. If you call them, they'll tell you what product it's for, so don't call your bank to dispute it until you check first."
-
-— u/grandma_coder
 
 ## How to Get a Refund
 
@@ -79,7 +60,7 @@ Shopper Support → Order Lookup Tool
 
 **Step 3.** Contact the software company's support team directly to request a refund, since they're the ones who created the program.
 
-**Step 4.** If the software company doesn't reply or refuses to help, contact Digital River support at 1-866-538-3588 or open a case on their website.
+**Step 4.** If the software company doesn't reply or refuses to help, contact Digital River support or open a case on their website.
 
 💡 **Want complete dispute templates and bank phone scripts?** [Get the Pro Guide →](https://decodeglq.gumroad.com/l/charge-decoder-pro)
 
@@ -93,9 +74,6 @@ DRI* stands for Digital River, which is a payment processor that software compan
 
 You can visit digitalriver.com and go to their shopper support page. They have an online order lookup tool where you can find details about the charge by typing in your email and the last four digits of your credit card.
 
-**Is 1-866-538-3588 the official number for Digital River support?**
-
-Yes, 1-866-538-3588 is Digital River's official shopper support number. You can call this toll-free line to speak with their customer service team and get help identifying any unrecognized charges.
 
 ## Related Articles
 

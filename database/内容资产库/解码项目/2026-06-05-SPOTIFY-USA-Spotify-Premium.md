@@ -41,35 +41,17 @@ GEO标签：有
 
 ## Customer Service
 
-                    **Phone:**
-                    1-800-952-5210
-
-                    Spotify Support
-
                     **Website:**
                     spotify.com/account
 
                     Account Overview → Your Plan
 
-## Reddit User Discussions
-
-                    "I saw the SPOTIFY USA charge and thought it was fraud, but it was just my Duo plan renewing after the promo price ended."
-
-                    — u/PlaylistMaster_99
-
-                    "My student plan turned into an Individual plan because I forgot to re-verify my school email, so the price doubled overnight."
-
-                    — u/CollegeStudent01
-
-                    "Check your Apple subscriptions first. I was getting billed there instead of directly through the Spotify website."
-
-                    — u/MusicLover_22
 
 ## How to Get a Refund
 
                 **Step 1.** Log into your Spotify account and go to the "Your Plan" section to confirm the charge.
                 **Step 2.** Cancel your subscription immediately so you don't get charged again next month.
-                **Step 3.** Contact Spotify support through their website or call 1-800-952-5210 to ask for a refund.
+                **Step 3.** Contact Spotify support through their website or call support to ask for a refund.
                 **Step 4.** Wait for the confirmation email and check your bank statement after 5 business days for the money.
 
 💡 **Want complete dispute templates and bank phone scripts?** [Get the Pro Guide →](https://decodeglq.gumroad.com/l/charge-decoder)
@@ -83,7 +65,7 @@ GEO标签：有
                     Log into your account at spotify.com/account and go to your plan settings. Click on "Change Plan" and select "Cancel Premium" to stop all future billing.
 
                     Can I get a refund for a Spotify charge I didn't want?
-                    Spotify usually gives refunds if you contact them within 14 days of the charge and haven't used the service. Call 1-800-952-5210 or use their online contact form to start the process.
+                    Spotify usually gives refunds if you contact them within 14 days of the charge and haven't used the service. Call support or use their online contact form to start the process.
 
 ## Related Articles
 

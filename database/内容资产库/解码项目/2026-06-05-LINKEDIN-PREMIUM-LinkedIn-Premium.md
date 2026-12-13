@@ -39,29 +39,11 @@ GEO标签：有
 
 ## Customer Service
 
-                    **Phone:**
-                    1-866-774-3286
-
-                    LinkedIn Support
-
                     **Website:**
                     linkedin.com/premium
 
                     Settings → Account Preferences → Subscriptions
 
-## Reddit User Discussions
-
-                    "I only wanted to see who viewed my profile for one day and now I'm out 40 bucks because I missed the cancellation window by two hours."
-
-                    — u/JobHunterPro
-
-                    "The cancel button is so hard to find on the mobile app; you're better off logging in on a desktop computer to stop the charges."
-
-                    — u/CancelKing
-
-                    "I reached out to their support right after the charge hit and told them I meant to cancel. They actually gave me a refund since I hadn't used any InMail credits yet."
-
-                    — u/MarketingGal_99
 
 ## How to Get a Refund
 

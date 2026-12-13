@@ -45,31 +45,12 @@ Honestly, most of these are fine. It's a real charge from Spotify for a service 
 
 ## Customer Service
 
-**Phone:**
-
-1-800-952-5210
-
-Spotify Support
-
 **Website:**
 
 spotify.com/account
 
 Account Overview → Your Plan
 
-## Reddit User Discussions
-
-"I saw the SPOTIFY USA charge and thought it was fraud, but it was just my Duo plan renewing after the promo price ended."
-
-— u/PlaylistMaster_99
-
-"My student plan turned into an Individual plan because I forgot to re-verify my school email, so the price doubled overnight."
-
-— u/CollegeStudent01
-
-"Check your Apple subscriptions first. I was getting billed there instead of directly through the Spotify website."
-
-— u/MusicLover_22
 
 ## How to Get a Refund
 
@@ -77,7 +58,7 @@ Account Overview → Your Plan
 
 **Step 2.** Cancel your subscription immediately so you don't get charged again next month.
 
-**Step 3.** Contact Spotify support through their website or call 1-800-952-5210 to ask for a refund.
+**Step 3.** Contact Spotify support through their website or call support to ask for a refund.
 
 **Step 4.** Wait for the confirmation email and check your bank statement after 5 business days for the money.
 
@@ -95,7 +76,7 @@ Log into your account at spotify.com/account and go to your plan settings. Click
 
 **Can I get a refund for a Spotify charge I didn't want?**
 
-Spotify usually gives refunds if you contact them within 14 days of the charge and haven't used the service. Call 1-800-952-5210 or use their online contact form to start the process.
+Spotify usually gives refunds if you contact them within 14 days of the charge and haven't used the service. Call support or use their online contact form to start the process.
 
 ## Related Articles
 

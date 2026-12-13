@@ -39,29 +39,11 @@ GEO标签：有
 
 ## Customer Service
 
-                    **Phone:**
-                    1-855-836-3987
-
-                    Google Support
-
                     **Website:**
                     payments.google.com
 
                     Sign in → Subscriptions tab
 
-## Reddit User Discussions
-
-                    "I spent an hour looking for this charge and it turns out my 7-year-old clicked the 'no ads' button on his iPad."
-
-                    — u/TechSupportGuy
-
-                    "Check your other Gmail accounts. I had a trial running on an old college email I hadn't checked in six months."
-
-                    — u/SubSlayer88
-
-                    "I didn't realize YouTube Music and YouTube Premium were the same bill. I thought I was being double charged but it's just one subscription."
-
-                    — u/MusicLoverVibes
 
 ## How to Get a Refund
 

@@ -53,19 +53,6 @@ GEO标签：有
 
                     Check fee schedule in card terms
 
-## Reddit User Discussions
-
-                    "Saw a $4 FOREIGN TRANSACTION FEE and freaked out. Turns out it was from a UK website I bought a gift from. Wish I used my Venture card."
-
-                    — u/traveljunkie88
-
-                    "Got hit with a fee for Canva because they process payments overseas. Even though I paid in dollars! Switched to a no-fee card and problem solved."
-
-                    — u/designerdave
-
-                    "Called my bank to complain but they said it's standard. You can't get a refund for past fees, but definitely apply for a card without them."
-
-                    — u/penny_pincher
 
 ## How to Avoid / Get a Refund
 

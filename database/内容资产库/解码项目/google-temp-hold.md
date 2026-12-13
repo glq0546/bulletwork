@@ -49,27 +49,12 @@ A genuine GOOGLE *TEMPORARY HOLD is not fraud — it's a standard security measu
 
 ## Customer Service
 
-**Phone:**
-
-1-855-836-3987
-
-Google Support
-
 **Website:**
 
 payments.google.com
 
 Sign in → Activity tab
 
-## Reddit User Discussions
-
-"I just logged into my banking app and saw GOOGLE *TEMPORARY HOLD for $1.00. I am panicking. Did my card get hacked?" — "Do not panic! This is just a test hold. Did you register your card to Google Pay recently? The pending dollar will disappear in a few days."
-
-— r/personalfinance
-
-"My bank shows a pending hold of $1.95 from Google. Is this normal?" — "Completely normal. Google does this to verify new payment methods. The pending hold dropped off my account after three days."
-
-— r/GooglePixel
 
 ## What to Do (It's Not a Refund)
 
@@ -97,7 +82,7 @@ Most banks will remove the temporary hold within 1 to 7 business days. In some c
 
 **Can I call someone to remove a pending hold immediately?**
 
-Google cannot manually remove a pending hold once it has been initiated. You must wait for your credit card issuer to release the held funds automatically. If the hold does not clear after a week, you can call Google support at 1-855-836-3987 or contact your bank's customer service team for help.
+Google cannot manually remove a pending hold once it has been initiated. You must wait for your credit card issuer to release the held funds automatically. If the hold does not clear after a week, you can contact your bank's customer service team for help.
 
 ## Related Articles
 

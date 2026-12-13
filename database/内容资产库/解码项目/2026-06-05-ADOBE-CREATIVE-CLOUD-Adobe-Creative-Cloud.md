@@ -41,35 +41,17 @@ GEO标签：有
 
 ## Customer Service
 
-                    **Phone:**
-                    1-800-833-6687
-
-                    Adobe Support
-
                     **Website:**
                     account.adobe.com
 
                     Sign in → Plans & Payment
 
-## Reddit User Discussions
-
-                    "I tried to cancel my All Apps plan after three months and Adobe told me I owed them $150 just to stop the service. I was so mad!"
-
-                    — u/DesignWizard_92
-
-                    "There are tons of Reddit threads about this. If you talk to the chat support and act really nice, they sometimes waive the cancellation fee or give you two months for free."
-
-                    — u/PixelPusher88
-
-                    "I didn't even know I was on a yearly plan. The charge will look like this on your statement every month until the 12 months are up, even if you delete the apps."
-
-                    — u/FreelanceLife_01
 
 ## How to Get a Refund
 
                 **Step 1.** Log into account.adobe.com and click on "Manage Plan" to see if you're still within the 14-day window for a full refund.
                 **Step 2.** Check if you have an "annual plan paid monthly" and calculate whether you'll be hit with the 50% cancellation penalty.
-                **Step 3.** Open a live chat with Adobe support or call 1-800-833-6687. Explain that you didn't understand the yearly commitment.
+                **Step 3.** Open a live chat with Adobe support or call support. Explain that you didn't understand the yearly commitment.
                 **Step 4.** If they refuse a refund, ask the agent to waive the early termination fee as a "one-time courtesy" before you close the account.
 
 💡 **Want complete dispute templates and bank phone scripts?** [Get the Pro Guide →](https://decodeglq.gumroad.com/l/charge-decoder)
@@ -83,7 +65,7 @@ GEO标签：有
                     Log into your Adobe account and cancel the subscription under the "Plans" menu. Simply uninstalling the apps from your computer will not stop the monthly billing.
 
                     Can I get a refund from Adobe?
-                    Adobe offers a full refund if you cancel within 14 days of your initial purchase. Past that window, contact support at 1-800-833-6687 to ask for a special exception.
+                    Adobe offers a full refund if you cancel within 14 days of your initial purchase. Past that window, contact support to ask for a special exception.
 
 ## Related Articles
 

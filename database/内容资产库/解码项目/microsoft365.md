@@ -45,31 +45,12 @@ Honestly, most of these are fine. It's a legitimate charge from Microsoft. But i
 
 ## Customer Service
 
-**Phone:**
-
-1-877-696-7786
-
-Microsoft Support
-
 **Website:**
 
 account.microsoft.com
 
 Sign in → Services & Subscriptions
 
-## Reddit User Discussions
-
-"I didn't think I needed the sub until I lost my phone and realized all my photos were backed up on OneDrive."
-
-— u/CloudStorageGuru
-
-"The charge hit me right after my one-month trial ended, but luckily Microsoft gave me a refund since I hadn't opened Word yet."
-
-— u/StudentBudgetLife
-
-"I share the Family plan with five other people, so it's actually way cheaper than paying for everyone separately."
-
-— u/WorkFromHomeMom
 
 ## How to Get a Refund
 
@@ -95,7 +76,7 @@ Log into your Microsoft account online and go to the "Services & Subscriptions" 
 
 **Can I get a refund for a Microsoft 365 charge?**
 
-Yes, Microsoft usually offers a refund if you cancel within 30 days of an annual charge. You can request this directly through your account dashboard or by calling 1-877-696-7786.
+Yes, Microsoft usually offers a refund if you cancel within 30 days of an annual charge. You can request this directly through your account dashboard or by calling support.
 
 ## Related Articles
 

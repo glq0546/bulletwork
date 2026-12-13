@@ -46,19 +46,6 @@ Honestly, most of these are fine. It's normal to feel worried when you don't rec
 
 If you have a question about a specific charge, contact the merchant where you made the purchase. If you can't find the merchant or you're sure the charge is wrong, call the number on the back of your card to speak with your bank.
 
-## Reddit User Discussions
-
-"I saw POS DEBIT on my statement and was so confused, but then I realized it was just the local taco truck that uses a Square reader."
-
-— u/TechSavvy_User
-
-"The POS DEBIT label is just how our system sends info to the bank; it usually cuts off our store name because the ID number takes up too much room."
-
-— u/RetailManager99
-
-"Whenever I see POS DEBIT with a weird city name, I just check my Google Maps history to see which gas station I stopped at that day."
-
-— u/TravelBug_88
 
 ## How to Get a Refund
 

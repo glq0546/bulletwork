@@ -45,31 +45,12 @@ Honestly, most of these are fine. Hulu is a massive, legitimate company owned by
 
 ## Customer Service
 
-**Phone:**
-
-1-888-265-6650
-
-Hulu Support
-
 **Website:**
 
 hulu.com/account
 
 Sign in → Manage Plan
 
-## Reddit User Discussions
-
-"I saw HULU.COM for $17.99 and realized I've been paying for the no-ads version for three months without even using it."
-
-— u/StreamingFanatic
-
-"My kid clicked a button on the Roku and signed us back up for Hulu after I had already cancelled it last year."
-
-— u/ParentLife82
-
-"I got hit with the full price because I didn't realize my $1 a month promo only lasted for a year. I have to stay on top of those dates!"
-
-— u/DealHunter99
 
 ## How to Get a Refund
 
@@ -77,7 +58,7 @@ Sign in → Manage Plan
 
 **Step 2.** Cancel the subscription immediately through the account settings so you aren't billed again while waiting for a refund.
 
-**Step 3.** Call Hulu support at 1-888-265-6650 or use their online chat to explain that you were charged by mistake or forgot to cancel a trial.
+**Step 3.** Call Hulu support or use their online chat to explain that you were charged by mistake or forgot to cancel a trial.
 
 **Step 4.** Ask the agent for a one-time refund of the most recent charge and wait for the confirmation email from their billing department.
 
@@ -95,7 +76,7 @@ Log into your account at hulu.com/account and find the "Cancel Your Subscription
 
 **Can I get a refund for a Hulu charge I didn't want?**
 
-Hulu generally doesn't offer refunds for partial months, but they often make exceptions if you haven't used the service since the charge. Call 1-888-265-6650 to speak with an agent to request your money back.
+Hulu generally doesn't offer refunds for partial months, but they often make exceptions if you haven't used the service since the charge. Call support to speak with an agent to request your money back.
 
 ## Related Articles
 

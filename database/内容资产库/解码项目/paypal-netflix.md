@@ -42,31 +42,12 @@ Honestly, most of these are fine. It's a standard way for Netflix to handle bill
 
 ## Customer Service
 
-**Phone:**
-
-1-888-221-1161
-
-PayPal Support
-
 **Website:**
 
 paypal.com
 
 Settings → Automatic Payments
 
-## Reddit User Discussions
-
-"I was panicking about a PayPal charge until I realized my Netflix was set to auto-pay through my PayPal balance instead of my bank."
-
-— u/StreamDreamer
-
-"Make sure you check your PayPal 'Automatic Payments' list because sometimes the billing stays active even if you think you deleted your Netflix profile."
-
-— u/CordCutter99
-
-"The PAYPAL *NETFLIX label is just a sign that your card is the backup funding source for your PayPal wallet."
-
-— u/TechSupportAl
 
 ## How to Get a Refund
 
@@ -76,7 +57,7 @@ Settings → Automatic Payments
 
 **Step 3.** Use the Netflix Help Center live chat to explain that you were charged accidentally and ask for a refund.
 
-**Step 4.** If Netflix won't help, call PayPal at 1-888-221-1161 to open a billing dispute for an unauthorized or incorrect charge.
+**Step 4.** If Netflix won't help, call PayPal to open a billing dispute for an unauthorized or incorrect charge.
 
 💡 **Want complete dispute templates and bank phone scripts?** [Get the Pro Guide →](https://decodeglq.gumroad.com/l/charge-decoder-pro)
 
@@ -92,7 +73,7 @@ Log into PayPal, go to your settings, and find "Automatic Payments." Look for Ne
 
 **Can I get a refund for a PAYPAL *NETFLIX charge?**
 
-Yes, you can request a refund through Netflix if you haven't used the service during the billing period. If they refuse, contact PayPal support at 1-888-221-1161 to dispute the charge.
+Yes, you can request a refund through Netflix if you haven't used the service during the billing period. If they refuse, contact PayPal support to dispute the charge.
 
 ## Related Articles
 

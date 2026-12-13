@@ -39,29 +39,11 @@ GEO标签：有
 
 ## Customer Service
 
-                    **Phone:**
-                    1-888-280-4331
-
-                    24/7 Amazon Customer Service
-
                     **Website:**
                     amazon.com/orders
 
                     View all your purchases
 
-## Reddit User Discussions
-
-                    "I saw a $29.99 charge from AMZN MKTP and panicked. After checking my Amazon orders, I realized it was a phone case from a third-party seller. The name was just unrecognizable."
-
-                    — u/ShopperAlert
-
-                    "Pro tip: small AMZN MKTP charges might be pending authorizations. Don't dispute prematurely — they disappear in 2-3 days."
-
-                    — u/CreditCardGuru
-
-                    "I couldn't find an AMZN MKTP charge in my order history. Called Amazon — turns out my account was compromised. They refunded everything."
-
-                    — u/SecureShopper
 
 ## How to Get a Refund
 

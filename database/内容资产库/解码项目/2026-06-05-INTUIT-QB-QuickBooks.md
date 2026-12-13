@@ -41,35 +41,17 @@ GEO标签：有
 
 ## Customer Service
 
-                    **Phone:**
-                    1-800-446-8848
-
-                    Intuit QuickBooks Support
-
                     **Website:**
                     quickbooks.intuit.com
 
                     Log in to check Billing & Subscription
 
-## Reddit User Discussions
-
-                    "I saw a $90 charge from INTUIT *QB. Haven't owned a business in three years! Turns out when I closed my shop, I never actually cancelled the subscription. I just deleted the app. Deleting the app does not stop the billing!"
-
-                    — r/smallbusiness
-
-                    "I thought my card was hacked. Found out I clicked 'Yes' on a bundle deal during tax season and was signed up for a QuickBooks trial. It hit me for $30 a month later. Customer service refunded it."
-
-                    — r/personalfinance
-
-                    "My accountant used my card for the QB subscription. I didn't recognize the name INTUIT and almost disputed it. Glad I checked my emails first."
-
-                    — r/Accounting
 
 ## How to Get a Refund
 
                 **Step 1.** Log into your Intuit account at quickbooks.intuit.com. Use "Forgot Password" if needed.
                 **Step 2.** Go to Settings (gear icon) → "Account and Settings" → "Billing & Subscription" to see your plan and charge history.
-                **Step 3.** Cancel the subscription right there in the dashboard, then call 1-800-446-8848 to request a refund. If you haven't used the software in months, they can see that and are more likely to refund.
+                **Step 3.** Cancel the subscription right there in the dashboard, then call support to request a refund. If you haven't used the software in months, they can see that and are more likely to refund.
                 **Step 4.** If Intuit refuses, dispute with your bank. Note: this may cause Intuit to ban your email from all their products, including TurboTax.
 
 💡 **Want complete dispute templates and bank phone scripts?** [Get the Pro Guide →](https://decodeglq.gumroad.com/l/charge-decoder)
@@ -83,7 +65,7 @@ GEO标签：有
                     You may have signed up for a 30-day free trial while doing personal taxes via TurboTax and forgot to cancel, or an accountant/bookkeeper may have used your card to set up a subscription for you.
 
                     How do I get a refund for an INTUIT *QB charge?
-                    Log into your Intuit account at quickbooks.intuit.com, cancel the subscription under "Billing & Subscription," then call 1-800-446-8848 to request a refund from customer service.
+                    Log into your Intuit account at quickbooks.intuit.com, cancel the subscription under "Billing & Subscription," then call support to request a refund from customer service.
 
 ### Get the Complete Refund Guide (PDF)
 

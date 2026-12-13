@@ -41,36 +41,18 @@ GEO标签：有
 
 ## Customer Service
 
-                    **Phone:**
-                    1-888-221-1161
-
-                    PayPal Official Support
-
                     **Website:**
                     paypal.com
 
                     Sign in → Activity tab → Resolution Center
 
-## Reddit User Discussions
-
-                    "I saw PYPL *ETSY on my card and freaked out. I thought my account got hacked, but then I realized I bought a vintage mug last night while half-asleep. My bad!"
-
-                    — u/anxious_shopper99
-
-                    "Mine said PYPL *PATREON. I didn't recognize it at first and almost disputed it with my bank, but then I checked my emails and saw it was my monthly podcast subscription."
-
-                    — u/gamer_dude_92
-
-                    "If you see a weird PYPL charge, just look at your actual PayPal activity log. The merchant name on your bank statement is sometimes totally different from the shop's real name."
-
-                    — u/frugal_mom_88
 
 ## How to Get a Refund
 
                 **Step 1.** Log into your PayPal account at paypal.com and check your activity log to match the charge.
                 **Step 2.** Note down the merchant's contact details and the transaction ID from the charge details.
                 **Step 3.** Contact the merchant directly using the email or phone number to ask them for a refund.
-                **Step 4.** If the merchant doesn't respond or you don't recognize the transaction, open a dispute in PayPal's Resolution Center or call 1-888-221-1161.
+                **Step 4.** If the merchant doesn't respond or you don't recognize the transaction, open a dispute in PayPal's Resolution Center or call support.
 
 💡 **Want complete dispute templates and bank phone scripts?** [Get the Pro Guide →](https://decodeglq.gumroad.com/l/charge-decoder)
 
@@ -81,10 +63,6 @@ GEO标签：有
 
                     How can I dispute an unauthorized PYPL transaction?
                     You can log into your account at paypal.com and navigate to the Resolution Center. From there, you can report unauthorized activity, submit evidence, and request your money back.
-
-                    Is 1-888-221-1161 safe to call for PayPal support?
-                    Yes, 1-888-221-1161 is PayPal's official customer service phone number. You can call this number directly to speak with an agent about any unrecognized PYPL transactions.
-
 ## Related Articles
 
                 [What is APLPRINCES on my credit card statement?](aplprinces.html)

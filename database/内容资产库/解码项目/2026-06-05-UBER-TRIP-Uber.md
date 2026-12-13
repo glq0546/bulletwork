@@ -55,19 +55,6 @@ GEO标签：有
 
                     App → Your Trips → Help
 
-## Reddit User Discussions
-
-                    "Saw a $1 charge from UBER TRIP and freaked out. Turns out it was just a pending hold from when I checked the fare estimate. It fell off after three days."
-
-                    — u/nightowl_22
-
-                    "My final ride cost was $10 more than the app said. I went to the help section in the app, disputed the fare, and Uber actually refunded the difference within an hour."
-
-                    — u/pizzalover99
-
-                    "Got hit with a huge charge for a ride in Mexico. Turned out my bank added a foreign transaction fee. Make sure you check your bank's currency rules."
-
-                    — u/traveling_tom
 
 ## How to Get a Refund
 

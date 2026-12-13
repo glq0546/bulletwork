@@ -45,27 +45,12 @@ In almost all cases, MSFT * is a legitimate charge. These charges are commonly d
 
 ## Customer Service
 
-**Phone:**
-
-1-877-696-7786
-
-Microsoft Support
-
 **Website:**
 
 account.microsoft.com
 
 Sign in → Services & Subscriptions
 
-## Reddit User Discussions
-
-"I woke up to a $99.99 charge from MSFT on my bank statement. I do not remember buying anything. Is my card compromised?" — "Take a deep breath! That exact amount is the Microsoft 365 Family plan. Check your account page. If you cancel today, they will usually issue an automatic refund."
-
-— r/techsupport
-
-"I have a $14.99 charge from MSFT and I don't even use Windows. I use a Mac!" — "Do your kids have an Xbox? My son bought a Game Pass subscription with my saved credit card. Ask your family first!"
-
-— r/CreditCards
 
 ## How to Get a Refund
 
@@ -75,7 +60,7 @@ Sign in → Services & Subscriptions
 
 **Step 3.** Select the subscription, click "Manage," then "Cancel subscription." If within the grace period, you'll be offered a full refund.
 
-**Step 4.** If online refund fails, call 1-877-696-7786. If still unresolved, dispute with your bank.
+**Step 4.** If online refund fails, call support. If still unresolved, dispute with your bank.
 
 💡 **Want complete dispute templates and bank phone scripts?** [Get the Pro Guide →](https://decodeglq.gumroad.com/l/charge-decoder-pro)
 
@@ -87,7 +72,7 @@ This usually happens due to an active, auto-renewing subscription like Microsoft
 
 **Can I get a refund for an accidental MSFT * charge?**
 
-Yes, Microsoft often issues automatic refunds for yearly subscriptions if you cancel them within 30 days of the renewal date. To request your money back, sign in to your Microsoft dashboard and look for the cancellation options under your subscriptions. If that fails, you can contact their support phone line at 1-877-696-7786.
+Yes, Microsoft often issues automatic refunds for yearly subscriptions if you cancel them within 30 days of the renewal date. To request your money back, sign in to your Microsoft dashboard and look for the cancellation options under your subscriptions. If that fails, you can contact Microsoft support.
 
 **Does MSFT * cover services like LinkedIn or GitHub?**
 

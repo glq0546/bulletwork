@@ -51,31 +51,12 @@ Don't panic yet. Go to your GoDaddy account and check your product list. Look at
 
 ## Customer Service
 
-**Phone:**
-
-1-480-505-8877
-
-GoDaddy Support
-
 **Website:**
 
 godaddy.com/account
 
 Sign in → My Products → Billing
 
-## Reddit User Discussions
-
-"Just got hit with a $70 charge from GODADDY. Totally forgot I bought a .com for 99 cents back in 2022. Crazy renewal price."
-
-— u/sidehustle_mike
-
-"Same thing happened to me. Called their support and complained. They actually refunded the domain renewal because it hadn't been 30 days yet. Always check your auto-renew settings!"
-
-— u/webdev_sarah
-
-"Check your invoices carefully. They charged me for domain privacy separately. I didn't even know I had it. Had to dispute it with my bank."
-
-— u/marketing_dan
 
 ## How to Get a Refund
 
@@ -85,7 +66,7 @@ Sign in → My Products → Billing
 
 **Step 3.** Cancel the auto-renewal for that product. Then, request a refund for the recent charge.
 
-**Step 4.** If GoDaddy won't refund you, call customer support at 1-480-505-8877. You can also call your bank to dispute the charge.
+**Step 4.** If GoDaddy won't refund you, call customer support. You can also call your bank to dispute the charge.
 
 💡 **Want complete dispute templates and bank phone scripts?** [Get the Pro Guide →](https://decodeglq.gumroad.com/l/charge-decoder-pro)
 
@@ -97,7 +78,7 @@ GoDaddy likely charged you for an auto-renewed domain, web hosting, or SSL certi
 
 **How do I get a refund from GoDaddy?**
 
-Log into your account at godaddy.com/account, cancel the auto-renewal, and request a refund. If it is within 30 days of the charge, calling 1-480-505-8877 usually works.
+Log into your account at godaddy.com/account, cancel the auto-renewal, and request a refund. If it is within 30 days of the charge, calling support usually works.
 
 **Does GoDaddy charge for domain privacy separately?**
 

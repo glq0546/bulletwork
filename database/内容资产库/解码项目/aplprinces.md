@@ -92,21 +92,6 @@ The confusion usually arises because "PRINCES" looks vaguely like "PRIME," leadi
 
 "Ghost" subscriptions are the real issue here. Because the billing descriptor is so vague, it's easy to forget what you actually signed up for. While it's not a scam in the criminal sense, it is a "subscription trap" where the vague wording makes it harder for consumers to track their spending.
 
-## 4. What Real Users Are Saying (The Reddit Experience)
-
-Sometimes it helps to know you're not the only one staring at your phone in confusion. Here are a few paraphrased discussions from community forums:
-
-u/AppleConfused
-
-"Just saw a charge for $2.99 from APLPRINCES. I don't even live near a place called Princes! I thought my card was skimmed at a gas station. Turns out it was just my iCloud storage that I've had for three years. Why can't they just call it 'Apple'?"
-
-u/BankCaller123
-
-"I spent an hour on the phone with my bank disputing a 'Princes' charge thinking it was some weird UK retail store. The bank teller finally told me APL stands for Apple. Checked my App Store history and realized my kid bought extra lives in a game. Mystery solved, but man, that name is confusing."
-
-u/SubscriptionSleuth
-
-"PSA for anyone seeing APLPRINCES: Check your subscriptions! I had an old fitness app charging me $14.99 a month for half a year. I never used it, but the name on the statement was so weird I didn't realize it was an Apple sub until today."
 
 ## 5. How to Get Your Money Back: A Step-by-Step Guide
 
@@ -130,7 +115,7 @@ Apple is actually very good about refunding accidental purchases if you catch th
 
 - **Online:** Go to reportaproblem.apple.com. Sign in with your Apple ID, find the charge, and select "Request a refund."
 
-- **Phone:** If the website doesn't work, call Apple Support directly at 1-800-275-2273. Tell the representative you see an "APLPRINCES" charge you don't recognize.
+- **Phone:** If the website doesn't work, call Apple Support. Tell the representative you see an "APLPRINCES" charge you don't recognize.
 
 #### Step 3: Dispute with Your Bank (The Last Resort)
 

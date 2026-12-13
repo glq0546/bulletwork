@@ -152,12 +152,7 @@
         <section class="mb-12">
             <h2 class="text-2xl font-bold text-gray-900 mb-6">Customer Service</h2>
             <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-                <div class="bg-light-100 rounded-xl p-5">
-                    <strong>Phone:</strong>
-                    <p class="text-lg font-mono text-accent-600">1-855-836-3987</p>
-                    <p class="text-sm text-gray-500 mt-1">Google Support</p>
-                </div>
-                <div class="bg-light-100 rounded-xl p-5">
+                                <div class="bg-light-100 rounded-xl p-5">
                     <strong>Website:</strong>
                     <p class="text-lg text-accent-600">payments.google.com</p>
                     <p class="text-sm text-gray-500 mt-1">Sign in → Subscriptions tab</p>
@@ -165,25 +160,7 @@
             </div>
         </section>
 
-        <section class="mb-12">
-            <h2 class="text-2xl font-bold text-gray-900 mb-6">Reddit User Discussions</h2>
-            <div class="space-y-4">
-                <div class="bg-light-100 rounded-xl p-5 quote-card">
-                    <p class="text-gray-600 italic">"I spent an hour looking for this charge and it turns out my 7-year-old clicked the 'no ads' button on his iPad."</p>
-                    <p class="text-sm text-gray-400 mt-2">— u/TechSupportGuy</p>
-                </div>
-                <div class="bg-light-100 rounded-xl p-5 quote-card">
-                    <p class="text-gray-600 italic">"Check your other Gmail accounts. I had a trial running on an old college email I hadn't checked in six months."</p>
-                    <p class="text-sm text-gray-400 mt-2">— u/SubSlayer88</p>
-                </div>
-                <div class="bg-light-100 rounded-xl p-5 quote-card">
-                    <p class="text-gray-600 italic">"I didn't realize YouTube Music and YouTube Premium were the same bill. I thought I was being double charged but it's just one subscription."</p>
-                    <p class="text-sm text-gray-400 mt-2">— u/MusicLoverVibes</p>
-                </div>
-            </div>
-        </section>
-
-        <section class="mb-12">
+                <section class="mb-12">
             <h2 class="text-2xl font-bold text-gray-900 mb-6">How to Get a Refund</h2>
             <div class="space-y-4">
                 <div class="bg-light-100 rounded-xl p-5"><strong>Step 1.</strong> Log into the Google account linked to the charge and go to "Purchases and memberships."</div>
