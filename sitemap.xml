@@ -22,7 +22,7 @@
   </url>
   <url>
     <loc>https://glq-api.asia/pages/amzn-mktp</loc>
-    <lastmod>2026-06-06</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -81,12 +81,22 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://glq-api.asia/pages/dri</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://glq-api.asia/pages/dri-avast</loc>
     <lastmod>2026-06-07</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://glq-api.asia/pages/dri-pandasecurity</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://glq-api.asia/pages/dropbox</loc>
     <lastmod>2026-12-14</lastmod>
     <priority>0.7</priority>
   </url>
@@ -167,7 +177,7 @@
   </url>
   <url>
     <loc>https://glq-api.asia/pages/microsoft365-explained</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -297,6 +307,11 @@
   </url>
   <url>
     <loc>https://glq-api.asia/pages/wp-wordpress-woocommerce</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://glq-api.asia/pages/zoom-us</loc>
     <lastmod>2026-12-14</lastmod>
     <priority>0.7</priority>
   </url>
