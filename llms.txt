@@ -9,7 +9,7 @@ All dispute steps are self-service: cancel the subscription, request a merchant 
 ## Dispute Templates & Guides
 
 - [Credit Card Dispute Template](https://glq-api.asia/pages/merchant-dispute-template): Copy-paste dispute emails (merchant refund, issuer dispute, fraud report) plus a phone script.
-- [Free Billing Dispute Letter Template](https://glq-api.asia/pages/free-template): Free, printable FCBA dispute letter (15 U.S.C. 搂 1666) to challenge an unauthorized charge.
+- [Free Billing Dispute Letter Template](https://glq-api.asia/pages/free-template): Free printable FCBA dispute letter (15 U.S.C. § 1666) for unauthorized charges.
 - [Chase Refund Follow-Up Guide](https://glq-api.asia/pages/how-do-i-follow-up-on-a-merchant-refund-pending-on-my-chase): Chase-specific steps when a merchant refund is stuck pending on your statement.
 
 ## Merchant-Specific Charge Disputes
@@ -27,7 +27,7 @@ All dispute steps are self-service: cancel the subscription, request a merchant 
 
 ## Charge Type Explainers
 
-- [Foreign Transaction Fee](https://glq-api.asia/pages/foreign-transaction-fee): The 1%鈥?% fee banks charge on foreign-merchant purchases and the card setting that stops it.
+- [Foreign Transaction Fee](https://glq-api.asia/pages/foreign-transaction-fee): The 1%–3% fee banks charge on foreign-merchant purchases and the card setting that stops it.
 - [POS Debit Charge](https://glq-api.asia/pages/pos-debit): What a POS debit descriptor means, why it appears on credit statements, and how to trace it.
 - [DRI* Digital River Charge](https://glq-api.asia/pages/dri): Identifies Digital River charges behind software subscriptions, with cancel-and-refund steps.
 - [Google Temporary Hold](https://glq-api.asia/pages/google-temp-hold): Why a Google verification hold appears and when pending becomes a real dispute.
@@ -42,6 +42,3 @@ All dispute steps are self-service: cancel the subscription, request a merchant 
 - [Site Map](https://glq-api.asia/sitemap-page): Alphabetical index of decoded merchant billing descriptors.
 - [Complete Refund Guide (PDF)](https://glq-api.asia/pages/buy-guide): Paid companion guide with bank-by-bank dispute scripts and templates.
 - [LIVEPAY1.COM Charge](https://glq-api.asia/pages/livepay1-com): High-risk payment-gateway descriptor explainer with fraud-escalation steps.
-
-
-
