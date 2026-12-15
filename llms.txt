@@ -1,0 +1,47 @@
+# ChargeDecode
+
+> ChargeDecode is a guide for U.S. cardholders facing unauthorized or unexpected credit card charges: merchant charge identification, the FCBA dispute process, and ready-to-use bank appeal templates.
+
+Content is based on the FCBA (Fair Credit Billing Act) and Visa/Mastercard chargeback rules, covering dispute deadlines, provisional credit, and evidence requirements. Each guide decodes the descriptor, explains why the charge appeared, and gives the next step.
+
+All dispute steps are self-service: cancel the subscription, request a merchant refund, document evidence, and file issuer disputes directly. No paid intermediary is required.
+
+## Dispute Templates & Guides
+
+- [Credit Card Dispute Template](https://glq-api.asia/pages/merchant-dispute-template): Copy-paste dispute emails (merchant refund, issuer dispute, fraud report) plus a phone script.
+- [Free Billing Dispute Letter Template](https://glq-api.asia/pages/free-template): Free, printable FCBA dispute letter (15 U.S.C. 搂 1666) to challenge an unauthorized charge.
+- [Chase Refund Follow-Up Guide](https://glq-api.asia/pages/how-do-i-follow-up-on-a-merchant-refund-pending-on-my-chase): Chase-specific steps when a merchant refund is stuck pending on your statement.
+
+## Merchant-Specific Charge Disputes
+
+- [Shell Gas Charge](https://glq-api.asia/pages/shell-gas-charge-on-credit-card): Why a Shell gas-station charge appears (pre-auth holds, pump errors) and how to dispute it.
+- [Crunchyroll Charge](https://glq-api.asia/pages/crunchyroll-explained): What the Crunchyroll descriptor means, why renewals surprise cardholders, and how to dispute.
+- [Hulu Charge on Amex](https://glq-api.asia/pages/how-do-i-dispute-a-hulu-charge-on-my-amex-card): Amex-specific dispute path for unrecognized Hulu subscription charges.
+- [Netflix Charge](https://glq-api.asia/pages/netflix-explained): Decodes Netflix billing descriptors, plan and price changes, and how to cancel or dispute.
+- [Hulu Charge](https://glq-api.asia/pages/hulu): Identifies Hulu billing descriptors, explains trial-to-paid conversions, and how to get refunds.
+- [Spotify Charge](https://glq-api.asia/pages/spotify-explained): What Spotify descriptors mean, why family-plan charges recur, and how to stop them.
+- [Microsoft 365 Charge](https://glq-api.asia/pages/microsoft365-explained): Explains Microsoft 365 subscription billing, price-change notices, and refund or dispute steps.
+- [APLPRINCES Apple Charge](https://glq-api.asia/pages/aplprinces): Decodes the Apple iCloud / App Store descriptor APLPRINCES and how to cancel or refund it.
+- [Amazon Marketplace Charge](https://glq-api.asia/pages/amzn-mktp): Identifies Amazon third-party seller charges and the chargeback path when a seller disappears.
+- [Verizon Charge](https://glq-api.asia/pages/verizon-explained): What Verizon wireless and autopay charges mean and how to dispute unexpected bills.
+
+## Charge Type Explainers
+
+- [Foreign Transaction Fee](https://glq-api.asia/pages/foreign-transaction-fee): The 1%鈥?% fee banks charge on foreign-merchant purchases and the card setting that stops it.
+- [POS Debit Charge](https://glq-api.asia/pages/pos-debit): What a POS debit descriptor means, why it appears on credit statements, and how to trace it.
+- [DRI* Digital River Charge](https://glq-api.asia/pages/dri): Identifies Digital River charges behind software subscriptions, with cancel-and-refund steps.
+- [Google Temporary Hold](https://glq-api.asia/pages/google-temp-hold): Why a Google verification hold appears and when pending becomes a real dispute.
+- [Stripe Charge](https://glq-api.asia/pages/stripe-dispute): What Stripe subscription charges are, how to find the merchant, and how to dispute.
+- [Square SQ* Charge](https://glq-api.asia/pages/sq-charge): Decodes Square payment-descriptor charges and the dispute path when the merchant is unknown.
+- [PayPal PYPL Charge](https://glq-api.asia/pages/pypl): Identifies PayPal-mediated subscription charges and how to trace and dispute them.
+
+## Optional
+
+- [About Us & Editorial Standards](https://glq-api.asia/about): Mission, research foundation, editorial guidelines, and disclaimer.
+- [Privacy Policy](https://glq-api.asia/privacy): How ChargeDecode handles reader data.
+- [Site Map](https://glq-api.asia/sitemap-page): Alphabetical index of decoded merchant billing descriptors.
+- [Complete Refund Guide (PDF)](https://glq-api.asia/pages/buy-guide): Paid companion guide with bank-by-bank dispute scripts and templates.
+- [LIVEPAY1.COM Charge](https://glq-api.asia/pages/livepay1-com): High-risk payment-gateway descriptor explainer with fraud-escalation steps.
+
+
+
