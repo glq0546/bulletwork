@@ -1,1 +1,14 @@
 .vercel
+
+# Python cache
+__pycache__/
+
+# Logs
+*.log
+
+# Local tooling scripts (not part of site build)
+auto_pipeline.py
+generate_keywords.py
+keywords.txt
+quality-inspector.js
+
