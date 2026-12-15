@@ -79,6 +79,39 @@
 }
 </script>
 
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How long do I have to respond to a Stripe dispute?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You have 7 days from the day the dispute is opened to submit your initial evidence. Stripe then reviews the evidence and may extend the window for additional submissions, but the first response must be filed within that 7-day initial evidence period."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens if I ignore a Stripe chargeback?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "If you do not submit evidence in time, Stripe automatically deducts the disputed funds from your account and charges a $15 dispute fee. The charge is then closed in the customer's favor."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I use access logs for digital products?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Access logs and usage timestamps are the best proof of delivery for digital goods. Showing that the customer logged in and used the product after purchase is strong evidence that the item was received."
+          }
+        }
+      ]
+    }
+    </script>
+
 </head>
 <body class="text-gray-700 font-sans antialiased">
 
@@ -248,38 +281,7 @@
         </div>
     </footer>
 
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "How long do I have to respond to a Stripe dispute?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "You have 7 days from the day the dispute is opened to submit your initial evidence. Stripe then reviews the evidence and may extend the window for additional submissions, but the first response must be filed within that 7-day initial evidence period."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What happens if I ignore a Stripe chargeback?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "If you do not submit evidence in time, Stripe automatically deducts the disputed funds from your account and charges a $15 dispute fee. The charge is then closed in the customer's favor."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can I use access logs for digital products?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. Access logs and usage timestamps are the best proof of delivery for digital goods. Showing that the customer logged in and used the product after purchase is strong evidence that the item was received."
-          }
-        }
-      ]
-    }
-    </script>
+    
 
 </body>
 </html>
