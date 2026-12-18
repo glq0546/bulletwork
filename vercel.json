@@ -337,6 +337,106 @@
                           "source":  "/pages/canva",
                           "destination":  "/pages/canva-explained",
                           "permanent":  true
+                      },
+                      {
+                          "source":  "/linkedin-premium",
+                          "destination":  "/pages/linkedin-premium",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/linkedin-premium.html",
+                          "destination":  "/pages/linkedin-premium",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/hulu",
+                          "destination":  "/pages/hulu",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/uber-trip",
+                          "destination":  "/pages/uber-trip",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/youtube-premium",
+                          "destination":  "/pages/youtube-premium",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/godaddy",
+                          "destination":  "/pages/godaddy",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/google-temp-hold",
+                          "destination":  "/pages/google-temp-hold",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/intuit-qb",
+                          "destination":  "/pages/intuit-qb",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/msft-charge",
+                          "destination":  "/pages/msft-charge",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/pypl",
+                          "destination":  "/pages/pypl",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/sq-charge",
+                          "destination":  "/pages/sq-charge",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/pos-debit",
+                          "destination":  "/pages/pos-debit",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/paypal-netflix",
+                          "destination":  "/pages/paypal-netflix",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/dri",
+                          "destination":  "/pages/dri",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/dri-avast",
+                          "destination":  "/pages/dri-avast",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/aplprinces",
+                          "destination":  "/pages/aplprinces",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/amzn-mktp",
+                          "destination":  "/pages/amzn-mktp",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/foreign-transaction-fee",
+                          "destination":  "/pages/foreign-transaction-fee",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/shutterstock",
+                          "destination":  "/pages/shutterstock",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/zoom-us",
+                          "destination":  "/pages/zoom-us",
+                          "permanent":  true
                       }
                   ],
     "headers":  [
