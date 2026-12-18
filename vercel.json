@@ -284,6 +284,26 @@
                           "permanent":  true
                       },
                       {
+                          "source":  "/microsoft-365-explained",
+                          "destination":  "/pages/microsoft365-explained",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/notion-explained",
+                          "destination":  "/pages/notion-explained",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/slack-explained",
+                          "destination":  "/pages/slack-explained",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/chatgpt-explained",
+                          "destination":  "/",
+                          "permanent":  true
+                      },
+                      {
                           "source":  "/microsoft365-explained",
                           "destination":  "/pages/microsoft365-explained",
                           "permanent":  true
