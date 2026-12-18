@@ -1,0 +1,5 @@
+﻿https://glq-api.asia/spotify-explained => 308 (no redirect)
+https://glq-api.asia/microsoft-365-explained => 308 (no redirect)
+https://glq-api.asia/canva-explained => 308 (no redirect)
+https://glq-api.asia/notion-explained => 308 (no redirect)
+https://glq-api.asia/slack-explained => 308 (no redirect)
